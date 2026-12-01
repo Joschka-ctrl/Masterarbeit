@@ -10,8 +10,8 @@ und `tests/test-ff5-agent-trace.js` (342 Tests). Alle grün. Offen: Prüfung 2 u
 neuen Code, dann Prüfung 4 und 5 auf dem anderen Rechner nach der Studiensitzung.
 Aufruf dort: `node eval/ff5/freeze-handover.js ...` und `node eval/ff5/agent-trace.js --handover ...`.
 
-**Vorher, 23.11. abends:** Der Code für die Messung war gebaut und von Codex und einem
-Subagenten geprüft, wurde dann aber komplett verworfen, weil dabei `context-render.js`
+**Vorher, 23.11. abends:** Der Code für die Messung war gebaut und zweimal unabhängig
+geprüft, wurde dann aber komplett verworfen, weil dabei `context-render.js`
 (Studienwerkzeug) geändert worden war. Das Werkzeug-Repo ist wieder auf dem Stand vom
 Sitzungsbeginn. Sicherung der verworfenen Dateien (außerhalb des Repos):
 `C:\Users\peete\AppData\Local\Temp\claude\7656dabfc3d4c30f\af2cdb4a-b5ed-4a8a-857d-439f9e0c0eb3\scratchpad\ff5-verworfen`
@@ -75,9 +75,9 @@ dorthin ziehen. Vorher den Commit notieren, mit dem die Sitzung lief.
 
 Nichts wird gestartet, bevor alles fünfmal geprüft ist:
 
-1. Claude liest den eigenen Code gegen diesen Plan.
-2. Codex prüft den Code unabhängig.
-3. Ein Subagent prüft den Code unabhängig, ohne die Schlüsse von 1 und 2.
+1. Der Code wird gegen diesen Plan gelesen.
+2. Eine zweite Durchsicht prüft den Code unabhängig.
+3. Eine dritte Durchsicht prüft den Code unabhängig, ohne die Schlüsse von 1 und 2.
 4. Testlauf Blöcke: `freeze-handover.js` auf zwei Aufgaben. Die Blöcke F, T, J werden
    geöffnet und von Hand angesehen. Ist der Weg drin, ist T eingerückt, sind Knoten und Kanten gleich?
 5. Testlauf Agent: eine Aufgabe, je Bedingung ein Lauf (3 Läufe). Prompt und Protokoll

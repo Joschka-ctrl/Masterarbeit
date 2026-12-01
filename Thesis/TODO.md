@@ -13,6 +13,9 @@ Format: `- [ ] Abschnitt – was` – erledigt: `[x]`.
 - [ ] 4.5 – JSON-Auszug des Kontextblocks als Abbildung: Lauf auswählen (z. B. Export Generalprobe/Pilot oder eigener Testlauf auf dem Studien-Frontend), auf einen Seed, einen Nachbarn mit via und eine Kante kürzen (KLÄREN-Marker im Absatz "Den Kontext erhält der Agent als JSON")
 - [ ] 4.5 – Bildschirmfoto der Oberfläche im stufenweisen Modus aufnehmen (Stufe 2 oder 3, ein Knoten angeklickt, Detailansicht mit Begründungsblock sichtbar), danach beschriften und als Abbildung einbinden (KLÄREN-Marker im Absatz "Die Oberfläche des stufenweisen Modus läuft im Browser")
 - [ ] 4.2 – Quelle für RAG suchen, selbst lesen und eintragen (Absatz "Die Seeds bestimmt eine Suche auf zwei Wegen", KLÄREN-Marker im Text). Kandidat: Lewis u. a. 2020, "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", NeurIPS 2020
+- [ ] 4.4 – Seed-Auswahl an retrieval.js angleichen (beim Gegenlesen von 5.5 am 01.12. gefunden, 5.5 verweist für die Einzelheiten auf 4.4):
+  - [ ] Rückstufung von Testdateien: 4.4 (Absatz "Aus der fusionierten Liste wählt die Stufe die Seeds", 04_werkzeug.tex Z. 252) sagt, Testkandidaten rücken in der fusionierten Liste ans Ende. Im Code passiert das schon in jedem Zweig und noch einmal nach der Rangfusion (retrieval.js Z. 459–462, 513–517, 1152–1160, 1448–1452, 1484–1492). Im Vektorzweig wird der adaptive Schnitt am besten Kandidaten außerhalb der Tests verankert (Befund seedzweige Abschnitt 2). Ausnahme für Testdateien, die die Anfrage als Pfad oder Dateiname nennt, am Code prüfen.
+  - [ ] BM25-Zweig: 4.4 (Z. 246) sagt "vollständigen Inhalt aller Dateien des Projekts". Der Index umfasst die Dateien, die im Graphen als Dateiknoten stehen, gelesen aus dem Checkout (Befund seedzweige Abschnitt 2). Formulierung anpassen.
 - [ ] 4.2 – Grund klären, warum der Nutzer die Kantentypen nicht auswählen kann (KLÄREN-Marker im Absatz "In der Umsetzung änderte sich das Konzept an zwei Stellen")
 - [x] 4.3 – "Zwischendatei" an zwei Stellen (Parse-Absatz, Absatz nach der Abbildung) durch "JSON-Datei" ersetzen, passend zum ersten Absatz
 - [x] 4.6 – Grenze aufnehmen: keine Kante Methode -> Klasse, Methoden sind Funktionsknoten der Datei (in 4.3 schon mit Verweis auf 4.6 erwähnt) (erledigt 02.11., in 4.6 geschrieben)
@@ -102,7 +105,7 @@ Notizen am 05.11. als Gesamtkonzept neu gefasst (06_nutzerstudie.tex, Kopf des K
 - [ ] 6.5/6.6 – Dritte gefahrene Sitzung in den Kommentaren von Kapitel 6 nachtragen (dort stehen nur P03 und P04).
 - [ ] Kap. 6 – 30.11.–11.12. auf den gefahrenen Stand bringen: Zeitgrenzen der Bögen (4 und 5 min) wurden bei P03 und P04 nicht gehalten (Nachher-Bogen 5 bis 8 min), Zwischenablage bei P04 defekt; Mitschriebe unter studie\probanden\<Kennung>-sitzung\01-mitschrieb.md
 
-Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung durch Codex):
+Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
 
 - [x] 6.1 – Durchsicht 13.11.:
   - [x] Wiederholungen der Hauptfrage gestrichen (Schlusssatz des Absatzes zur Wirkannahme, Ein-Satz-Absatz zu FF4, Absatz "Die Studie untersucht zwei Dinge")
@@ -163,7 +166,7 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung d
   - [x] Satz "Den Vergleich von strukturiertem und flachem Kontext (FF5) behandelt Abschnitt 5.3" gegen 5.3 prüfen, sobald es geschrieben ist (TODO-Zeile dazu in den Notizen von 5.3, 05_benchmark.tex) (23.11.: 6.1, 5.3 und 4.5 sagen jetzt gleich, B gegen C beantwortet FF5 nicht)
   - [x] Nennungen des Exposés aus dem Fließtext genommen: Vertrauensskala in 6.4, 60 Minuten in 6.5 (alter Wortlaut als Kommentar in 6.4 und in den Notizen von 8.1)
   - [ ] entscheiden, ob auch "wie es bei der Planung für eine kleine Codebasis bereits erwartet war" in 6.1 entfällt. Dann entfällt auch Punkt 1 im PFLICHT-Block von 5.6
-- [ ] 7.3 – Übergangstafel: die 36 Antworten je Bedingung sind 20 aus #74 und 16 aus E, Aufgaben getrennt ausweisen (Codex 13.11.)
+- [ ] 7.3 – Übergangstafel: die 36 Antworten je Bedingung sind 20 aus #74 und 16 aus E, Aufgaben getrennt ausweisen (13.11.)
 - [ ] Kap. 5 – beim Schreiben:
   - [ ] entscheiden, ob die Rechnung zur Deckung in 5.6 oder in 6.3 ausführlich steht
   - [ ] A, B, C der Agentenmessung gegen C, D und Paar A, B der Studie abgrenzen (6.3 sagt seit 17.11. "Läufe mit automatischem Abruf" statt "Läufe unter C", der Verweis auf 5.3 bleibt. 5.1 grenzt A, B, C schon gegen C und D der Studie ab, offen ist Paar A, B)
@@ -176,7 +179,7 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung d
   - [ ] Wortlaut "die er am Ende des Laufs im Terminal ausgibt" (6.4) gegen die Sitzungen
 - [ ] Kap. 6 – Kommentare aufräumen:
   - [ ] "7.1" für die Durchführung heißt jetzt 7.2
-  - [ ] überholte Blöcke löschen (OFFEN in 6.4, Fassung Codex, Fassung vor der Straffung, Feedbackrunde a bis c)
+  - [ ] überholte Blöcke löschen (OFFEN in 6.4, zweite Fassung, Fassung vor der Straffung, Feedbackrunde a bis c)
   - [ ] PFLICHT-Block 6.6 abhaken, wenn die roten Stellen gegengelesen sind
 
 ## Kapitel 2
@@ -201,6 +204,7 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung d
   - [x] Agentenmessung: PROVENANCE.md der sechs Serien nennt 1d8c6ea, der Befund nennt für die erste Wiederholung bd5cfc6. Klären, welcher Stand in der Tabelle steht (16.11.: erste Wiederholung Sonnet und Haiku auf bd5cfc6, Rest auf 1d8c6ea, in der Bildunterschrift von D.3)
   - [x] entscheiden, ob die Dateinamen der Befunddokumente (interne Namen des Werkzeug-Repos) im Anhang stehen bleiben (16.11.: aus D.1 und D.2 genommen, stehen als Kommentar vor Tabelle D.1. Im Fließtext zur Agentenmessung stehen noch zwei)
 - [ ] 5.2 – beim Schreiben des Seed-Fix entscheiden, wie die Zahlen belegt werden. Die Serie vom 17.08. liegt in keinem Commit (PROVENANCE.md nennt sie Zwischenstand). Geprüft 16.11.: der Nachher-Wert 76,6 Prozent steht ebenso in der Kontrollzeile der Budget-Serie vom 19.08. (results-budget-20260819/A-kontrolle, Commit 643c77e, Arbeitsbaum in den messrelevanten Dateien sauber, MRR 0,549 wie am 17.08.). Der Vorher-Wert 54,8 Prozent steht in der ersten Messung vom 16.08. und in Lauf A vom 17.08., beide ohne festgehaltenen Codestand
+- [ ] 5.2 – Schlusssatz: graph 80,2 Prozent steht oben als Recall@30 (Qwen3) und im Schluss als Recall@10, wirkt wie Kopierfehler. Geprüft 01.12. an results-embedtext-20260822/C-code-modell: Recall@10 und Recall@30 von graph beide 80,16, in allen 21 Aufgaben gleich (hinter Platz 10 keine weitere Gold-Datei). bm25 81,35 und 84,13. Vorschlag: „… bei Recall@10 80,2 Prozent und bm25 81,3 Prozent. Hinter den ersten zehn Dateien fand graph keine weitere Gold-Datei, Recall@30 lag deshalb ebenfalls bei 80,2 Prozent, bei bm25 bei 84,1 Prozent.“
 - [ ] Anhang Messprotokolle – wenn 5.2 bis 5.6 geschrieben sind: prüfen, ob jede dort berichtete Messung in D.1 bis D.3 steht (Einleitung sagt seit 16.11. "zu den Messungen" statt "zu jeder Messung")
 - [ ] Anhang Messprotokolle – nach dem Kompilieren im PDF ansehen: neue Zeile Vektorindex in D.1, längere Bildunterschrift von D.3, Spaltenbreiten Datum und Aufgaben
 
@@ -221,6 +225,12 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung d
 - [ ] 5 – Vor dem Nennen der Seed-Zahlen prüfen, ob der Holdout vom 26.08. (codebase-graph/docs/eval-2026-08-26-holdout-durchfuehrung.md) die PascalCase-Regel (SEED_PASCAL_TIER) und den Häufigkeitsfilter SEED_DF_MAX abdeckt. Laut Kommentar in retrieval.js (Zeilen 217–222) wurden beide auf denselben 21 SWE-bench-Fällen entworfen und geprüft.
 - [ ] 5 – BM25-Vormessung aufnehmen, auf die die fünfte Abweichung in 4.2 verweist (BM25 allein fand Dateien, die der Abruf verfehlte, daraufhin BM25-Zweig ab 13.09.). Quellen codebase-graph/docs/eval-2026-09-11-hard-slice-stufe2-vollstaendig.md und arbeitsprotokoll.md (ca. Z. 1777, 1864). Verstöße gegen die Vorregistrierung dieser Serie mit einordnen
 - [ ] 5 – Messung Vektorindex ggf. aufnehmen (4.3 belegt sie bereits per Fußnote): 24 Graphen in einer Datenbank (mehrere Stände desselben Repositorys), Dateiindex im Schnitt 4,1 von 25 projekteigenen Kandidaten, nach Umbau 25 von 25, 19 Instanzen slice-small. Funktions-/Klassenwerte (3,9/1,8) NICHT zitieren, durch fehlende Symbolvektoren in 3 Graphen verfälscht (Nachtrag). Quelle codebase-graph/docs/eval-2026-08-19-vektorindex.md, ADR 0005
+- [x] 5.4 – Alle Zahlen vom anderen Rechner noch einmal durchsehen, bevor sie schwarz werden (Skript, Ergebnis und Stelle in der Thesis gegeneinander prüfen) (01.12.: an den Befunden nach Pull auf 5e3ce58 geprüft):
+  - [x] Nachrechnung Seed-Gold-Abstand, Lauf 01.12. (Skript seed-gold-abstand.js): 20 Aufgaben, 26 fehlende Dateien, Abstand 1: 10, 2: 13, 3: 3, Knoten in Reichweite 600 bis 6974, Gegenprobe 460 von 460. Steht im roten Absatz mit Fußnote in 5.4 und im Kommentar NEU 01.12. darunter (01.12.: alle Zahlen wie docs/eval-2026-12-01-seed-gold-abstand.md und ergebnis.tsv)
+  - [x] Befunddokument dazu in docs/ des Werkzeug-Repos anlegen lassen, danach Zeile in Anhang D (01.12.: Commit 37925a5, Zeile in D.2 rot)
+  - [x] Kontextgröße bei der Nachrechnung mit gleicher Dateizahl (Prompt 01.12., eval/kontext-gleichzahl.js): Gegenprobe 211 und 1313 KiB, dann Werte für BM25 begrenzt und Graphabruf auf denselben Dateien (01.12.: 453,0 und 184,1 KiB, Befund docs/eval-2026-12-01-kontext-gleichzahl.md, Commit 5e3ce58, Zeile in D.2 rot)
+- [ ] 5.4 – Fußnote zu „47,4 auf 63,1“: Leser hält die 35 für die 35 aus tab:hard-slice-dateirecall (dort graph 46,0). Geprüft 01.12. an results-fern45-hebel-20260911/auswertung-fern39-bestaetigung: Fußnote = 39 ohne django-10914, -10973, -11433, -11477 (graph-notest fehlt), graph 47,38 und graph-notest 63,10. Tabelle = 39 ohne vier sphinx der Vormessung (8120, 8265, 8459, 9367), graph 45,95. Zahlen stimmen beide. Vorschlag Fußnote: „Gerechnet auf 35 der 39 Aufgaben. Für vier django-Aufgaben der ersten Serie wurde der Vergleich ohne Test- und Dokumentationsdateien nicht gerechnet. Es sind nicht dieselben 35 Aufgaben wie in Tabelle tab:hard-slice-dateirecall, dort fehlen die vier Aufgaben aus der Vormessung.“
+- [ ] 5.6/Ausblick – Befund Seed-Abstand aufnehmen: bei 8 der 23 erreichbaren Dateien liegt nur der File-Knoten über einen Sammelknoten in Reichweite, File-Knoten ohne Embedding bekommen den neutralen Wert (0,14 bei Abstand 2). Stützt Ranking der Nachbarn und Hub-Knoten wie __init__.py als Ausblick (docs/eval-2026-12-01-seed-gold-abstand.md)
 
 ## Kapitel 8
 
