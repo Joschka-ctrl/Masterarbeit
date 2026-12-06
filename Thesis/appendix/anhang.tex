@@ -305,7 +305,7 @@ Die Abbruchfrist \texttt{MCP\_\allowbreak{}TOOL\_\allowbreak{}TIMEOUT}, die durc
 
 Dieser Anhang führt zu den Messungen aus Kapitel~\ref{chap:benchmark} auf, wo ihre Daten liegen und mit welchem Stand des Codes sie entstanden sind. Alle Serienordner liegen im Repository des Werkzeugs unter \path{eval/}, die Befunddokumente unter \path{docs/}. Die Namen der Serienordner beginnen mit \texttt{results-}, die Tabellen lassen diesen Anfang weg. Ein Serienordner enthält die gelieferten Listen je Aufgabe und Bedingung und in der Regel eine Datei \path{PROVENANCE.md}. Sie nennt den Commit und den Zustand des Arbeitsbaums, in den meisten Serien dazu die Prüfsummen der messrelevanten Dateien. Die Spalte Codestand nennt den Commit. Steht dort „über“ vor dem Commit, enthielt der Arbeitsbaum beim Lauf Änderungen, die noch nicht committet waren. In diesem Fall lässt sich die Serie nachrechnen, aber nicht aus einem Commit heraus wiederholen.
 
-Tabelle~\ref{tab:prot-entwicklung} enthält die Abrufmessungen bis zum Einfrieren der Standardwerte am 26.08.2026 (Abschnitt~\ref{sec:entwicklung-swebench}), Tabelle~\ref{tab:prot-fern} die Abrufmessungen danach (Abschnitte~\ref{sec:hard-slice} bis~\ref{sec:ueberleitung-studie}). Tabelle~\ref{tab:prot-agent} führt die sechs Serien der Agentenmessung auf (Abschnitt~\ref{sec:agentenverhalten}).
+Tabelle~\ref{tab:prot-entwicklung} enthält die Abrufmessungen bis zum Einfrieren der Standardwerte am 26.08.2026 (Abschnitt~\ref{sec:entwicklung-swebench}), Tabelle~\ref{tab:prot-fern} die Abrufmessungen danach (Abschnitte~\ref{sec:hard-slice} bis~\ref{sec:ueberleitung-studie}). Tabelle~\ref{tab:prot-agent} führt die sechs Serien der Hauptmessung zum Agentenverhalten auf, Tabelle~\ref{tab:prot-ff5} die zwei Serien der Messung zur Form der Übergabe (beide Abschnitt~\ref{sec:agentenverhalten}).
 
 % 16.11.: Tabellen D.1 und D.2 umgebaut, weil Ordner- und Dateinamen im PDF in die Nachbarspalten liefen. Dateinamen der Befunddokumente aus den Tabellen genommen, Anfang results- der Serienordner weggelassen, Vermerke im Codestand gekürzt ("über" im Einleitungstext erklärt).
 % Befunddokumente je Messung (standen bis 16.11. in der Tabelle, alle unter docs/):
@@ -384,13 +384,13 @@ Tabelle~\ref{tab:prot-entwicklung} enthält die Abrufmessungen bis zum Einfriere
   \end{tabularx}
 \end{table}
 
-Die Agentenmessung besteht aus sechs Serien, je eine für jedes der drei Modelle auf der Messmenge und auf der Holdout-Menge (Tabelle~\ref{tab:prot-agent}). Jede Aufgabe läuft unter den Bedingungen A, B und C je dreimal. Das ergibt 189 Läufe je Serie auf den 21 Aufgaben der Messmenge und 108 Läufe je Serie auf den 12 Aufgaben der Holdout-Menge, zusammen 891. Die erste Wiederholung lief am 29.08.2026 und 30.08.2026, für Opus~5 am 02.09.2026. Die zweite und dritte Wiederholung liefen am 04.09.2026 für alle Serien in fester Reihenfolge. Alle Läufe verwenden Claude Code in der Version 2.1.251 mit derselben Programmdatei (SHA-256 beginnt mit \texttt{8d1229a28128}), den Werkzeugen \texttt{Glob}, \texttt{Grep} und \texttt{Read} und höchstens 40 Zügen. Die Kontextblöcke unter B und C stammen aus dem Knotensatz der Serie \path{basename-20260826}. Zusammen entsprechen die 891 Läufe Kosten von 157~USD und einer Laufzeit von 15,1~Stunden. Der Befund steht in \path{eval-2026-08-30-neumessung-sauber.md}.
+Die Hauptmessung zum Agentenverhalten besteht aus sechs Serien, je eine für jedes der drei Modelle auf der Messmenge und auf der Holdout-Menge (Tabelle~\ref{tab:prot-agent}). Jede Aufgabe läuft unter den Bedingungen A, B und C je dreimal. Das ergibt 189 Läufe je Serie auf den 21 Aufgaben der Messmenge und 108 Läufe je Serie auf den 12 Aufgaben der Holdout-Menge, zusammen 891. Die erste Wiederholung lief am 29.08.2026 und 30.08.2026, für Opus~5 am 02.09.2026. Die zweite und dritte Wiederholung liefen am 04.09.2026 für alle Serien in fester Reihenfolge. Alle Läufe verwenden Claude Code in der Version 2.1.251 mit derselben Programmdatei (SHA-256 beginnt mit \texttt{8d1229a28128}), den Werkzeugen \texttt{Glob}, \texttt{Grep} und \texttt{Read} und höchstens 40 Zügen. Die Kontextblöcke unter B und C stammen aus dem Knotensatz der Serie \path{basename-20260826}. Zusammen entsprechen die 891 Läufe Kosten von 157~USD und einer Laufzeit von 15,1~Stunden. Der Befund steht in \path{eval-2026-08-30-neumessung-sauber.md}.
 
 Zwei frühere Fassungen dieser Messung gehen nicht in die Ergebnisse ein. Die Serien vom 27.08.2026 wurden verworfen (Ordner mit der Endung \texttt{-20260827}). Die Serien vom 28.08.2026 gelten als Vormessung (Endung \texttt{-20260828}, Befund in \path{eval-2026-08-29-neumessung-agentenverhalten.md}). Den Anlass beschreibt Abschnitt~\ref{sec:agentenverhalten}.
 
 \begin{table}[H]
   \centering
-  \caption{Serien der Agentenmessung vom 29.08.2026 bis 04.09.2026. Die erste Wiederholung mit Sonnet~5 und Haiku~4.5 lief auf dem Codestand \texttt{bd5cfc6}, alle übrigen Läufe auf \texttt{1d8c6ea}, dort ohne Abweichung des Arbeitsbaums in den messrelevanten Dateien. Der messrelevante Code ist in beiden Ständen gleich.}
+  \caption{Serien der Hauptmessung zum Agentenverhalten vom 29.08.2026 bis 04.09.2026. Die erste Wiederholung mit Sonnet~5 und Haiku~4.5 lief auf dem Codestand \texttt{bd5cfc6}, alle übrigen Läufe auf \texttt{1d8c6ea}, dort ohne Abweichung des Arbeitsbaums in den messrelevanten Dateien. Der messrelevante Code ist in beiden Ständen gleich.}
   \label{tab:prot-agent}
   \footnotesize
   \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{1.2cm}}
@@ -405,6 +405,29 @@ Zwei frühere Fassungen dieser Messung gehen nicht in die Ergebnisse ein. Die Se
     Opus~5 & Holdout-Menge & \path{traceholdoutopus-20260902} & 108 \\
     \midrule
     Summe & & & 891 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Die Messung zur Form der Übergabe lief am 26.11.2026 mit Sonnet~5 in zwei Serien, je eine auf der Messmenge und auf der Holdout-Menge (Tabelle~\ref{tab:prot-ff5}). Jede Aufgabe lief unter jeder der fünf Bedingungen einmal, zusammen sind das 165 Läufe. Programmdatei, Werkzeuge und Zuggrenze sind dieselben wie in der Hauptmessung. In den Serienordnern heißen die Bedingungen N (ohne Kontextblock), L (flache Liste), F (Liste mit Herkunft), T (Baum) und J (JSON). Die Kontextblöcke wurden vor den Läufen je Aufgabe aus einem Abruf erzeugt und eingefroren. Die flache Liste entstand aus der Liste mit Herkunft, indem die Herkunftsangaben und der zugehörige Satz der Legende wegfielen.
+
+Die Bedingung ohne Kontextblock entstand durch einen Fehler im Messskript, durch den die flache Liste in 33 Läufen nicht im Prompt ankam. Diese Läufe wurden als eigene Bedingung ausgewertet, und die flache Liste wurde mit denselben Kontextblöcken nachgemessen. Die Prompts aller 165 Läufe wurden gegen die vorgesehenen Kontextblöcke geprüft.
+
+Die Läufe liefen über ein Abonnement. Zu den Preisen der API hätten sie 22,31~USD gekostet. Die Tokenzahlen in Tabelle~\ref{tab:ff5} stammen aus einer Nachzählung mit Haiku~4.5 im Unterordner \path{tokens-haiku} der Serie auf der Messmenge. Der Befund steht in \path{eval-2026-11-26-ff5-messung.md}.
+
+\begin{table}[H]
+  \centering
+  \caption{Serien der Messung zur Form der Übergabe vom 26.11.2026 mit Sonnet~5. Die Läufe liegen auf den Codeständen \texttt{4f57d3d} bis \texttt{3e23755}. Dazwischen änderten sich nur das Laufskript und die Übergabe der flachen Liste. Die Ergebnisse sind als \texttt{cbd20df} committet, alle Stände auf dem Branch \texttt{studienmodus}.}
+  \label{tab:prot-ff5}
+  \footnotesize
+  \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{1.2cm}}
+    \toprule
+    Aufgabenmenge & Serienordner & Läufe \\
+    \midrule
+    Messmenge & \path{ff5-sonnet-20261126j} & 105 \\
+    Holdout-Menge & \path{ff5-holdoutsonnet-20261126j} & 60 \\
+    \midrule
+    Summe & & 165 \\
     \bottomrule
   \end{tabularx}
 \end{table}
