@@ -10,7 +10,12 @@ Nachtrag 17.11.2026: Die Ergebnisse der Benchmark-Messungen stehen je Messung in
 7.1 ist nur noch die Übersicht (Zeilen zu Kap. 5, Kap. 7 und 7.1 in der Tabelle, Nachtrag
 unter den Notizen vom 26.10.).
 
-## Heute, 07.12.
+Nachtrag 08.12.2026: 7.1 entfällt. Die Übersicht der wichtigsten Benchmark-Messungen steht
+als Tabelle tab:benchmark-uebersicht am Anfang von 5.6, Kap. 7 berichtet nur die Nutzerstudie.
+Der Vergleich von Benchmark-Messungen und Nutzerstudie ist für 8.1 vorgemerkt. Kap. 5 neu
+geordnet: 5.3 Ferne Aufgaben, 5.4 Seed-Änderung, 5.5 Agentenverhalten (vorher 5.3).
+
+## Heute, 08.12.
 
 Block 30.11.–11.12. laut Plan: Kap. 7 (14 S.), Kap. 6 auf den gefahrenen Stand bringen und
 von 13 auf 10 S. kürzen, Auswertung der Studie abschließen. Meilenstein 11.12.: Kap. 5 und 7
@@ -18,17 +23,18 @@ fertig.
 
 Stand (Seiten im PDF vom 06.12.): Kap. 4 geschrieben (S. 5–23, 19 S. bei 12 S. Budget,
 Kürzung 24.12.–06.01.). Kap. 5: 5.1 bis 5.5 geschrieben (S. 24–41, rund 18 S. bei 14 S.
-Budget für 5.1–5.5): 5.1 rund 4 S., 5.2 rund 5 S., 5.3 rund 4 S. (mit der FF5-Messung vom
-26.11., eingebaut 06.12., Vorspann von Kap. 5 und 5.3 noch im ungelesen-Kasten), 5.4 rund
-3 S. (gegengelesen 01.12.), 5.5 rund 2 S. (teilweise rot), 5.6 geschrieben 07.12. (rund
-2 S., im PDF noch nicht gelesen). Kap. 6
+Budget für 5.1–5.5, Nummern seit dem Umstellen am 08.12.): 5.1 rund 4 S., 5.2 rund 5 S.,
+5.3 Ferne Aufgaben rund 3 S. (gegengelesen 01.12.), 5.4 Seed-Änderung rund 2 S. (teilweise
+rot), 5.5 Agentenverhalten rund 4 S. (mit der FF5-Messung vom 26.11., eingebaut 06.12.,
+Vorspann von Kap. 5 und 5.5 noch im ungelesen-Kasten), 5.6 geschrieben 07.12. (rund 2 S.,
+seit 08.12. mit Übersichtstabelle, im PDF noch nicht gelesen). Kap. 6
 geschrieben (S. 43–53, 11 S. bei 10 S. Budget), Anpassung an den gefahrenen Stand und die
 Punkte der Durchsicht vom 13.11. offen (TODO.md). Kap. 7 nur Überschriften. Studie: Material
-für die Auswertung vollständig, Auswertung nach Plan Auswertung Nutzerstudie.md offen. Kap. 8
+für die Auswertung vollständig, Auswertung abgeschlossen (08.12.). Kap. 8
 und 9 nur Gerüst, Kap. 1–3 Stand Exposé (beides laut Plan 14.–23.12.).
 
-Offen bis 11.12. (fünf Arbeitstage, 07.–11.12.): Auswertung der Studie, Kap. 7
-(14 S.), Kap. 6 anpassen und kürzen.
+Offen bis 11.12. (vier Arbeitstage, 08.–11.12.): Kap. 7 (ohne 7.1), Kap. 6 anpassen und
+kürzen.
 
 - [x] 5.1 Wie gemessen wird – beginnen (3 S.)
 - [x] 5.2 Entwicklung des Abrufs auf SWE-bench – schreiben (3 S.)
@@ -38,13 +44,15 @@ Offen bis 11.12. (fünf Arbeitstage, 07.–11.12.): Auswertung der Studie, Kap. 
   - [x] Tabelle tab:kurzmessungen neu in Zahlenform mit drei Gruppen, Umbruch und leere Seite behoben (22.11.)
   - [x] restliche ungelesen-Kästen aufgelöst (Überleitung zur Tabelle neu, Marker vor tab:kurzmessungen entfernt, 22.11.)
 - [ ] 5.2 – Leerraum auf S. 31 (Tabelle tab:kurzmessungen mit [H]), ggf. [tbp]
-- [x] 5.3 Agentenverhalten (AP8) – schreiben (3 S.), FF5-Messung eingebaut 06.12.
-- [x] 5.4 Ferne Aufgaben: Hard-Slice – schreiben, gegengelesen 01.12.
-- [x] 5.5 Seed-Änderung und Tests als Gold – schreiben
+- [x] 5.3 Ferne Aufgaben: Hard-Slice (bis 07.12. 5.4) – schreiben, gegengelesen 01.12.
+- [x] 5.4 Seed-Änderung und Tests als Gold (bis 07.12. 5.5) – schreiben
+- [x] 5.5 Agentenverhalten (AP8, bis 07.12. 5.3) – schreiben (3 S.), FF5-Messung eingebaut 06.12.
+- [x] Kap. 5 umgestellt: Agentenverhalten hinter die Abrufmessungen, Übergänge und Kapiteleinleitung angepasst (08.12.)
 - [x] 5.6 Zusammenhänge und Überleitung zur Studie – schreiben (2 S.), geschrieben und eingesetzt 07.12.
-- [ ] 5.6 – im PDF lesen (Länge prüfen, rund 880 Wörter)
-- [ ] Auswertung der Studie (Plan Auswertung Nutzerstudie.md)
-- [ ] Kap. 7 – schreiben (14 S.)
+- [x] 5.6 – Übersichtstabelle tab:benchmark-uebersicht statt 7.1 (sechs Messungen, Entscheidung 08.12.), gegengelesen
+- [ ] 5.6 – im PDF lesen (Länge prüfen, rund 880 Wörter plus Tabelle)
+- [x] Auswertung der Studie (Plan Auswertung Nutzerstudie.md)
+- [ ] Kap. 7 – schreiben (ohne 7.1, 12 S.)
 - [ ] Kap. 6 – auf den gefahrenen Stand bringen und kürzen (TODO.md)
 - [ ] 4.5 – Bildschirmfoto der Oberfläche im stufenweisen Modus aufnehmen (Stufe 2 oder 3, ein Knoten angeklickt, Detailansicht mit Begründungsblock sichtbar), beschriften, einbinden (KLÄREN-Marker im Text) (vom 13.11. mitgenommen)
 - [ ] 4.5 – JSON-Auszug des Kontextblocks als Abbildung: Lauf auswählen, auf einen Seed, einen Nachbarn mit via und eine Kante kürzen (KLÄREN-Marker im Text) (vom 13.11. mitgenommen)
@@ -89,22 +97,22 @@ damit etwas mehr Platz.
 | 4.4 Umsetzung: Abrufpipeline in vier Stufen<br>*Inhalt:* bisher 4.3 | g | 2,5 | geschrieben |
 | 4.5 Umsetzung: Betriebsmodi, Oberfläche und Rückgabeform<br>*Inhalt:* bisher 4.4 und 4.5 zusammengelegt; mit Studienseite; JSON, Entscheidung 24.09. | g | 2,5 | geschrieben; Abbildungen 13.11. |
 | 4.6 Grenzen<br>*Inhalt:* dazu Agentenanfrage 08.10. (Trainingswissen) | g | 1 | geschrieben |
-| **5 Evaluation ohne Nutzer: Messungen auf SWE-bench** (im Plan bisher „Vormessungen“, im Text „Benchmark-Messungen“)<br>*Inhalt:* Vorgehen, Entwicklung und Ergebnis je Messung (Entscheidung 17.11., ersetzt in diesem Punkt den Beschluss vom 26.10.); Übersicht in 7.1, volle Tabellen in den Anhang. Stand 07.12.: Kapiteleinleitung und 5.1 bis 5.6 geschrieben (5.1 bis 5.5 rund 18 S. im PDF, 5.6 am 07.12.) | g | **16** | 16.–27.11. |
+| **5 Evaluation ohne Nutzer: Messungen auf SWE-bench** (im Plan bisher „Vormessungen“, im Text „Benchmark-Messungen“)<br>*Inhalt:* Vorgehen, Entwicklung und Ergebnis je Messung (Entscheidung 17.11., ersetzt in diesem Punkt den Beschluss vom 26.10.); Übersicht seit 08.12. als Tabelle tab:benchmark-uebersicht in 5.6 (vorher 7.1), volle Tabellen in den Anhang. Stand 07.12.: Kapiteleinleitung und 5.1 bis 5.6 geschrieben (5.1 bis 5.5 rund 18 S. im PDF, 5.6 am 07.12.). Reihenfolge seit 08.12.: Agentenverhalten als 5.5 hinter den Abrufmessungen | g | **16** | 16.–27.11. |
 | 5.1 Wie gemessen wird<br>*Inhalt:* Aufgaben (SWE-bench, Gold gleich Patch), Bedingungen, Messgrößen, Statistik (Vorzeichentest, Bootstrap), Vorregistrierung und Holdout, Nachweis (Messbäume, Pfad-Audit, eingefrorenes Binary, Provenance) | g | 3 | geschrieben 16.11. (3,6 S. im PDF), Kürzung 30.11.–11.12. |
 | 5.2 Entwicklung des Abrufs auf SWE-bench<br>*Inhalt:* Seed-Fix ausführlich, die übrigen Messungen je ein bis drei Sätze (Frage, Antwort, Änderung am Werkzeug); weitere Versuche als Tabelle tab:kurzmessungen (Entscheidung 20.11.), Holdout-Regel als Tabelle tab:holdout-regel (22.11.) | g | 3 | geschrieben 20.11., im PDF gelesen und überarbeitet 22.11. |
-| 5.3 Agentenverhalten (AP8)<br>*Inhalt:* dazu Agentenläufe auf teamable 05.10. und 09.10. als Entwicklungsmessung; seit 06.12. mit der FF5-Messung vom 26.11. (Form der Übergabe) | g | 3 | geschrieben (rund 4 S. im PDF), FF5 eingebaut 06.12. |
-| 5.4 Ferne Aufgaben: Hard-Slice<br>*Inhalt:* Bestätigungsmessung, alter Default | g | 3 | geschrieben, gegengelesen 01.12. |
-| 5.5 Seed-Änderung und Tests als Gold<br>*Inhalt:* Entwicklungswert, neuer Default, Stand der Studie | g | 2 | geschrieben (teilweise rot) |
-| 5.6 Zusammenhänge und Überleitung zur Studie<br>*Inhalt:* Bilanz, was die Messungen nicht beantworten, Begründung des Schwerpunkts der Studie (Pflicht-Block in den Notizen von 5.6, 13.11.) | g | 2 | geschrieben 07.12., gegengelesen, im PDF noch nicht gelesen |
+| 5.3 Ferne Aufgaben: Hard-Slice (bis 07.12. 5.4)<br>*Inhalt:* Bestätigungsmessung, alter Default | g | 3 | geschrieben, gegengelesen 01.12. |
+| 5.4 Seed-Änderung und Tests als Gold (bis 07.12. 5.5)<br>*Inhalt:* Entwicklungswert, neuer Default, Stand der Studie | g | 2 | geschrieben (teilweise rot) |
+| 5.5 Agentenverhalten (AP8, bis 07.12. 5.3)<br>*Inhalt:* dazu Agentenläufe auf teamable 05.10. und 09.10. als Entwicklungsmessung; seit 06.12. mit der FF5-Messung vom 26.11. (Form der Übergabe); seit 08.12. hinter den Abrufmessungen | g | 3 | geschrieben (rund 4 S. im PDF), FF5 eingebaut 06.12., verschoben 08.12. |
+| 5.6 Zusammenhänge und Überleitung zur Studie<br>*Inhalt:* Übersichtstabelle der wichtigsten Messungen (seit 08.12., vorher 7.1), Bilanz, was die Messungen nicht beantworten, Begründung des Schwerpunkts der Studie (Pflicht-Block in den Notizen von 5.6, 13.11.) | g | 2 | geschrieben 07.12., gegengelesen, Tabelle 08.12., im PDF noch nicht gelesen |
 | **6 Nutzerstudie** (im Plan bisher „Studiendesign“)<br>*Inhalt:* Bögen, Prüflisten und Leitfaden in den Anhang. Stand 07.12.: 6.1 bis 6.6 geschrieben, 11 Seiten im PDF (13.11.: 13 Seiten); Hauptfrage am 13.11. neu gefasst; Durchsicht am 13.11., offene Punkte in TODO.md | g | **10** | geschrieben; 30.11.–11.12. auf den gefahrenen Stand bringen und kürzen |
-| 6.1 Fragen der Studie und ihre Herkunft aus den Benchmark-Messungen<br>*Inhalt:* Hauptfrage mit zwei Teilen (Zusammenhänge verstehen, Änderung nachvollziehen), drei Nebenfragen (FF3, FF6, FF4) | g | 1,5 | geschrieben, Abweichungen 30.11.–11.12. |
+| 6.1 Fragen der Studie (Titel bis 08.12.: „… und ihre Herkunft aus den Benchmark-Messungen“)<br>*Inhalt:* Hauptfrage mit zwei Teilen (Zusammenhänge verstehen, Änderung nachvollziehen), drei Nebenfragen (FF3, FF6, FF4); Befunde nur per Verweis auf 5.5 und 5.6 (08.12.) | g | 1,5 | geschrieben, Abweichungen 30.11.–11.12. |
 | 6.2 Bedingungen C und D | g | 1 | geschrieben, Abweichungen 30.11.–11.12. |
 | 6.3 Aufgaben auf teamable<br>*Inhalt:* Referenzkontext, Spielraum je Aufgabe (13.10.) | g | 2 | geschrieben, Abweichungen 30.11.–11.12. |
 | 6.4 Messung<br>*Inhalt:* Vorfragebogen, Fragen vorher und nachher, Erklären, UI-Export, Prüfliste für das Ergebnis des Agenten, TLX, SUS, Interview | g | 2,5 | geschrieben, Abweichungen 30.11.–11.12. |
 | 6.5 Probanden, Ablauf, Einwilligung und Pilot | g | 1,5 | geschrieben, Abweichungen 30.11.–11.12. |
 | 6.6 Auswertung<br>*Inhalt:* Stand 10.11.: Hauptkennzahl Anteil richtiger Antworten nachher minus vorher, D minus C je Person, dargestellt je Paar; kein Test, stattdessen Auslassprobe; Einordnung nach in der Zusammenfassung genannt und nicht genannt; Kontrollfragen gesondert; Entwickler getrennt. Pflicht-Block im Kopf von 6.6 (Zuteilung über die Terminliste, Nachtrag 13.11.) | g | 1,5 | geschrieben 13.11., Abweichungen 30.11.–11.12. |
-| **7 Ergebnisse**<br>*Inhalt:* Benchmark-Messungen und Studie (Beschluss 26.10.; seit 17.11. ist 7.1 nur die Übersicht, Zahlen in Kap. 5); Tabellen statt Prosa, je Person eine Zeile. Seitenverteilung seit 10.11. | | **14** | 30.11.–11.12. |
-| 7.1 Ergebnisse der Benchmark-Messungen<br>*Inhalt:* Übersicht der fünf wichtigsten Messungen als Tabelle mit drei bis vier Absätzen (Entscheidung 17.11.); jede Zahl steht schon in Kap. 5; die übrigen Messungen stehen kurz in Kap. 5, hier nur ein Verweis; volle Tabellen in den Anhang | | 2 | 30.11.–11.12. |
+| **7 Ergebnisse**<br>*Inhalt:* nur die Nutzerstudie (Entscheidung 08.12., ersetzt den Beschluss vom 26.10. und die Entscheidung vom 17.11.: 7.1 entfällt, die Übersicht der Benchmark-Messungen steht als Tabelle in 5.6); Tabellen statt Prosa, je Person eine Zeile. Seitenverteilung seit 10.11. Nach dem Streichen von 7.1 in 07_ergebnisse.tex rücken 7.2 bis 7.7 auf 7.1 bis 7.6 | | **12** (2 S. aus 7.1 frei, Verteilung offen) | 30.11.–11.12. |
+| ~~7.1 Ergebnisse der Benchmark-Messungen~~ entfällt (08.12.)<br>*Inhalt:* Übersichtstabelle nach 5.6 verschoben, Vergleich Benchmark gegen Nutzerstudie nach 8.1 | | ~~2~~ | – |
 | 7.2 Durchführung und Probanden<br>*Inhalt:* was bei der Durchführung vom Plan abwich (Abbrüche, hängende Läufe, fehlende Aufnahmen, Dauer); Zuteilungstabelle je Person | | 1,5 | 30.11.–11.12. |
 | 7.3 Verständnis der Zusammenhänge unter D gegen C<br>*Inhalt:* Hauptfrage Teil 1; mit Interviewzitaten | | 3 | 30.11.–11.12. |
 | 7.4 Freie Erklärung der Änderung<br>*Inhalt:* Hauptfrage Teil 2 | | 1,5 | 30.11.–11.12. |
@@ -112,7 +120,7 @@ damit etwas mehr Platz.
 | 7.6 Ergebnis des Agenten gegen die Prüfliste, C gegen D<br>*Inhalt:* Nebenfrage FF4; Scheiternskriterium Exposé 4.4 | | 2,5 | 30.11.–11.12. |
 | 7.7 Aufwand und Bewertung der Oberfläche<br>*Inhalt:* neu seit 10.11., Nebenfrage FF6: Kuratierzeit, TLX, SUS, Interviewaussagen | | 1 | 30.11.–11.12. |
 | **8 Diskussion** | | **8** | 14.–23.12. |
-| 8.1 Antworten auf die Hauptfrage der Studie und die Forschungsfragen, Einordnung<br>*Inhalt:* Hauptfrage, dann FF1 bis FF6 einzeln, auch die Nebenfragen; Entwicklung der Fragestellung | | 4 | 14.–23.12. |
+| 8.1 Antworten auf die Hauptfrage der Studie und die Forschungsfragen, Einordnung<br>*Inhalt:* Hauptfrage, dann FF1 bis FF6 einzeln, auch die Nebenfragen; Entwicklung der Fragestellung; Vergleich Benchmark-Messungen gegen Nutzerstudie (z. B. hohe Deckung in den Probeläufen gegen die Ergänzungen der Probanden, Suchweg des Agenten in den Sitzungen gegen 5.5), vorgemerkt 08.12. | | 4 | 14.–23.12. |
 | 8.2 Validität und Grenzen<br>*Inhalt:* Stufe 3 weggelassen, acht Personen, Vortest als Suchauftrag, Wertung nicht verblindet, zwei Werkzeugstände; dazu der Pflicht-Block vom 13.11. im Kopf von 8.2 (einzelne Agentenläufe, Sehen und Wählen, Übertragbarkeit) | | 4 | 14.–23.12. |
 | **9 Fazit und Ausblick** | | **3** | 14.–23.12. |
 | 9.1 Fazit<br>*Inhalt:* Beitrag und Entwicklung der Fragestellung (Antwort vom 13.10.) | | 2 | 14.–23.12. |
