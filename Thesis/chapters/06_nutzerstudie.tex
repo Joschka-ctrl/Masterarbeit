@@ -246,7 +246,7 @@ Aufgabe E betrifft Fehlermeldungen, die nach etwa fünf Sekunden verschwinden un
 
 \begin{table}[H]
   \centering
-  \caption{Die zwei gewerteten Aufgaben. Deckung: Anteil der Referenzsymbole, deren Symbolknoten oder Dateiknoten im automatischen Kontext steht, gerechnet an drei Anfragen des Agenten je Aufgabe.}
+  \caption{Die zwei gewerteten Aufgaben. Deckung: Anteil der Referenzsymbole, deren Symbolknoten oder Dateiknoten im automatischen Kontext steht, gerechnet an drei Anfragen des Agenten je Aufgabe. Davon als eigener Knoten: Referenzsymbole, deren eigener Symbolknoten im Kontext steht.}
   \label{tab:aufgaben}
   \small
   \begin{tabularx}{\textwidth}{l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
@@ -255,12 +255,13 @@ Aufgabe E betrifft Fehlermeldungen, die nach etwa fünf Sekunden verschwinden un
     \midrule
     Herkunft & Pull Request vom September 2024, Text entschärft & konstruiert, ohne Patch, Text in dritter Fassung \\
     Ausgangsstand & 19 Commits vor dem aktuellen Stand & aktueller Stand \\
-    Einstiege & Studierendenseite & Team-Set- und Studierendenseite, Meldungsanzeige als weitere mögliche Lesart \\
+    Einstiege & Studierendenseite & Export- und Importseite, Meldungsanzeige als weitere mögliche Lesart \\
     Lösungskern & 3 Dateien, ohne Einstiegsdatei 2 & 2 Dateien, außerhalb der Einstiege je nach Lesart 1 oder 2 \\
     Verständnisstellen & 5 & 7 \\
     Referenzsymbole & 7 & 9 \\
     Zulässige andere Orte & 2 & 3 \\
     Deckung je Anfrage & 7, 7, 7 von 7 & 9, 8, 8 von 9 \\
+    davon als eigener Knoten & 5, 6, 5 von 7 & 8, 5, 7 von 9 \\
     Spielraum bei der Deckung & \textcolor{red}{in allen drei Anfragen vollständig} & \textcolor{red}{in zwei von drei Anfragen eine Datei nachholbar} \\
     Umgebung & Backend mit lokalem Canvas-Mock, Import gelingt & Backend ohne Mock, Import scheitert \\
     \bottomrule

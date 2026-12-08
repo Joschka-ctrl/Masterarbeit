@@ -10,18 +10,25 @@ Nachtrag 17.11.2026: Die Ergebnisse der Benchmark-Messungen stehen je Messung in
 7.1 ist nur noch die Übersicht (Zeilen zu Kap. 5, Kap. 7 und 7.1 in der Tabelle, Nachtrag
 unter den Notizen vom 26.10.).
 
-## Heute, 22.11.
+## Heute, 07.12.
 
-Block 16.–27.11. laut Plan: Kap. 5 ganz, 5.1 bis 5.6 (16 S. in 10 Arbeitstagen). Stand:
-Kap. 4 geschrieben (19 Seiten im PDF, Kürzung offen), 6.1 bis 6.6 geschrieben (13 Seiten im
-PDF bei 10 Seiten Budget) und gegengelesen (Stand 16.11.), die offenen Punkte der Durchsicht
-vom 13.11. bleiben für 30.11.–11.12. (TODO.md). Von Kap. 5 stehen die Kapiteleinleitung und
-5.1 (geschrieben und gegengelesen am 16.11., 3,6 Seiten im PDF bei 3 Seiten Budget, Kürzung
-nach 5.3 und 5.4) sowie 5.2 (geschrieben 20.11., am 22.11. im PDF gelesen und überarbeitet,
-rund 4,3 Seiten im PDF bei 3 Seiten Budget, davon gut eine halbe Seite Leerraum auf S. 31,
-kein ungelesen-Kasten mehr). 4.4 am 20.11. um den Dateinamen-Rückfall ergänzt (Satz und Zeile in
-tab:abrufparameter). Rückstand etwa 3 Arbeitstage: offen 5.3 bis 5.6 (10 S.) in den
-fünf Arbeitstagen 23.–27.11., also 2 S. je Tag statt 1,6.
+Block 30.11.–11.12. laut Plan: Kap. 7 (14 S.), Kap. 6 auf den gefahrenen Stand bringen und
+von 13 auf 10 S. kürzen, Auswertung der Studie abschließen. Meilenstein 11.12.: Kap. 5 und 7
+fertig.
+
+Stand (Seiten im PDF vom 06.12.): Kap. 4 geschrieben (S. 5–23, 19 S. bei 12 S. Budget,
+Kürzung 24.12.–06.01.). Kap. 5: 5.1 bis 5.5 geschrieben (S. 24–41, rund 18 S. bei 14 S.
+Budget für 5.1–5.5): 5.1 rund 4 S., 5.2 rund 5 S., 5.3 rund 4 S. (mit der FF5-Messung vom
+26.11., eingebaut 06.12., Vorspann von Kap. 5 und 5.3 noch im ungelesen-Kasten), 5.4 rund
+3 S. (gegengelesen 01.12.), 5.5 rund 2 S. (teilweise rot), 5.6 geschrieben 07.12. (rund
+2 S., im PDF noch nicht gelesen). Kap. 6
+geschrieben (S. 43–53, 11 S. bei 10 S. Budget), Anpassung an den gefahrenen Stand und die
+Punkte der Durchsicht vom 13.11. offen (TODO.md). Kap. 7 nur Überschriften. Studie: Material
+für die Auswertung vollständig, Auswertung nach Plan Auswertung Nutzerstudie.md offen. Kap. 8
+und 9 nur Gerüst, Kap. 1–3 Stand Exposé (beides laut Plan 14.–23.12.).
+
+Offen bis 11.12. (fünf Arbeitstage, 07.–11.12.): Auswertung der Studie, Kap. 7
+(14 S.), Kap. 6 anpassen und kürzen.
 
 - [x] 5.1 Wie gemessen wird – beginnen (3 S.)
 - [x] 5.2 Entwicklung des Abrufs auf SWE-bench – schreiben (3 S.)
@@ -31,7 +38,14 @@ fünf Arbeitstagen 23.–27.11., also 2 S. je Tag statt 1,6.
   - [x] Tabelle tab:kurzmessungen neu in Zahlenform mit drei Gruppen, Umbruch und leere Seite behoben (22.11.)
   - [x] restliche ungelesen-Kästen aufgelöst (Überleitung zur Tabelle neu, Marker vor tab:kurzmessungen entfernt, 22.11.)
 - [ ] 5.2 – Leerraum auf S. 31 (Tabelle tab:kurzmessungen mit [H]), ggf. [tbp]
-- [ ] 5.3 Agentenverhalten (AP8) – schreiben (3 S.)
+- [x] 5.3 Agentenverhalten (AP8) – schreiben (3 S.), FF5-Messung eingebaut 06.12.
+- [x] 5.4 Ferne Aufgaben: Hard-Slice – schreiben, gegengelesen 01.12.
+- [x] 5.5 Seed-Änderung und Tests als Gold – schreiben
+- [x] 5.6 Zusammenhänge und Überleitung zur Studie – schreiben (2 S.), geschrieben und eingesetzt 07.12.
+- [ ] 5.6 – im PDF lesen (Länge prüfen, rund 880 Wörter)
+- [ ] Auswertung der Studie (Plan Auswertung Nutzerstudie.md)
+- [ ] Kap. 7 – schreiben (14 S.)
+- [ ] Kap. 6 – auf den gefahrenen Stand bringen und kürzen (TODO.md)
 - [ ] 4.5 – Bildschirmfoto der Oberfläche im stufenweisen Modus aufnehmen (Stufe 2 oder 3, ein Knoten angeklickt, Detailansicht mit Begründungsblock sichtbar), beschriften, einbinden (KLÄREN-Marker im Text) (vom 13.11. mitgenommen)
 - [ ] 4.5 – JSON-Auszug des Kontextblocks als Abbildung: Lauf auswählen, auf einen Seed, einen Nachbarn mit via und eine Kante kürzen (KLÄREN-Marker im Text) (vom 13.11. mitgenommen)
 
@@ -42,7 +56,7 @@ Graphschema (fig:graphschema).
 
 Umfang: 90 Seiten Haupttext ohne Verzeichnisse und Anhang. Kapitelzeilen tragen die Summe,
 9 Seiten bleiben als Reserve und gehen am Ende dahin, wo die Studie sie braucht. „Text“:
-x = liegt vor (aus dem Exposé vom 21.08.2026), g = geschrieben (Stand 22.11.).
+x = liegt vor (aus dem Exposé vom 21.08.2026), g = geschrieben (Stand 07.12.).
 
 Zeilenabstand: Die Budgets wurden für 1,5-zeiligen Satz aufgestellt. Seit der Umstellung
 auf einfachen Zeilenabstand (12 pt, Vorgabe Betreuer) passt auf eine Seite etwa 13 Prozent
@@ -75,14 +89,14 @@ damit etwas mehr Platz.
 | 4.4 Umsetzung: Abrufpipeline in vier Stufen<br>*Inhalt:* bisher 4.3 | g | 2,5 | geschrieben |
 | 4.5 Umsetzung: Betriebsmodi, Oberfläche und Rückgabeform<br>*Inhalt:* bisher 4.4 und 4.5 zusammengelegt; mit Studienseite; JSON, Entscheidung 24.09. | g | 2,5 | geschrieben; Abbildungen 13.11. |
 | 4.6 Grenzen<br>*Inhalt:* dazu Agentenanfrage 08.10. (Trainingswissen) | g | 1 | geschrieben |
-| **5 Evaluation ohne Nutzer: Messungen auf SWE-bench** (im Plan bisher „Vormessungen“, im Text „Benchmark-Messungen“)<br>*Inhalt:* Vorgehen, Entwicklung und Ergebnis je Messung (Entscheidung 17.11., ersetzt in diesem Punkt den Beschluss vom 26.10.); Übersicht in 7.1, volle Tabellen in den Anhang. Stand 22.11.: Kapiteleinleitung, 5.1 und 5.2 geschrieben, 5.2 im PDF gelesen | | **16** | 16.–27.11. |
+| **5 Evaluation ohne Nutzer: Messungen auf SWE-bench** (im Plan bisher „Vormessungen“, im Text „Benchmark-Messungen“)<br>*Inhalt:* Vorgehen, Entwicklung und Ergebnis je Messung (Entscheidung 17.11., ersetzt in diesem Punkt den Beschluss vom 26.10.); Übersicht in 7.1, volle Tabellen in den Anhang. Stand 07.12.: Kapiteleinleitung und 5.1 bis 5.6 geschrieben (5.1 bis 5.5 rund 18 S. im PDF, 5.6 am 07.12.) | g | **16** | 16.–27.11. |
 | 5.1 Wie gemessen wird<br>*Inhalt:* Aufgaben (SWE-bench, Gold gleich Patch), Bedingungen, Messgrößen, Statistik (Vorzeichentest, Bootstrap), Vorregistrierung und Holdout, Nachweis (Messbäume, Pfad-Audit, eingefrorenes Binary, Provenance) | g | 3 | geschrieben 16.11. (3,6 S. im PDF), Kürzung 30.11.–11.12. |
 | 5.2 Entwicklung des Abrufs auf SWE-bench<br>*Inhalt:* Seed-Fix ausführlich, die übrigen Messungen je ein bis drei Sätze (Frage, Antwort, Änderung am Werkzeug); weitere Versuche als Tabelle tab:kurzmessungen (Entscheidung 20.11.), Holdout-Regel als Tabelle tab:holdout-regel (22.11.) | g | 3 | geschrieben 20.11., im PDF gelesen und überarbeitet 22.11. |
-| 5.3 Agentenverhalten (AP8)<br>*Inhalt:* dazu Agentenläufe auf teamable 05.10. und 09.10. als Entwicklungsmessung | | 3 | 16.–27.11. |
-| 5.4 Ferne Aufgaben: Hard-Slice<br>*Inhalt:* Bestätigungsmessung, alter Default | | 3 | 16.–27.11. |
-| 5.5 Seed-Änderung und Tests als Gold<br>*Inhalt:* Entwicklungswert, neuer Default, Stand der Studie | | 2 | 16.–27.11. |
-| 5.6 Zusammenhänge und Überleitung zur Studie<br>*Inhalt:* Bilanz, was die Messungen nicht beantworten, Begründung des Schwerpunkts der Studie (Pflicht-Block in den Notizen von 5.6, 13.11.) | | 2 | 16.–27.11. |
-| **6 Nutzerstudie** (im Plan bisher „Studiendesign“)<br>*Inhalt:* Bögen, Prüflisten und Leitfaden in den Anhang. Stand 13.11.: 6.1 bis 6.6 geschrieben, 13 Seiten im PDF; Hauptfrage am 13.11. neu gefasst; Durchsicht am 13.11., offene Punkte in TODO.md | g | **10** | geschrieben; 30.11.–11.12. auf den gefahrenen Stand bringen und kürzen |
+| 5.3 Agentenverhalten (AP8)<br>*Inhalt:* dazu Agentenläufe auf teamable 05.10. und 09.10. als Entwicklungsmessung; seit 06.12. mit der FF5-Messung vom 26.11. (Form der Übergabe) | g | 3 | geschrieben (rund 4 S. im PDF), FF5 eingebaut 06.12. |
+| 5.4 Ferne Aufgaben: Hard-Slice<br>*Inhalt:* Bestätigungsmessung, alter Default | g | 3 | geschrieben, gegengelesen 01.12. |
+| 5.5 Seed-Änderung und Tests als Gold<br>*Inhalt:* Entwicklungswert, neuer Default, Stand der Studie | g | 2 | geschrieben (teilweise rot) |
+| 5.6 Zusammenhänge und Überleitung zur Studie<br>*Inhalt:* Bilanz, was die Messungen nicht beantworten, Begründung des Schwerpunkts der Studie (Pflicht-Block in den Notizen von 5.6, 13.11.) | g | 2 | geschrieben 07.12., gegengelesen, im PDF noch nicht gelesen |
+| **6 Nutzerstudie** (im Plan bisher „Studiendesign“)<br>*Inhalt:* Bögen, Prüflisten und Leitfaden in den Anhang. Stand 07.12.: 6.1 bis 6.6 geschrieben, 11 Seiten im PDF (13.11.: 13 Seiten); Hauptfrage am 13.11. neu gefasst; Durchsicht am 13.11., offene Punkte in TODO.md | g | **10** | geschrieben; 30.11.–11.12. auf den gefahrenen Stand bringen und kürzen |
 | 6.1 Fragen der Studie und ihre Herkunft aus den Benchmark-Messungen<br>*Inhalt:* Hauptfrage mit zwei Teilen (Zusammenhänge verstehen, Änderung nachvollziehen), drei Nebenfragen (FF3, FF6, FF4) | g | 1,5 | geschrieben, Abweichungen 30.11.–11.12. |
 | 6.2 Bedingungen C und D | g | 1 | geschrieben, Abweichungen 30.11.–11.12. |
 | 6.3 Aufgaben auf teamable<br>*Inhalt:* Referenzkontext, Spielraum je Aufgabe (13.10.) | g | 2 | geschrieben, Abweichungen 30.11.–11.12. |
