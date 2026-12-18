@@ -15,6 +15,10 @@ Verweise, die nicht passen (Fundstelle fehlt, Datei nicht vorhanden, Inhalt übe
 - [ ] Werkzeug-Repo eval/tasks/teamable-frontend-74/erklaeren.md und -E/erklaeren.md, Abschnitt Aussagenliste (Z. 21–22): "vom Agenten bereits genannt (Zusammenfassung oder Diff der Sitzung enthielt die Aussage ...)". Fließtext 6.4 und tab:studienfragen Zeile 2 sagen "in der Zusammenfassung enthalten". Entschieden 24.11.: nur die Zusammenfassung, erklaeren.md anpassen
 - [x] (06.12.: 4.5 nennt jetzt die Haiku-Nachzählung auf den FF5-Blöcken, JSON ohne Legende 4.130 gegen Baum 3.702, rund 12 Prozent) 04 Z. 376 (4.5): "JSON im Mittel 12 Prozent mehr Tokens als der eingerückte Baum (4.130 gegen 3.682)" und "1 Prozent mehr als die nicht eingerückten Kontextblöcke". Passt nicht zu den FF5-Blöcken vom 26.11. (results-ff5-sonnet-20261126j, die gemessenen, 21 Aufgaben): J 4.117, T 2.640, F 3.149 im Mittel, J also 56 Prozent länger als T (Holdout: J 3.963, T 2.568, 54 Prozent). Der heutige Baum ist kompakter als der damals gemessene. Zahl neu belegen oder ausdrücklich auf den alten Stand beziehen
 - [ ] 07 Notiz 7.6 (Z. 72) legt das Scheiternskriterium des Exposés nach 7.6, 08 Z. 11 (NEU 06.11.) nur nach 8.1 mit dem Satz, dass die Arbeit es nicht mehr trägt. Notizen widersprechen sich; beim Schreiben entscheiden
+- [ ] Zeitplan und Gliederung Z. 135 bis 137 nummeriert Kapitel 7 noch mit 7.1 Benchmark: Eingriffe 7.5, Ergebnis des Agenten 7.6, Aufwand 7.7. In 07_ergebnisse.tex (seit 08.12. ohne Benchmark) sind es 7.4, 7.5 und 7.6. Zeitplan nachziehen (gefunden 15.12. beim Entwurf von 7.5)
+- [x] (15.12. nachgezogen: Schalter in allen acht Zeilen zu #74, TOAST_LIMIT bei E; übrige Zellen gegen die Prüflisten geprüft) studie\auswertung\ergebnisse\uebersicht\agentenergebnis.md (ohne Freigabevermerk): Spalte Lösungsweg nennt den Schalter für die Spalte nur bei P04 und P10, laut Prüflisten haben ihn alle acht Läufe zu #74. Für 7.5 gelten nur die Prüflisten (gefunden 15.12.)
+- [ ] 06 Z. 308 und Z. 521 (VERWEISE-Notizen): "7.3 bis 7.6 und der neue Abschnitt zum Aufwand". Der Abschnitt zum Aufwand ist seit 08.12. selbst 7.6 (sec:erg-aufwand). Notizen nachziehen (gefunden 15.12. beim Entwurf von 7.6)
+- [ ] TODO "Verweise", zwei Punkte zu "07 Notiz 7.6 (Z. 72)" (Scheiternskriterium Exposé): Die Notiz steht nicht mehr über 7.6 (07_ergebnisse.tex, Stand 15.12.). Punkte prüfen und schließen oder auf 8.1 umstellen
 
 ## Kapitel 4
 
@@ -71,6 +75,8 @@ Verweise, die nicht passen (Fundstelle fehlt, Datei nicht vorhanden, Inhalt übe
 
 ## Kapitel 6
 
+- [ ] 6.1 (Z. 115) – Nebenfrage FF3 lautet "… und wird er dadurch besser oder schlechter (FF3)?". Besser oder schlechter misst die Studie nicht, gemessen wird die Veränderung. An 7.4 angleichen (seit 17.12.: "wie die Probanden den vorgeschlagenen Kontext veränderten und wie sich dadurch seine Deckung, Größe und Zusammensetzung änderten"), beim nächsten Lesen von 6.1. Dabei mit dem Wortlaut von FF3 im Exposé abgleichen
+
 - [x] 6.4/6.6 – Aussagenlisten und Auswertung im Studienordner (erklaeren.md) auf Beschluss vom 10.11. anpassen: zusätzlich genannte Aussagen auch bei vorhandener Antwortoption erfassen und diese Herkunft gesondert markieren; gegebenenfalls bisherige Auswertungen nachziehen. (erledigt 11.11.: beide erklaeren.md im Werkzeug-Repo, nicht committet, mit Zählregel 10.11., Grundwert entfallen, Fenster schließen/Chrome minimieren; P03 12-/13-geliefert-*.md nachgezogen, Zahlen unverändert, weil P03 keine zusätzliche Aussage nannte. P04 und P05 haben noch keine Wertung)
 
 - [x] 6.4 / Anhang – Vollständige Fragebögen, Auswertungsschlüssel und Prüflisten im Anhang app:frageboegen aufnehmen und mit den tatsächlich verwendeten Materialien abgleichen. (erledigt 11.11.: Bögen der Sitzungen P03, P04, P05 nach Entfernen der Antworten wortgleich mit den Vorlagen im Werkzeug-Repo; Anhang boegen/*.tex, Schlüssel, Aussagenlisten, Erklär-Anweisung und Interviewfragen stimmen mit Vorlagen und Ablauf überein. PG lief mit der alten Reihenfolge, Teil A vorn, Wortlaut der Items laut Commit 628b04f unverändert. Einzige Abweichung im Anhang: TLX-Teil mit Ankern als Tabelle und umformuliertem Einleitungssatz; in den Sitzungen stand "Hohe Zahl heißt in allen sechs Zeilen: schwerer." und die Anker je Zeile, z. B. "0 heißt keinen, 100 heißt sehr starken" statt "keinen Zeitdruck / sehr starken Zeitdruck". Bei Bedarf wortgetreu machen)
@@ -104,11 +110,11 @@ Notizen am 05.11. als Gesamtkonzept neu gefasst (06_nutzerstudie.tex, Kopf des K
 - [x] Anhang A – Aufgabentexte #79, #74 und E am Studienrechner mit den tatsächlich verwendeten Aufgabenblättern wortgenau vergleichen und gegebenenfalls korrigieren. Die Texte im Anhang wurden aus den WORTLAUT-Notizen in 06_nutzerstudie.tex übernommen. (erledigt 11.11.: Prompts C und D, #74 und E wortgleich mit eval/tasks/*/prompts.md, mit der ersten Nachricht aller Studientranskripte und mit den Aufgabenblättern aller Sitzungsordner; einzige Abweichung #79, dort fehlte der Absatz vor "The navigation should be rendered", im Anhang ergänzt)
 - [ ] 6.4/1.6 – KI-Nutzung in der Auswertung kennzeichnen: lokale Transkription (faster-whisper) und Vorschläge eines lokalen Modells (qwen3:8b) für Erklären und Interview, Wertung bleibt bei der Sitzungsleitung (studie\auswertung\README.md)
 - [x] 6.5 – Einwilligung: verschickte Fassung am 07.11. aus dem Rücklauf-PDF gesichert, Wortlaut in 06_nutzerstudie.tex (6.5 WORTLAUT); für den Anhang von dort übernehmen
-- [ ] 6.5 – Entwickler-Sitzungen: ob PG (22.10., alter Ablauf) als Entwickler 1 zählt, ob P01 noch läuft, Termin Entwickler 2 (P02). Zweite Gruppe entfällt (29.10. entschieden, nur dieses Teamprojekt)
+- [ ] 6.5 – Entwickler-Sitzungen: ob PG (22.10., alter Ablauf) als Entwickler 1 zählt, ob P01 noch läuft, Termin Entwickler 2 (P02). Zweite Gruppe entfällt (29.10. entschieden, nur dieses Teamprojekt). Stand 08.12.: PG ist Pilot, P01 hatte keine Sitzung, P02 (Entwickler 2) lief am 27.11. 6.5 braucht einen Satz, der P02 als Entwickler einführt (7.1 nennt "zwei geplante Entwicklersitzungen, eine fand statt")
 - [x] 6.5 – Plan-Satz "Pseudonym in Reihenfolge des Rücklaufs" an den gefahrenen Stand anpassen (P03 lief am 03.11. vor P01 und P02) (geprüft 13.11.: der Fließtext von 6.5 sagt bereits "in der Reihenfolge der Terminanmeldung" und "für jedes Pseudonym vorab festgelegt", das deckt sich mit der Notiz in 6.5; der Plan-Satz steht nur noch in den Notizen)
 - [ ] 6.6 – Schwelle und Tabellen:
   - [x] Schwelle für "angesehen" festgelegt: Anzeige ab 300 ms, steht in 6.4 (Kontext und Ergebnis des Agenten)
-  - [ ] Umgang mit PG und den Entwicklern in den Tabellen
+  - [ ] Umgang mit PG und den Entwicklern in den Tabellen (08.12.: in tab:durchfuehrung in 7.1 eigene Zeilen ohne Werte. Ob P02 in 7.2 bis 7.6 eigene Werte bekommt, ist offen, Kommentar OFFEN vor 7.2)
 - [x] 6.4/6.6 – Hauptkennzahl geändert (08.11., aus der Methodik-Notiz research_notes/Forschungsfragen und Methodik/methodik.md): Zuwachs über alle fünf Vorher/Nachher-Items statt nur über die nicht gelieferten. Grund: die Einteilung geliefert entsteht nach dem Lauf, der Lauf hängt in D vom kuratierten Kontext ab, C und D hätten verschiedene Items erfasst (Selektion nach der Behandlung, Montgomery/Nyhan/Torres 2018, AJPS, DOI 10.1111/ajps.12357). Schichten geliefert/nicht geliefert bleiben als Mechanismus daneben, Markierung je Sitzung wie bisher. In 6.4 geschrieben (zwei Sätze, Grund und Planabweichung kommen in 6.6), teils zählt zu nicht geliefert (6.4), Erklären-Schichtung übernommen/eigenständig als beschreibend gekennzeichnet; 6.6-Gerüst, tab:messgroessen, Kopfzahl-Kommentar 6.1 und Grenzenliste nachgezogen; 6.1 letzter Absatz: Dopplung zur Kontextgüte entfernt, "Richtung je Person" zu "Unterschiede je Person, getrennt nach Abfolge", zwei Semikolons aufgelöst
 - [ ] 6.6/8.2 – Abweichung vom Plan E1 (Hauptkennzahl):
   - [x] entschieden 16.11.: 6.6 nennt nur den Stand der Hauptkennzahl, ohne Datum und Planabweichung (alter Wortlaut als Kommentar in 6.6)
@@ -123,8 +129,11 @@ Notizen am 05.11. als Gesamtkonzept neu gefasst (06_nutzerstudie.tex, Kopf des K
   - [x] die Begründung für "kein Test" (6.6, 13.11., bisher nur die kleine Stichprobe. Ausbau steht unten als eigener Punkt)
   - [x] die Markierung "genannt" durch die Sitzungsleitung in Kenntnis der Bedingung (6.4, 13.11.)
   - [ ] alle drei auch in 8.2
+- [ ] 7.1 – PG und P02 auswerten und in tab:durchfuehrung Kuratierzeit, vorher gelesen und Störung eintragen (stehen noch als Strich; Satz zum Strich in der Notiz am 09.12. gestrichen).
+- [ ] 6.5 – Als Teil des Ablaufs mit einem Satz nennen: Vor dem Vorher-Bogen zeigt die Sitzungsleitung das Problem der Aufgabe im Browser (so in allen acht Sitzungen, bei beiden Aufgaben). Am 09.12. aus 7.1 gestrichen, weil 6.5 keine Regel nennt, von der das abwiche.
+- [ ] 6.5 – Zweite Entwicklersitzung (P02, 27.11.) mit einem Satz nennen; bisher steht in 6.5 nur der Pilot PG als Entwickler. 7.1 nennt seit 09.12. „zwei Entwickler, PG im Pilot und P02 in einer eigenen Sitzung“.
 - [ ] 6.5/6.6 – Dritte gefahrene Sitzung in den Kommentaren von Kapitel 6 nachtragen (dort stehen nur P03 und P04).
-- [ ] Kap. 6 – 30.11.–11.12. auf den gefahrenen Stand bringen: Zeitgrenzen der Bögen (4 und 5 min) wurden bei P03 und P04 nicht gehalten (Nachher-Bogen 5 bis 8 min), Zwischenablage bei P04 defekt; Mitschriebe unter studie\probanden\<Kennung>-sitzung\01-mitschrieb.md
+- [ ] Kap. 6 – 30.11.–11.12. auf den gefahrenen Stand bringen: Zeitgrenzen der Bögen (4 und 5 min) wurden bei P03 und P04 nicht gehalten (Nachher-Bogen 5 bis 8 min), Zwischenablage bei P04 defekt; Mitschriebe unter studie\probanden\<Kennung>-sitzung\01-mitschrieb.md (08.12.: Bogenzeiten, Zwischenablage und übrige Störungen stehen jetzt in 7.1. In 6.5 reicht ein Verweis auf sec:durchfuehrung)
 
 Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
 
@@ -203,6 +212,31 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
   - [ ] überholte Blöcke löschen (OFFEN in 6.4, zweite Fassung, Fassung vor der Straffung, Feedbackrunde a bis c)
   - [ ] PFLICHT-Block 6.6 abhaken, wenn die roten Stellen gegengelesen sind
 
+## Kapitel 7
+
+- [x] 7.1 Durchführung und Probanden (sec:durchfuehrung) geschrieben, gegengelesen und eingesetzt 08.12. (rot). Text mit tab:durchfuehrung (Paar, zuerst, Rolle, Kuratierzeit D laut Mitschrieb und Export, vorher gelesen, Störung t/m)
+- [ ] 7.1 – Kommentare des Autors nach dem Durchlesen einarbeiten
+- [ ] 7.1 – im PDF ansehen: tab:durchfuehrung mit [H], Breite, Anmerkung unter der Tabelle
+- [ ] 7.1 – Rückfragen bei P10 während des Vorher-Bogens (Mitschrieb P10 Z. 21, Hinweis beim Import erklärt) vorerst nicht berichtet (08.12.), eventuell später
+- [ ] 7.2 bis 7.6 – ob P02 (Entwickler) mit eigenen Werten erscheint (Kommentar OFFEN vor 7.2)
+- [ ] 7.x – Interviewnachfragen zu Frage 3 und 4 stehen bewusst nicht in 7.1 (08.12., halbstrukturiertes Interview, Nachfragen nicht immer nach Wortlaut). Wo Antworten zu Frage 3 oder 4 ausgezählt werden, die Zahl der Antworten nennen. Nicht dokumentiert: Nachfrage zu Frage 3 in sechs Sitzungen (P03, P04, P06, P08, P09, P10), zu Frage 4 in fünf (P03, P05, P06, P07, P10). Bei einer Nachfrage zu Frage 4 gab die Sitzungsleitung eine Deutung vor, der der Proband zustimmte
+- [ ] 6.4 – Nachfragen im Interview als möglich formulieren ("konnte nachfragen"), passend zu 7.1
+- [ ] studie\auswertung\ergebnisse\offene-punkte.md Punkt 31 (Autor): nennt zwei Exportzeiten über 900 s (P07, P10), es sind drei (auch P03, 15:27). 7.1 sagt drei
+- [x] 7.2 Verständnis der Zusammenhänge (sec:verstaendniszuwachs) entworfen und eingesetzt 09.12. (rot): tab:verstaendnis, fig:verstaendnis (Platzhalter), tab:uebergaenge, tab:zusammenfassung; Zahlen aus studie\auswertung\ergebnisse\kennzahlen.md, gegen die Quellen gegengeprüft
+- [ ] 7.2 – Kommentare des Autors nach dem Durchlesen einarbeiten
+- [x] 7.2 – Linienbild gestrichen 09.12. (Haupttabelle zeigt vorher und nachher je Bedingung), tab:auswertung in 6.6 nachgezogen
+- [x] 7.2 – 09.12.: Balkenbild fig:antworten (richtig, falsch, weiß nicht, vorher und nachher je Bedingung) vor der Übergangstafel ergänzt; tab:zusammenfassung in Anhang E.2 (app:zusammenfassung) verschoben, Kernwerte im Text
+- [x] 6.6 – tab:auswertung: "Tabelle je Person, Balkenbild der Antworten und Übergangstafel" (09.12.)
+- [x] 7.2 – Übergangstafel durch Flussdiagramm fig:uebergaenge ersetzt (09.12., fig:antworten, fig:uebergaenge, tab:verstaendnis und tab:zusammenfassung (Anhang) erzeugt mit studie\auswertung\ergebnisse\skripte\kapitel7-antworten.py direkt aus antworten.csv nach Thesis\figures\ (läuft über Thesis\latexmkrc automatisch bei jedem Übersetzen mit latexmk)); 6.6 Fließtext und tab:auswertung nachgezogen
+- [x] 7.2 – 11.12.: Zahlenkaskaden im Text durch Abbildungen ersetzt: fig:zuwachs (Zuwachs je Proband) und fig:gegenproben (Hauptkennzahl, Auslassprobe, Kontrollfragen), beide aus kapitel7-antworten.py; Balkenbild und Flussdiagramm bleiben; Einordnung nach Zusammenfassung gekürzt, Einzelwerte nur in tab:zusammenfassung; tab:auswertung in 6.6 nachgezogen. Altes Skript in studie\auswertung\ergebnisse\alt-20261210
+- [x] 7.2 – 11.12.: tab:verstaendnis nach Aufgabe gegliedert (Spalte „unter“ je Zeile, ohne Paar-Zwischenzeilen und ohne „zuerst“, steht in tab:durchfuehrung); alle Zahlen im Fließtext von 7.2 als \zahl{...} aus figures/zahlen-7-2.tex, erzeugt von kapitel7-antworten.py aus antworten.csv, das Skript prüft die an die Zahlen geknüpften Aussagen und bricht sonst ab
+- [ ] 7.2 – optional: Antwortmatrix aller 72 Antworten in den Anhang, erst nach dem Durchlesen entscheiden
+- [ ] 7.2 – im PDF ansehen: tab:verstaendnis und tab:zusammenfassung (Übersetzen 09.12. ohne Overfull in Kap. 7)
+- [ ] Anhang E – Tabellen E.1 und E.2 durchsehen (11.12.)
+- [ ] 7.2 – Teil A der Bögen (Wiedererkennen): ob 6.4 eine Auswertung zusagt und wo sie berichtet wird; kennzahlen.md enthält nur Teil B
+- [ ] 7.2 oder 8 – Aufteilung der Nachher-Antworten nach Reihenfolge (D zuerst: 4 weiß nicht, 8 falsch von 18) berichten? Nicht in 6.6 zugesagt, nicht in kennzahlen.md
+- [ ] 6.6 – "thematisch ausgewertet, mit Zitaten" an sinngemäße Wiedergabe anpassen (offene-punkte.md Punkt 23)
+
 ## Kapitel 2
 
 - [ ] 2.3 – Abschnitt "Semantische und lexikalische Suche" schreiben (Notizen in 02_grundlagen.tex), Budget mit 2.1/2.2 klären
@@ -269,6 +303,8 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
 - [ ] 8.1 – Exposé-Kriterium gegen die Annahme der Arbeit (Ausschöpfungsgrad nahe null und kein Vorteil bei den Akzeptanzkriterien; Ex 02_forschungsfragen, letzter Absatz) bei FF2 bis FF4 benennen und sagen, dass es die Arbeit nicht mehr trägt. Am 06.11. aus 6.1 gestrichen, steht sonst nirgends in der Thesis (1.5 hat es nicht)
 
 - [ ] 8.1 – FF5 gegen die Literatur, Entwurf im Plan FF5 Einbau.md (4.11). Vorher pusch2026hitlkgqa und ouyang2024repograph am PDF prüfen, He et al. und Sclar et al. optional (Plan Abschnitt 5)
+- [ ] 8 – prüfen, ob in die Diskussion: Unter D nach dem Lauf seltener „weiß ich nicht“ (12 gegen 19 von 36), mehr falsche Antworten (12 gegen 6), davon 7 von P08 und P09 (7.2, Absatz zu fig:antworten). Nur als Beobachtung mit Einschränkung (acht Probanden, verschiedene Aufgaben unter C und D, hängt an zwei Personen), keine Ursache behaupten
+- [ ] 8 – prüfen, ob in die Diskussion oder 8.2 (Grenzen): Bei E nannten alle acht Probanden A3 (Begrenzung auf eine Meldung), keiner A7 (zentrale Änderung gilt für alle Fehlermeldungen), obwohl alle acht Zusammenfassungen beide ganz nannten (7.3). A3 beantwortet genau die Frage „warum war es vorher so“ aus der Anweisung zur freien Erklärung, A7 passt eher zu „worauf muss er achten“. Möglicher Einfluss des Wortlauts der Anweisung; in 7.3 bewusst nicht gedeutet (16.12.)
 
 ## Kapitel 9
 

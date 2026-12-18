@@ -170,11 +170,14 @@ Eine richtige Antwort zählt einen Punkt, eine falsche Antwort und „weiß ich 
     E, 2 & b & Hauptkennzahl & \texttt{variant: \textquotedbl{}destructive\textquotedbl{}} in \texttt{useExportTeamSetLms} \\
     E, 3 & c & Hauptkennzahl & zwei \texttt{toast}-Aufrufe in \texttt{useImportStudentsFromLms} \\
     E, 4 & b & Hauptkennzahl & fester Text im \texttt{onError} von \texttt{useImportStudentsFromLms} \\
-    E, 5 & b & Kontrollfrage & Voreinstellung von \texttt{@radix-ui/react-toast}, ohne Knoten im Graphen \\
+    E, 5 & b\textcolor{red}{\textsuperscript{1}} & Kontrollfrage & Voreinstellung von \texttt{@radix-ui/react-toast}, ohne Knoten im Graphen \\
     E, 6 & c & nur nachher & \texttt{RootLayout} bindet \texttt{Toaster} ein \\
     E, 7 & a & nur nachher & \texttt{toast} vor \texttt{mutateAsync} in \texttt{useImportStudentsFromLms} \\
     \bottomrule
   \end{tabularx}
+
+  \raggedright\footnotesize
+  \textcolor{red}{\textsuperscript{1} Im Nachher-Bogen gilt auch a als richtig, wenn der Agent der Sitzung die Anzeigedauer als feste Zahl ins Projekt geschrieben hat. Das war bei P03 und P05 der Fall, beide unter D.}
 \end{table}
 
 \begin{table}[htbp]
@@ -440,3 +443,18 @@ Die Läufe liefen über ein Abonnement. Zu den Preisen der API hätten sie 22,31
 % Angelegt am 04.11., damit der Verweis aus 4.5 auflöst. Inhalt noch offen:
 % Modultabelle mit Zeilenzahlen (Quelle: codebase-graph/docs/tool-beschreibung.md,
 % vor dem Eintragen neu zählen).
+
+\section[Zuwachs nach Nennung in der Zusammenfassung]{\textcolor{red}{Zuwachs nach Nennung in der Zusammenfassung}}
+\label{app:zusammenfassung}
+% 09.12.: aus 7.2 hierher verschoben (nur Einordnung, kleine Gruppen); 7.2 nennt die Kernwerte im Text. 10.12.: Tabelle um die zweite Zuordnung („teils“ als genannt) erweitert, 7.2 nennt alle Anzahlen im Text.
+
+\textcolor{red}{Der Zuwachs ist je Aufgabe, Bedingung und Gruppe über die Antworten zusammengezählt: richtige Antworten nachher minus vorher, geteilt durch die Zahl der Antworten in der Gruppe. In dieselbe Gruppe gehen unter C und D verschiedene Fragen ein. Im oberen Teil der Tabelle zählen teils genannte Fragen wie in Abschnitt~\ref{sec:messung} zu den nicht genannten, im unteren Teil zum Vergleich zu den genannten.}
+
+\begin{table}[H]
+  \centering
+  \caption{\textcolor{red}{Zuwachs danach, ob die Zusammenfassung des Agenten die Frage nennt (Abschnitt~\ref{sec:verstaendniszuwachs})}}
+  \label{tab:zusammenfassung}
+  \small
+  % Inhalt und Fußnote erzeugt von studie\auswertung\ergebnisse\skripte\kapitel7-antworten.py aus antworten.csv
+  \input{figures/tab-zusammenfassung}
+\end{table}

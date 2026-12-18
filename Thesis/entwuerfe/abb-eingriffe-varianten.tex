@@ -1,0 +1,85 @@
+\documentclass[12pt,a4paper]{scrartcl}
+\usepackage[ngerman]{babel}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{geometry}\usepackage{tikz}\usepackage{xcolor}\usepackage{graphicx}
+\geometry{top=2.5cm,bottom=2.5cm,left=3cm,right=2.5cm}
+\definecolor{zfJa}{HTML}{6F8FAF}\definecolor{zfTeils}{HTML}{CBD8E5}
+\definecolor{stA}{HTML}{257DE0}\definecolor{stB}{HTML}{F47230}\definecolor{stC}{HTML}{9AA0A6}\definecolor{stD}{HTML}{3A3F45}
+\definecolor{stCh}{HTML}{DADDE0}
+\def\fig{C:/Users/peete/Documents/JPE/Masterarbeit/Text/Masterarbeit/Thesis/figures/}
+\pagestyle{empty}
+\newcommand{\kopf}[1]{\par\bigskip\noindent\rule{\textwidth}{0.4pt}\par\smallskip\noindent\textbf{#1}\par\medskip}
+\begin{document}
+
+\kopf{Variante 1: gestapelte Balken wie Abbildung 7.2}
+\begin{center}\input{\fig abb-eingriffe-balken}\end{center}
+
+\newpage
+
+\kopf{Variante 2: Kästchenbalken, gefärbt nach Art des Eingriffs}
+\noindent
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\def\s{0.4}\def\g{0.04}
+\fill[stA] (0.0,0.75) rectangle (0.4,1.05); \node[anchor=west] at (0.5,0.9) {Bezeichner};
+\fill[stB] (2.9,0.75) rectangle (3.3,1.05); \node[anchor=west] at (3.4,0.9) {Knoten abgewählt, zurückgeholt, umsortiert};
+\fill[stC] (0.0,0.2) rectangle (0.4,0.5); \node[anchor=west] at (0.5,0.35) {Nachbarn geladen};
+\filldraw[fill=stCh,draw=stC,line width=0.5pt] (3.9,0.2) rectangle (4.3,0.5); \node[anchor=west] at (4.4,0.35) {\dots\ später zurückgenommen};
+\fill[stD] (9.4,0.2) rectangle (9.8,0.5); \node[anchor=west] at (9.9,0.35) {Obergrenze};
+% #1 Name, #2 y, #3 Bezeichner, #4 Knoten, #5 geladen, #6 zurückgenommen, #7 Obergrenze, #8 Summe
+\def\row#1#2#3#4#5#6#7#8{%
+ \node[anchor=east] at (1.0,#2) {#1};
+ \pgfmathtruncatemacro{\ta}{#3}\pgfmathtruncatemacro{\tb}{#3+#4}\pgfmathtruncatemacro{\tc}{#3+#4+#5}%
+ \pgfmathtruncatemacro{\td}{#3+#4+#5+#6}\pgfmathtruncatemacro{\te}{#3+#4+#5+#6+#7}%
+ \foreach \k in {1,...,\te}{%
+  \ifnum\k>\td \fill[stD] (1.2+\k*\s-\s,#2-0.17) rectangle (1.2+\k*\s-\g,#2+0.17);\else
+  \ifnum\k>\tc \filldraw[fill=stCh,draw=stC,line width=0.5pt] (1.2+\k*\s-\s+0.02,#2-0.15) rectangle (1.2+\k*\s-\g-0.02,#2+0.15);\else
+  \ifnum\k>\tb \fill[stC] (1.2+\k*\s-\s,#2-0.17) rectangle (1.2+\k*\s-\g,#2+0.17);\else
+  \ifnum\k>\ta \fill[stB] (1.2+\k*\s-\s,#2-0.17) rectangle (1.2+\k*\s-\g,#2+0.17);\else
+  \fill[stA] (1.2+\k*\s-\s,#2-0.17) rectangle (1.2+\k*\s-\g,#2+0.17);\fi\fi\fi\fi}
+ \node[anchor=west] at (1.2+\te*\s+0.1,#2) {#8};}
+\node[anchor=west,font=\small\bfseries] at (0,-0.4) {Aufgabe E};
+\row{P03}{-0.9}{0}{7}{1}{0}{2}{10}
+\row{P07}{-1.4}{4}{3}{6}{1}{2}{16}
+\row{P05}{-1.9}{2}{1}{1}{0}{1}{5}
+\row{P09}{-2.4}{3}{2}{2}{1}{1}{9}
+\node[anchor=west,font=\small\bfseries] at (0,-3.1) {Aufgabe \#74};
+\row{P04}{-3.6}{0}{0}{2}{0}{7}{9}
+\row{P08}{-4.1}{5}{2}{3}{0}{3}{13}
+\row{P06}{-4.6}{1}{1}{0}{4}{0}{6}
+\row{P10}{-5.1}{9}{0}{1}{8}{7}{25}
+\end{tikzpicture}
+
+\kopf{Variante 3: Kästchenbalken, gefärbt nach Stufe}
+\noindent
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\def\s{0.4}\def\g{0.04}
+\fill[stA] (0.0,0.2) rectangle (0.4,0.5); \node[anchor=west] at (0.5,0.35) {1 Bezeichner};
+\fill[stB] (3.3,0.2) rectangle (3.7,0.5); \node[anchor=west] at (3.8,0.35) {2 Seeds};
+\fill[stC] (5.7,0.2) rectangle (6.1,0.5); \node[anchor=west] at (6.2,0.35) {3 Nachbarn};
+\fill[stD] (8.6,0.2) rectangle (9.0,0.5); \node[anchor=west] at (9.1,0.35) {4 Reihenfolge und Obergrenze};
+\def\row#1#2#3#4#5#6#7{%
+ \node[anchor=east] at (1.0,#2) {#1};
+ \pgfmathtruncatemacro{\ta}{#3}\pgfmathtruncatemacro{\tb}{#3+#4}\pgfmathtruncatemacro{\tc}{#3+#4+#5}\pgfmathtruncatemacro{\td}{#3+#4+#5+#6}
+ \foreach \k in {1,...,\td}{\ifnum\k>\tc \def\cc{stD}\else\ifnum\k>\tb \def\cc{stC}\else\ifnum\k>\ta \def\cc{stB}\else\def\cc{stA}\fi\fi\fi
+  \fill[\cc] (1.2+\k*\s-\s,#2-0.17) rectangle (1.2+\k*\s-\g,#2+0.17);}
+ \node[anchor=west] at (1.2+\td*\s+0.1,#2) {#7};}
+\node[anchor=west,font=\small\bfseries] at (0,-0.4) {Aufgabe E};
+\row{P03}{-0.9}{0}{2}{6}{2}{10}
+\row{P07}{-1.4}{4}{2}{2}{8}{16}
+\row{P05}{-1.9}{2}{1}{1}{1}{5}
+\row{P09}{-2.4}{3}{2}{3}{1}{9}
+\node[anchor=west,font=\small\bfseries] at (0,-3.1) {Aufgabe \#74};
+\row{P04}{-3.6}{0}{0}{2}{7}{9}
+\row{P08}{-4.1}{5}{1}{4}{3}{13}
+\row{P06}{-4.6}{1}{0}{5}{0}{6}
+\row{P10}{-5.1}{9}{0}{9}{7}{25}
+\end{tikzpicture}
+
+\newpage
+\kopf{Variante 4: farbiges Zahlenraster}
+\noindent\includegraphics[trim=80 620 60 60,clip]{C:/Users/peete/AppData/Local/Temp/claude/s/687231344495/scratchpad/agent-eingriffe/vorschau-b2.pdf}
+
+\kopf{Variante 5: Punktmatrix (Spalten nach Art)}
+\begin{center}\input{\fig abb-eingriffe-matrix}\end{center}
+
+\kopf{Bisher: Abbildung 7.6}
+\begin{center}\input{\fig abb-eingriffe}\end{center}
+\end{document}

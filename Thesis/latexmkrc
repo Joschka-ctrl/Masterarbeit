@@ -1,0 +1,35 @@
+# Vor jedem Uebersetzen Abbildungen und Tabellen aus den Rohdaten neu erzeugen
+# (figures/abb-antworten-*.tex und figures/tab-*.tex aus studie/auswertung/ergebnisse/antworten.csv).
+# Schlaegt das Skript fehl, bricht der Lauf ab, damit kein PDF mit alten Abbildungen entsteht.
+$ENV{'PYTHONIOENCODING'} = 'utf-8';
+my $abb_skript = '../../../studie/auswertung/ergebnisse/skripte/kapitel7-antworten.py';
+if (-e $abb_skript) {
+    system('python', $abb_skript) == 0
+        or die "kapitel7-antworten.py ist fehlgeschlagen, PDF wird nicht gebaut.\n";
+} else {
+    warn "kapitel7-antworten.py nicht gefunden ($abb_skript), Abbildungen bleiben auf dem letzten Stand.\n";
+}
+# Abschnitt 7.3: figures/abb-erklaerung.tex, tab-erklaerung.tex und zahlen-7-3.tex aus studie/auswertung/ergebnisse/personen/<P>/erklaerung.md
+my $erk_skript = '../../../studie/auswertung/ergebnisse/skripte/kapitel7-erklaerung.py';
+if (-e $erk_skript) {
+    system('python', $erk_skript) == 0
+        or die "kapitel7-erklaerung.py ist fehlgeschlagen, PDF wird nicht gebaut.\n";
+} else {
+    warn "kapitel7-erklaerung.py nicht gefunden ($erk_skript), Abbildung zu 7.3 bleibt auf dem letzten Stand.\n";
+}
+# Abschnitt 7.5: figures/tab-agentenergebnis.tex und zahlen-7-5.tex aus den bestaetigten Prueflisten (studie/auswertung/ergebnisse/personen/<P>/pruefliste-*.md, P03 aus studie/probanden/P03-sitzung/)
+my $agent_skript = '../../../studie/auswertung/ergebnisse/skripte/kapitel7-agentenergebnis.py';
+if (-e $agent_skript) {
+    system('python', $agent_skript) == 0
+        or die "kapitel7-agentenergebnis.py ist fehlgeschlagen, PDF wird nicht gebaut.\n";
+} else {
+    warn "kapitel7-agentenergebnis.py nicht gefunden ($agent_skript), Tabelle zu 7.5 bleibt auf dem letzten Stand.\n";
+}
+# Abschnitt 7.4: figures/tab-kontext.tex, abb-deckung.tex, abb-eingriffe.tex und zahlen-7-4.tex aus studie/auswertung/ergebnisse/kontext.md und kontext/<P>-<A>-D-kontext.json
+my $eing_skript = '../../../studie/auswertung/ergebnisse/skripte/kapitel7-eingriffe.py';
+if (-e $eing_skript) {
+    system('python', $eing_skript) == 0
+        or die "kapitel7-eingriffe.py ist fehlgeschlagen, PDF wird nicht gebaut.\n";
+} else {
+    warn "kapitel7-eingriffe.py nicht gefunden ($eing_skript), Abbildungen zu 7.4 bleiben auf dem letzten Stand.\n";
+}

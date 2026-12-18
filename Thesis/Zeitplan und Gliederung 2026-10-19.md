@@ -68,6 +68,7 @@ Liste (Stand 08.12.):
 - [ ] 5.6 – im PDF lesen (Länge prüfen, rund 880 Wörter plus Tabelle)
 - [x] Auswertung der Studie (Plan Auswertung Nutzerstudie.md): gerechnet bis 30.11. (Schritte bis 14), abgeschlossen 08.12.
 - [ ] Kap. 7 – schreiben (ohne 7.1, 12 S.)
+- [x] 7.1 Durchführung und Probanden (im Plan noch 7.2) – geschrieben und eingesetzt 08.12., Kommentare des Autors offen
 - [ ] Kap. 6 – auf den gefahrenen Stand bringen (TODO.md), Kürzung 07.–22.01.
 - [ ] 4.5 – Bildschirmfoto der Oberfläche im stufenweisen Modus aufnehmen (Stufe 2 oder 3, ein Knoten angeklickt, Detailansicht mit Begründungsblock sichtbar), beschriften, einbinden (KLÄREN-Marker im Text) (vom 13.11. mitgenommen)
 - [ ] 4.5 – JSON-Auszug des Kontextblocks als Abbildung: Lauf auswählen, auf einen Seed, einen Nachbarn mit via und eine Kante kürzen (KLÄREN-Marker im Text) (vom 13.11. mitgenommen)
@@ -128,8 +129,8 @@ damit etwas mehr Platz.
 | 6.6 Auswertung<br>*Inhalt:* Stand 10.11.: Hauptkennzahl Anteil richtiger Antworten nachher minus vorher, D minus C je Person, dargestellt je Paar; kein Test, stattdessen Auslassprobe; Einordnung nach in der Zusammenfassung genannt und nicht genannt; Kontrollfragen gesondert; Entwickler getrennt. Pflicht-Block im Kopf von 6.6 (Zuteilung über die Terminliste, Nachtrag 13.11.) | g | 1,5 | geschrieben 13.11., Abweichungen 07.–18.12. |
 | **7 Ergebnisse**<br>*Inhalt:* nur die Nutzerstudie (Entscheidung 08.12., ersetzt den Beschluss vom 26.10. und die Entscheidung vom 17.11.: 7.1 entfällt, die Übersicht der Benchmark-Messungen steht als Tabelle in 5.6); Tabellen statt Prosa, je Person eine Zeile. Seitenverteilung seit 10.11. Nach dem Streichen von 7.1 in 07_ergebnisse.tex rücken 7.2 bis 7.7 auf 7.1 bis 7.6 | | **12** (2 S. aus 7.1 frei, Verteilung offen) | 07.–18.12. |
 | ~~7.1 Ergebnisse der Benchmark-Messungen~~ entfällt (08.12.)<br>*Inhalt:* Übersichtstabelle nach 5.6 verschoben, Vergleich Benchmark gegen Nutzerstudie nach 8.1 | | ~~2~~ | – |
-| 7.2 Durchführung und Probanden<br>*Inhalt:* was bei der Durchführung vom Plan abwich (Abbrüche, hängende Läufe, fehlende Aufnahmen, Dauer); Zuteilungstabelle je Person | | 1,5 | 07.–18.12. |
-| 7.3 Verständnis der Zusammenhänge unter D gegen C<br>*Inhalt:* Hauptfrage Teil 1; mit Interviewzitaten | | 3 | 07.–18.12. |
+| 7.2 Durchführung und Probanden (im Text seit 08.12. 7.1)<br>*Inhalt:* was bei der Durchführung vom Plan abwich (Abbrüche, hängende Läufe, fehlende Aufnahmen, Dauer); Zuteilungstabelle je Person | g | 1,5 | geschrieben 08.12. (rot), Kommentare des Autors offen |
+| 7.3 Verständnis der Zusammenhänge unter D gegen C<br>*Inhalt:* Hauptfrage Teil 1; mit Interviewzitaten; Zahlen in Tabelle je Person und drei Abbildungen (Gegenproben, Balkenbild, Flussdiagramm), Text nur Aussagen und Kernzahlen (11.12.) | | 3 | 07.–18.12. |
 | 7.4 Freie Erklärung der Änderung<br>*Inhalt:* Hauptfrage Teil 2 | | 1,5 | 07.–18.12. |
 | 7.5 Eingriffe in den Kontext und Kontextgüte<br>*Inhalt:* Nebenfrage zum Kontext (FF3); Nutzung der Oberfläche | | 2,5 | 07.–18.12. |
 | 7.6 Ergebnis des Agenten gegen die Prüfliste, C gegen D<br>*Inhalt:* Nebenfrage FF4; Scheiternskriterium Exposé 4.4 | | 2,5 | 07.–18.12. |
