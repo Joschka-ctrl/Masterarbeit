@@ -19,6 +19,12 @@ als Tabelle tab:benchmark-uebersicht am Anfang von 5.6, Kap. 7 berichtet nur die
 Der Vergleich von Benchmark-Messungen und Nutzerstudie ist für 8.1 vorgemerkt. Kap. 5 neu
 geordnet: 5.3 Ferne Aufgaben, 5.4 Seed-Änderung, 5.5 Agentenverhalten (vorher 5.3).
 
+Nachtrag 20.12.2026: Kap. 7 steht (7.1 bis 7.6 eingesetzt, rot, Kommentare des Autors offen).
+Im Block 21.–31.12. erst 1.5 und Kap. 3, dann Kap. 2, dann Kap. 8 und 9, zuletzt der Rest der
+Einleitung. Grund: 8.1 beantwortet FF1 bis FF6 im Wortlaut von 1.5 und ordnet gegen Kap. 3 ein,
+1.6 Aufbau der Arbeit passt erst, wenn 8 und 9 stehen. Gedanken zu Kap. 8 aus Kap. 7 vorher als
+Notizen in 8.1 und 8.2 festhalten. Kap. 6 auf den gefahrenen Stand bringen bleibt offen (TODO.md).
+
 ## Heute, 08.12.
 
 Block 07.–18.12. laut Plan (seit 30.11. um eine Woche verschoben, vorher 30.11.–11.12.):
@@ -180,7 +186,7 @@ vom 26.10. rund 65 neue Seiten (vorher 63, neu dazu 2.2 Token), also 44 Arbeitst
 | | | **Stand 08.12.:** Kap. 5 fertig (5.1 bis 5.6 geschrieben, 5.6 im PDF noch ungelesen), FF5 eingebaut 06.12., Auswertung der Studie abgeschlossen; 7.1 gestrichen, Übersicht der Benchmark-Messungen als Tabelle in 5.6 |
 | 07.–18.12. | Auswertung prüfen und für Kap. 7 aufbereiten (Entwickler getrennt) | Kap. 7 (12 S., ohne 7.1 seit 08.12.); Kap. 6 auf den gefahrenen Stand bringen (was Generalprobe, Pilot und Sitzungen am Design geändert haben), dabei die offenen Punkte der Durchsicht vom 13.11. aus TODO.md; 18.12. Kap. 5 und 7 fertig (30 S., interner Meilenstein, kein Lesetermin) |
 | **21.12.** | Termin mit Rainer, 12:00 | |
-| 21.–31.12. | | Kap. 8 und 9; Kap. 1–3 aus dem Exposé übernehmen und aktualisieren, dabei Grundlagen als eigenes Kapitel herausziehen und 2.2 Token neu schreiben; Einleitung nachziehen |
+| 21.–31.12. | | Reihenfolge seit 20.12.: (1) 1.5 Forschungsfragen (Pflicht-Block, FF1 bis FF6 aus dem Exposé) und Kap. 3 aus dem Exposé übernehmen und aktualisieren; (2) Kap. 2 Grundlagen als eigenes Kapitel herausziehen, 2.2 Token und 2.3 Suche neu schreiben (hängt von nichts ab, kann auch dazwischen laufen); (3) Kap. 8 und 9; (4) zuletzt 1.1 bis 1.4 überarbeiten und 1.6 Aufbau der Arbeit schreiben |
 | 04.–06.01. | | Eigene Durchsicht des ganzen Texts, rote Markierungen vom 13.11. entfernen, nur nötige Kürzungen; Rainer bekommt nichts |
 | 07.–22.01. | | **07.01. Gesamtentwurf an Rainer** — sein einziger Lesetermin: er liest einmal etwa 30 min und meldet innerhalb von 24 h zurück (08.01.); Überarbeitung nach Rückmeldung; Kürzungsrunde Kap. 4 (von 19 auf ca. 14 Seiten) und Kap. 6 (von 13 auf 10 S.), Abbildungen, Anhang, Kurzfassung; Korrekturlesen durch Dritte anstoßen; **22.01. druckfertig** |
 | 23.01.–16.02. | | Puffer: Korrekturlesen, Layout, Druck; Abgabe spätestens 16.02. |
