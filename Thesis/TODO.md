@@ -239,6 +239,9 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
 - [ ] 7.2 – Teil A der Bögen (Wiedererkennen): ob 6.4 eine Auswertung zusagt und wo sie berichtet wird; kennzahlen.md enthält nur Teil B
 - [ ] 7.2 oder 8 – Aufteilung der Nachher-Antworten nach Reihenfolge (D zuerst: 4 weiß nicht, 8 falsch von 18) berichten? Nicht in 6.6 zugesagt, nicht in kennzahlen.md
 - [ ] 6.6 – "thematisch ausgewertet, mit Zitaten" an sinngemäße Wiedergabe anpassen (offene-punkte.md Punkt 23)
+- [x] 7.6 Aufwand und Bewertung der Oberfläche (sec:erg-aufwand) überarbeitet, gegengelesen und eingesetzt 20.12. (rot), Entwurf in Thesis/entwuerfe/entwurf-7-6.tex
+- [ ] 7.6 – Kommentare des Autors nach dem Durchlesen einarbeiten; Länge etwa 2 S. statt 1 S.
+- [ ] 7.6 – entscheiden: SUS "mehr als 70" durch neues Makro "72,5 bis 90" ersetzen (Skript kapitel7-aufwand.py), Titel "Oberfläche" oder "Studienseite", Feststellung "woran der Agent arbeitet" nach 7.3 (OFFEN im Kopf von 7.6)
 
 ## Kapitel 2
 
