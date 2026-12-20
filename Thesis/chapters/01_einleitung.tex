@@ -46,13 +46,14 @@ Als Auswahlgrund gelten der Ähnlichkeitswert des Knotens, die wirksame Schnittg
 
 Konstruktionsfragen werden nicht über einen Bedingungsvergleich beantwortet. Das gestaltungsorientierte Vorgehen verlangt jedoch, dass ein Artefakt an vorab benannten Entwurfszielen geprüft wird \parencite{hevner2004dsr}. Ohne solche Ziele bliebe FF1 eine Anforderungsliste ohne Kriterium für ihre Erfüllung. Für das hier entwickelte System gelten drei:
 
+% GEÄNDERT 18.12. (Autor ok): E3 umfasst die ganze Detailansicht (Code, Verbindungen, Auswahlgrund), nicht nur die Begründungen; Nutzung von Code und Auswahlgrund wird getrennt berichtet.
 \begin{description}[leftmargin=2.2em,style=nextline,itemsep=0.2em]
   \item[E1] Zu jedem Knoten des übergebenen Subgraphen ist der Auswahlgrund im oben genannten Umfang abrufbar, einschließlich der Gründe für verworfene Knoten.
   \item[E2] Jede Entscheidung des Abrufs --- Einstiegspunkte, verfolgte Kanten, Traversierungstiefe, Auswahl und Gewichtung --- ist vor der Übergabe an den Agenten veränderbar.
-  \item[E3] Die offengelegten Begründungen werden bei der Kuratierung tatsächlich herangezogen.
+  \item[E3] Die Angaben, die zu jedem Knoten offengelegt werden, also Code, Verbindungen und Auswahlgrund, werden bei der Kuratierung tatsächlich herangezogen.
 \end{description}
 
-E1 und E2 sind Eigenschaften der Konstruktion und werden durch die Beschreibung des Systems belegt. E3 ist es nicht: Ob die Offenlegung genutzt wird oder lediglich vorhanden ist, entscheidet sich am Verhalten der Entwickler. Dieses Ziel wird daher empirisch geprüft, über das Kuratierungsprotokoll, das laute Denken und den Interviewleitfaden der Nutzerstudie. Werden Ähnlichkeitswert und Traversierungspfad durchgängig übergangen, ist E3 verfehlt --- ein Befund, der für die Gestaltung solcher Werkzeuge aufschlussreicher wäre als seine Bestätigung.
+E1 und E2 sind Eigenschaften der Konstruktion und werden durch die Beschreibung des Systems belegt. E3 ist es nicht: Ob die Offenlegung genutzt wird oder lediglich vorhanden ist, entscheidet sich am Verhalten der Entwickler. Dieses Ziel wird daher empirisch geprüft, über das Kuratierungsprotokoll, das laute Denken und den Interviewleitfaden der Nutzerstudie. Werden diese Angaben durchgängig übergangen, ist E3 verfehlt. Ob die Entwickler den Code oder den Auswahlgrund heranziehen, wird dabei getrennt berichtet.
 
 \section{Aufbau der Arbeit}% 0,5 S.
 % Inhalt: Rollen von Claude (Entwicklungswerkzeug, gemessener Agent, Schreibhilfe)

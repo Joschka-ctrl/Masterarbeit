@@ -18,6 +18,8 @@ Verweise, die nicht passen (Fundstelle fehlt, Datei nicht vorhanden, Inhalt übe
 - [ ] Zeitplan und Gliederung Z. 135 bis 137 nummeriert Kapitel 7 noch mit 7.1 Benchmark: Eingriffe 7.5, Ergebnis des Agenten 7.6, Aufwand 7.7. In 07_ergebnisse.tex (seit 08.12. ohne Benchmark) sind es 7.4, 7.5 und 7.6. Zeitplan nachziehen (gefunden 15.12. beim Entwurf von 7.5)
 - [x] (15.12. nachgezogen: Schalter in allen acht Zeilen zu #74, TOAST_LIMIT bei E; übrige Zellen gegen die Prüflisten geprüft) studie\auswertung\ergebnisse\uebersicht\agentenergebnis.md (ohne Freigabevermerk): Spalte Lösungsweg nennt den Schalter für die Spalte nur bei P04 und P10, laut Prüflisten haben ihn alle acht Läufe zu #74. Für 7.5 gelten nur die Prüflisten (gefunden 15.12.)
 - [ ] 06 Z. 308 und Z. 521 (VERWEISE-Notizen): "7.3 bis 7.6 und der neue Abschnitt zum Aufwand". Der Abschnitt zum Aufwand ist seit 08.12. selbst 7.6 (sec:erg-aufwand). Notizen nachziehen (gefunden 15.12. beim Entwurf von 7.6)
+- [ ] studie\auswertung\ergebnisse\uebrige.md Abschnitt 5 (Kopf): "Wert aus dem Mitschrieb (enthält die kurze Erklärung der Aufgabe durch die Sitzungsleitung)". 7.1 (07_ergebnisse.tex Z. 51) sagt, die Uhr lief ab dem Moment, in dem der Proband kuratieren durfte, bei P10 laut Mitschrieb Z. 34 ausdrücklich nach der Erklärung gestartet. Abgleichen, welche Aussage für alle acht Sitzungen gilt (gefunden 20.12. beim Überarbeiten von 7.6)
+- [ ] 07 Z. 53 (7.1): "Obergrenzen von vier und fünf Minuten" für die Bögen. "Obergrenze" ist seit 7.4 der Begriff für die Knotengrenze auf Stufe 3. Beim Durchsehen von 7.1 prüfen, ob "Grenzen" reicht (gefunden 20.12.)
 - [ ] TODO "Verweise", zwei Punkte zu "07 Notiz 7.6 (Z. 72)" (Scheiternskriterium Exposé): Die Notiz steht nicht mehr über 7.6 (07_ergebnisse.tex, Stand 15.12.). Punkte prüfen und schließen oder auf 8.1 umstellen
 
 ## Kapitel 4
@@ -75,6 +77,7 @@ Verweise, die nicht passen (Fundstelle fehlt, Datei nicht vorhanden, Inhalt übe
 
 ## Kapitel 6
 
+- [ ] 6.x Messung (Z. 385) – "Für die Auswertung zählt eine Anzeige ab 300 Millisekunden" an 7.4 angleichen: "0,3 Sekunden" statt "300 Millisekunden", "Detailansicht" statt "Detailkarten" (seit 18.12. in 7.4). In Z. 184, 214, 232, 301, 317, 522 und 526 steht ebenfalls "300", prüfen, ob dort die Schwelle gemeint ist
 - [ ] 6.1 (Z. 115) – Nebenfrage FF3 lautet "… und wird er dadurch besser oder schlechter (FF3)?". Besser oder schlechter misst die Studie nicht, gemessen wird die Veränderung. An 7.4 angleichen (seit 17.12.: "wie die Probanden den vorgeschlagenen Kontext veränderten und wie sich dadurch seine Deckung, Größe und Zusammensetzung änderten"), beim nächsten Lesen von 6.1. Dabei mit dem Wortlaut von FF3 im Exposé abgleichen
 
 - [x] 6.4/6.6 – Aussagenlisten und Auswertung im Studienordner (erklaeren.md) auf Beschluss vom 10.11. anpassen: zusätzlich genannte Aussagen auch bei vorhandener Antwortoption erfassen und diese Herkunft gesondert markieren; gegebenenfalls bisherige Auswertungen nachziehen. (erledigt 11.11.: beide erklaeren.md im Werkzeug-Repo, nicht committet, mit Zählregel 10.11., Grundwert entfallen, Fenster schließen/Chrome minimieren; P03 12-/13-geliefert-*.md nachgezogen, Zahlen unverändert, weil P03 keine zusätzliche Aussage nannte. P04 und P05 haben noch keine Wertung)
@@ -202,7 +205,7 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
   - [ ] A, B, C der Agentenmessung gegen C, D und Paar A, B der Studie abgrenzen (6.3 sagt seit 17.11. "Läufe mit automatischem Abruf" statt "Läufe unter C", der Verweis auf 5.3 bleibt. 5.1 grenzt A, B, C schon gegen C und D der Studie ab, offen ist Paar A, B)
   - [ ] Aussage zu AP8 in 6.1 an 5.3 anpassen (SWE-bench, nur Lokalisieren)
 - [ ] PRÜFEN (Autor):
-  - [ ] protokolliert der Export das Aufklappen der Begründung in der Detailkarte? Sonst misst E3 nur angesehene Karten
+  - [x] protokolliert der Export das Aufklappen der Begründung in der Detailkarte? Sonst misst E3 nur angesehene Karten (18.12.: E3 umfasst die ganze Detailansicht, Aufklappen wird nicht behauptet)
   - [ ] Datum der Hauptkennzahl für 8.2 (08.11. erweitert, 10.11. ohne Kontrollfragen), dort in zwei Schritten nennen
   - [ ] was die "Prüfung an vier Agentenläufen" in 6.4 war
   - [ ] ob Ortsliste, Urteil beim Durchsehen und Fragen zur Arbeit des Agenten in Kapitel 7 berichtet werden

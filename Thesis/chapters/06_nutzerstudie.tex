@@ -112,7 +112,7 @@
 % NEU 13.11.: Hauptfrage neu gefasst (alter Wortlaut: "Kann ein Proband, der den Kontext selbst zusammenstellt, anschließend besser erklären und beurteilen, was der Agent getan hat?"). Grund: der alte Wortlaut nannte keinen Vergleich und versprach Erklären und Beurteilen, die Hauptkennzahl misst aber die Zusammenhänge. Nebenfragen jetzt im Fließtext ausformuliert. Änderungen vom 13.11. stehen in \textcolor{red}{...}, nach der Durchsicht entfernen.
 \textcolor{red}{Die Hauptfrage der Nutzerstudie lautet: Wie wirkt sich das schrittweise Kuratieren des Kontexts gegenüber dem automatischen Abruf darauf aus, wie gut ein Proband die für die Aufgabe relevanten Zusammenhänge in der Codebasis versteht und die Änderung des Agenten nachvollziehen kann? Für den ersten Teil wird verglichen, wie sich der Anteil richtig beantworteter Fragen vor und nach dem Agentenlauf verändert, einmal mit Kuratieren und einmal mit automatischem Abruf. Für den zweiten Teil wird die freie Erklärung der Änderung beschreibend ausgewertet.}
 
-\textcolor{red}{Daneben stehen drei Nebenfragen. Wie verändern die Probanden den vorgeschlagenen Kontext, und wird er dadurch besser oder schlechter (FF3)? Welchen Aufwand verursacht das Kuratieren, und wie bewerten die Probanden die Oberfläche (FF6)? Unterscheidet sich das Ergebnis des Agenten zwischen beiden Bedingungen (FF4)? Zusätzlich wird untersucht, ob die Probanden die offengelegten Begründungen beim Kuratieren heranziehen (E3).}
+\textcolor{red}{Daneben stehen drei Nebenfragen. Wie verändern die Probanden den vorgeschlagenen Kontext, und wird er dadurch besser oder schlechter (FF3)? Welchen Aufwand verursacht das Kuratieren, und wie bewerten die Probanden die Oberfläche (FF6)? Unterscheidet sich das Ergebnis des Agenten zwischen beiden Bedingungen (FF4)? Zusätzlich wird untersucht, ob die Probanden beim Kuratieren die Detailansicht mit Code, Verbindungen und Auswahlgrund heranziehen (E3).}
 
 \textcolor{red}{Probanden heißen in diesem Kapitel die Personen, die in einer Sitzung die Rolle des Nutzers aus Kapitel~\ref{chap:werkzeug} einnehmen. Agent ist Claude Code, Sitzungsleitung der Autor.}
 
@@ -140,7 +140,7 @@ Anders als beim automatischen Abruf kann der Proband im stufenweisen Modus den v
     Kontext (FF3) & Export der Studienseite unter D & Kuratierter gegen vollständigen automatischen Kontext für dieselbe Anfrage, je Person und Aufgabe, dazu die Eingriffe & \ref{sec:eingriffe} \\
     Ergebnis des Agenten (FF4) & Prüfliste nach dem Lauf: Typprüfung, Lint, Klickfolgen und Lösungsorte & Je Aufgabe vier Läufe unter C gegen vier unter D & \ref{sec:agentenergebnis} \\
     Aufwand und Bewertung (FF6) & Kuratierzeit, TLX je Aufgabe, SUS und Interview am Ende & Zeit, Skalenwerte und Aussagen aus dem Interview & \ref{sec:erg-aufwand} \\
-    Nutzung der Begründungen (FF1, E3) & Export, lautes Denken und Interview & Angesehene Knoten, Eingriffe und Aussagen, beschreibend & \ref{sec:eingriffe} \\
+    Nutzung der Detailansicht (FF1, E3) & Export, lautes Denken und Interview & Angesehene Knoten, Eingriffe und Aussagen, beschreibend & \ref{sec:eingriffe} \\
     \bottomrule
   \end{tabularx}
 \end{table}
@@ -350,7 +350,7 @@ Die Studie erfasst \textcolor{red}{vor und nach dem Agentenlauf}, was die \textc
     \textcolor{red}{Hauptfrage, Zusammenhänge} & Zusammenhänge im Bogen, vor und nach dem Lauf & Hauptkennzahl: Anteil richtiger Antworten nach dem Lauf minus Anteil richtiger Antworten davor. Zusätzlich Einordnung danach, ob die Zusammenfassung die Zusammenhänge nennt. Sicherheit von 1 bis 5 \\
     \textcolor{red}{Hauptfrage, Änderung} & Freie Erklärung nach dem Durchsehen & Bereits vom Agenten und zusätzlich genannte Aussagen \\
     Kontext \textcolor{red}{(FF3)} & Export der Studienseite nach D & Eingriffe und Vergleich mit dem automatischen Kontext \\
-    E3 & Export, lautes Denken und Interview & Nutzung der Begründungen, beschreibend \\
+    E3 & Export, lautes Denken und Interview & Nutzung der Detailansicht, beschreibend \\
     Ergebnis \textcolor{red}{(FF4)} & Prüfliste nach dem Lauf & Typprüfung, Lint, Klickfolgen und Lösungsorte \\
     Aufwand \textcolor{red}{(FF6)} & Kuratierzeit, TLX je Aufgabe, SUS und Interview am Ende & Zeit, Skalenwerte und Aussagen \\
     Einordnung & Vorfragebogen, Ortsliste, Fragen zur Arbeit des Agenten und Urteil beim Durchsehen & Beschreibend \\
@@ -605,7 +605,7 @@ Vor den Sitzungen wurde der Ablauf in einer Pilotsitzung mit einem Entwickler au
     Kontext (FF3) & \textcolor{red}{Kuratierter gegen vollständigen automatischen Kontext für dieselbe Anfrage, je Person und Aufgabe, dazu die Eingriffe} & Tabellen je Aufgabe \textcolor{red}{(Abschnitt~\ref{sec:eingriffe})} \\
     Ergebnis (FF4) & Ergebnisse der Prüflisten\textcolor{red}{, je Aufgabe vier Läufe unter C gegen vier unter D} & Tabelle \textcolor{red}{(Abschnitt~\ref{sec:agentenergebnis})} \\
     Aufwand (FF6) & Kuratierzeit, TLX, SUS und Interviewaussagen & Werte und thematische Darstellung \textcolor{red}{(Abschnitt~\ref{sec:erg-aufwand})} \\
-    E3 & Angesehene Knoten, Eingriffe und Aussagen zur Nutzung der Begründungen & Beschreibende Darstellung \textcolor{red}{(Abschnitt~\ref{sec:eingriffe})} \\
+    E3 & Angesehene Knoten, Eingriffe und Aussagen zur Nutzung der Detailansicht & Beschreibende Darstellung \textcolor{red}{(Abschnitt~\ref{sec:eingriffe})} \\
     \bottomrule
   \end{tabularx}
 \end{table}
