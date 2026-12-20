@@ -24,6 +24,14 @@ Im Block 21.–31.12. erst 1.5 und Kap. 3, dann Kap. 2, dann Kap. 8 und 9, zulet
 Einleitung. Grund: 8.1 beantwortet FF1 bis FF6 im Wortlaut von 1.5 und ordnet gegen Kap. 3 ein,
 1.6 Aufbau der Arbeit passt erst, wenn 8 und 9 stehen. Gedanken zu Kap. 8 aus Kap. 7 vorher als
 Notizen in 8.1 und 8.2 festhalten. Kap. 6 auf den gefahrenen Stand bringen bleibt offen (TODO.md).
+Stand 20.12. abends: 7.2 bis 7.5 schwarz (7.2 bis auf einen Satz, 7.4 bis auf eine
+Bildunterschrift), 7.1 und 7.6 rot. In 7.5 fehlen nur Angaben aus den Prüflisten, die auf dem
+anderen Rechner liegen (TODO.md). Nummern der Gliederungstabelle auf 7.1 bis 7.6 nachgezogen.
+Später am 20.12.: 7.6 durchgesehen, bis zur Abbildung schwarz, Rest überarbeitet und rot, der
+Autor liest noch. Arbeitszeit des Agenten von 7.5 nach 7.6 verschoben, Antwort auf FF6 ergänzt,
+neue Fassung von fig:aufwand entworfen (Thesis/entwuerfe/abb-aufwand-20261220). Auf dem Rechner
+mit den Studiendaten offen: Abbildung und Zahlen-Platzhalter in kapitel7-aufwand.py, Dateinamen
+und Prüflistenangaben in 7.5, Interviewangaben in 7.6 (alles in TODO.md).
 
 ## Heute, 08.12.
 
@@ -135,12 +143,12 @@ damit etwas mehr Platz.
 | 6.6 Auswertung<br>*Inhalt:* Stand 10.11.: Hauptkennzahl Anteil richtiger Antworten nachher minus vorher, D minus C je Person, dargestellt je Paar; kein Test, stattdessen Auslassprobe; Einordnung nach in der Zusammenfassung genannt und nicht genannt; Kontrollfragen gesondert; Entwickler getrennt. Pflicht-Block im Kopf von 6.6 (Zuteilung über die Terminliste, Nachtrag 13.11.) | g | 1,5 | geschrieben 13.11., Abweichungen 07.–18.12. |
 | **7 Ergebnisse**<br>*Inhalt:* nur die Nutzerstudie (Entscheidung 08.12., ersetzt den Beschluss vom 26.10. und die Entscheidung vom 17.11.: 7.1 entfällt, die Übersicht der Benchmark-Messungen steht als Tabelle in 5.6); Tabellen statt Prosa, je Person eine Zeile. Seitenverteilung seit 10.11. Nach dem Streichen von 7.1 in 07_ergebnisse.tex rücken 7.2 bis 7.7 auf 7.1 bis 7.6 | | **12** (2 S. aus 7.1 frei, Verteilung offen) | 07.–18.12. |
 | ~~7.1 Ergebnisse der Benchmark-Messungen~~ entfällt (08.12.)<br>*Inhalt:* Übersichtstabelle nach 5.6 verschoben, Vergleich Benchmark gegen Nutzerstudie nach 8.1 | | ~~2~~ | – |
-| 7.2 Durchführung und Probanden (im Text seit 08.12. 7.1)<br>*Inhalt:* was bei der Durchführung vom Plan abwich (Abbrüche, hängende Läufe, fehlende Aufnahmen, Dauer); Zuteilungstabelle je Person | g | 1,5 | geschrieben 08.12. (rot), Kommentare des Autors offen |
-| 7.3 Verständnis der Zusammenhänge unter D gegen C<br>*Inhalt:* Hauptfrage Teil 1; mit Interviewzitaten; Zahlen in Tabelle je Person und drei Abbildungen (Gegenproben, Balkenbild, Flussdiagramm), Text nur Aussagen und Kernzahlen (11.12.) | | 3 | 07.–18.12. |
-| 7.4 Freie Erklärung der Änderung<br>*Inhalt:* Hauptfrage Teil 2 | | 1,5 | 07.–18.12. |
-| 7.5 Eingriffe in den Kontext und Kontextgüte<br>*Inhalt:* Nebenfrage zum Kontext (FF3); Nutzung der Oberfläche | | 2,5 | 07.–18.12. |
-| 7.6 Ergebnis des Agenten gegen die Prüfliste, C gegen D<br>*Inhalt:* Nebenfrage FF4; Scheiternskriterium Exposé 4.4 | | 2,5 | 07.–18.12. |
-| 7.7 Aufwand und Bewertung der Oberfläche<br>*Inhalt:* neu seit 10.11., Nebenfrage FF6: Kuratierzeit, TLX, SUS, Interviewaussagen | | 1 | 07.–18.12. |
+| 7.1 Durchführung und Probanden (bis 08.12. 7.2)<br>*Inhalt:* was bei der Durchführung vom Plan abwich (Abbrüche, hängende Läufe, fehlende Aufnahmen, Dauer); Zuteilungstabelle je Person | g | 1,5 | geschrieben 08.12. (rot), Kommentare des Autors offen |
+| 7.2 Verständnis der Zusammenhänge unter D gegen C (bis 08.12. 7.3)<br>*Inhalt:* Hauptfrage Teil 1; mit Interviewzitaten; Zahlen in Tabelle je Person und drei Abbildungen (Gegenproben, Balkenbild, Flussdiagramm), Text nur Aussagen und Kernzahlen (11.12.) | g | 3 | geschrieben 09.12., schwarz bis auf einen Satz zu Frage 4 von E (rot, Vermerk des Autors) |
+| 7.3 Freie Erklärung der Änderung (bis 08.12. 7.4)<br>*Inhalt:* Hauptfrage Teil 2 | g | 1,5 | geschrieben 14.12., schwarz |
+| 7.4 Eingriffe in den Kontext und Kontextgüte (bis 08.12. 7.5)<br>*Inhalt:* Nebenfrage zum Kontext (FF3); Nutzung der Oberfläche | g | 2,5 | geschrieben 15.12., durchgesehen 18.12., schwarz bis auf die Bildunterschrift von fig:eingriffe |
+| 7.5 Ergebnis des Agenten gegen die Prüfliste, C gegen D (bis 08.12. 7.6)<br>*Inhalt:* Nebenfrage FF4; Scheiternskriterium des Exposés (02_forschungsfragen, letzter Absatz) erst in 8.1 | g | 2,5 | geschrieben 15.12., durchgesehen 20.12., schwarz; Absatz zur Arbeitszeit nach 7.6 verschoben; offen: Nachträge aus den Prüflisten (TODO.md) |
+| 7.6 Aufwand und Bewertung der Studienseite (bis 08.12. 7.7, Titel bis 20.12. „… der Oberfläche“)<br>*Inhalt:* neu seit 10.11., Nebenfrage FF6: Kuratierzeit, TLX, SUS, Interviewaussagen | g | 1 | überarbeitet 20.12., durchgesehen 20.12., bis zur Abbildung schwarz, Rest rot (Autor liest), etwa 2 S.; offen: neue Abbildung und Platzhalter (TODO.md) |
 | **8 Diskussion** | | **8** | 21.–31.12. |
 | 8.1 Antworten auf die Hauptfrage der Studie und die Forschungsfragen, Einordnung<br>*Inhalt:* Hauptfrage, dann FF1 bis FF6 einzeln, auch die Nebenfragen; Entwicklung der Fragestellung; Vergleich Benchmark-Messungen gegen Nutzerstudie (z. B. hohe Deckung in den Probeläufen gegen die Ergänzungen der Probanden, Suchweg des Agenten in den Sitzungen gegen 5.5), vorgemerkt 08.12. | | 4 | 21.–31.12. |
 | 8.2 Validität und Grenzen<br>*Inhalt:* Stufe 3 weggelassen, acht Personen, Vortest als Suchauftrag, Wertung nicht verblindet, zwei Werkzeugstände; dazu der Pflicht-Block vom 13.11. im Kopf von 8.2 (einzelne Agentenläufe, Sehen und Wählen, Übertragbarkeit) | | 4 | 21.–31.12. |

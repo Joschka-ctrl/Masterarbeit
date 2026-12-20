@@ -6,7 +6,7 @@ Format: `- [ ] Abschnitt – was` – erledigt: `[x]`.
 
 Verweise, die nicht passen (Fundstelle fehlt, Datei nicht vorhanden, Inhalt überholt). Gefunden 24.11. beim Abgleich des Auswertungsplans mit der Arbeit.
 
-- [ ] 07 Notiz 7.6 (07_ergebnisse.tex Z. 72, ebenso Zeitplan Z. 98): "Scheiternskriterium Exposé 4.4". Exposé v4 hat keinen Abschnitt 4.4. Das Kriterium steht im letzten Absatz von Expose_v4/sections/02_forschungsfragen.tex ("Bleibt der ... Ausschöpfungsgrad nahe null und zeigt die kuratierte Bedingung gegenüber der automatischen keinen Vorteil beim Anteil erfüllter Akzeptanzkriterien, so gilt die Annahme ... als nicht gestützt"), so auch 08 Z. 11 und TODO 8.1. Verweis in 07 und im Zeitplan auf "Exposé 02_forschungsfragen, letzter Absatz" berichtigen
+- [x] (20.12.: „Exposé 4.4“ steht weder in 07_ergebnisse.tex noch im Zeitplan, Gliederungstabelle nennt jetzt 02_forschungsfragen, letzter Absatz) 07 Notiz 7.6 (07_ergebnisse.tex Z. 72, ebenso Zeitplan Z. 98): "Scheiternskriterium Exposé 4.4". Exposé v4 hat keinen Abschnitt 4.4. Das Kriterium steht im letzten Absatz von Expose_v4/sections/02_forschungsfragen.tex ("Bleibt der ... Ausschöpfungsgrad nahe null und zeigt die kuratierte Bedingung gegenüber der automatischen keinen Vorteil beim Anteil erfüllter Akzeptanzkriterien, so gilt die Annahme ... als nicht gestützt"), so auch 08 Z. 11 und TODO 8.1. Verweis in 07 und im Zeitplan auf "Exposé 02_forschungsfragen, letzter Absatz" berichtigen
 - [ ] 06 Z. 490, 07 Z. 38, TODO "Auswertung am 10.11. festgelegt": "Bericht reports/Auswertung Nutzerstudie.md, Abschnitt 9". Die Datei liegt weder im Thesis-Repo noch im Werkzeug-Repo (Studienrechner, 24.11.). Ablageort nennen oder Datei ins Repo
 - [ ] 06 Z. 492: "Zuwachs 4 gegen 4 als eigene Auswertungen" steht unter "nicht entschieden". Seit ENTSCHIEDEN 13.11. (06 Z. 552) und Fließtext 6.6 ist der Unterschied je Aufgabe, vier gegen vier, Teil der Rechnung. Notiz als überholt kennzeichnen
 - [ ] Zeitplan und Gliederung Z. 139: "Auswertung abschließen (Verbindung Knotenstatus zu Antwort, ...)". Die Verbindung ist in 06 STRAFFUNG 13.11. Punkt 7 (Z. 579) gestrichen. Zeitplan nachziehen oder Streichung zurücknehmen
@@ -15,7 +15,7 @@ Verweise, die nicht passen (Fundstelle fehlt, Datei nicht vorhanden, Inhalt übe
 - [ ] Werkzeug-Repo eval/tasks/teamable-frontend-74/erklaeren.md und -E/erklaeren.md, Abschnitt Aussagenliste (Z. 21–22): "vom Agenten bereits genannt (Zusammenfassung oder Diff der Sitzung enthielt die Aussage ...)". Fließtext 6.4 und tab:studienfragen Zeile 2 sagen "in der Zusammenfassung enthalten". Entschieden 24.11.: nur die Zusammenfassung, erklaeren.md anpassen
 - [x] (06.12.: 4.5 nennt jetzt die Haiku-Nachzählung auf den FF5-Blöcken, JSON ohne Legende 4.130 gegen Baum 3.702, rund 12 Prozent) 04 Z. 376 (4.5): "JSON im Mittel 12 Prozent mehr Tokens als der eingerückte Baum (4.130 gegen 3.682)" und "1 Prozent mehr als die nicht eingerückten Kontextblöcke". Passt nicht zu den FF5-Blöcken vom 26.11. (results-ff5-sonnet-20261126j, die gemessenen, 21 Aufgaben): J 4.117, T 2.640, F 3.149 im Mittel, J also 56 Prozent länger als T (Holdout: J 3.963, T 2.568, 54 Prozent). Der heutige Baum ist kompakter als der damals gemessene. Zahl neu belegen oder ausdrücklich auf den alten Stand beziehen
 - [ ] 07 Notiz 7.6 (Z. 72) legt das Scheiternskriterium des Exposés nach 7.6, 08 Z. 11 (NEU 06.11.) nur nach 8.1 mit dem Satz, dass die Arbeit es nicht mehr trägt. Notizen widersprechen sich; beim Schreiben entscheiden
-- [ ] Zeitplan und Gliederung Z. 135 bis 137 nummeriert Kapitel 7 noch mit 7.1 Benchmark: Eingriffe 7.5, Ergebnis des Agenten 7.6, Aufwand 7.7. In 07_ergebnisse.tex (seit 08.12. ohne Benchmark) sind es 7.4, 7.5 und 7.6. Zeitplan nachziehen (gefunden 15.12. beim Entwurf von 7.5)
+- [x] (20.12. nachgezogen, Gliederungstabelle 7.1 bis 7.6 mit Stand je Abschnitt) Zeitplan und Gliederung Z. 135 bis 137 nummeriert Kapitel 7 noch mit 7.1 Benchmark: Eingriffe 7.5, Ergebnis des Agenten 7.6, Aufwand 7.7. In 07_ergebnisse.tex (seit 08.12. ohne Benchmark) sind es 7.4, 7.5 und 7.6. Zeitplan nachziehen (gefunden 15.12. beim Entwurf von 7.5)
 - [x] (15.12. nachgezogen: Schalter in allen acht Zeilen zu #74, TOAST_LIMIT bei E; übrige Zellen gegen die Prüflisten geprüft) studie\auswertung\ergebnisse\uebersicht\agentenergebnis.md (ohne Freigabevermerk): Spalte Lösungsweg nennt den Schalter für die Spalte nur bei P04 und P10, laut Prüflisten haben ihn alle acht Läufe zu #74. Für 7.5 gelten nur die Prüflisten (gefunden 15.12.)
 - [ ] 06 Z. 308 und Z. 521 (VERWEISE-Notizen): "7.3 bis 7.6 und der neue Abschnitt zum Aufwand". Der Abschnitt zum Aufwand ist seit 08.12. selbst 7.6 (sec:erg-aufwand). Notizen nachziehen (gefunden 15.12. beim Entwurf von 7.6)
 - [ ] studie\auswertung\ergebnisse\uebrige.md Abschnitt 5 (Kopf): "Wert aus dem Mitschrieb (enthält die kurze Erklärung der Aufgabe durch die Sitzungsleitung)". 7.1 (07_ergebnisse.tex Z. 51) sagt, die Uhr lief ab dem Moment, in dem der Proband kuratieren durfte, bei P10 laut Mitschrieb Z. 34 ausdrücklich nach der Erklärung gestartet. Abgleichen, welche Aussage für alle acht Sitzungen gilt (gefunden 20.12. beim Überarbeiten von 7.6)
@@ -239,9 +239,44 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
 - [ ] 7.2 – Teil A der Bögen (Wiedererkennen): ob 6.4 eine Auswertung zusagt und wo sie berichtet wird; kennzahlen.md enthält nur Teil B
 - [ ] 7.2 oder 8 – Aufteilung der Nachher-Antworten nach Reihenfolge (D zuerst: 4 weiß nicht, 8 falsch von 18) berichten? Nicht in 6.6 zugesagt, nicht in kennzahlen.md
 - [ ] 6.6 – "thematisch ausgewertet, mit Zitaten" an sinngemäße Wiedergabe anpassen (offene-punkte.md Punkt 23)
-- [x] 7.6 Aufwand und Bewertung der Oberfläche (sec:erg-aufwand) überarbeitet, gegengelesen und eingesetzt 20.12. (rot), Entwurf in Thesis/entwuerfe/entwurf-7-6.tex
-- [ ] 7.6 – Kommentare des Autors nach dem Durchlesen einarbeiten; Länge etwa 2 S. statt 1 S.
-- [ ] 7.6 – entscheiden: SUS "mehr als 70" durch neues Makro "72,5 bis 90" ersetzen (Skript kapitel7-aufwand.py), Titel "Oberfläche" oder "Studienseite", Feststellung "woran der Agent arbeitet" nach 7.3 (OFFEN im Kopf von 7.6)
+- [x] 7.5 Ergebnis des Agenten (sec:agentenergebnis) durchgesehen und schwarz 20.12. (#74 in zwei Absätzen: Lösungswege und Konsolenmeldung; E mit Hook und Obergrenze; Prüfungen des Agenten; Absatz zur Arbeitszeit mit Medianen nach 7.6 hinter die Kuratierzeit verschoben, Legende verweist auf 7.6); 7.3 Z. 169 (Schalter nimmt die Spalte aus der Tabelle) und Z. 175 (Testdatei) angeglichen
+- [ ] 7.5 – auf dem Rechner mit den Prüflisten nachtragen (rote TODO-Vermerke im Text)
+  - [ ] drei Dateinamen bei E: Hook mit der Liste der Meldungen, Datei mit dem Abstand, Datei mit der Obergrenze (falls Hook oder Abstandsdatei: „im selben Hook“ / „in derselben Datei“)
+  - [ ] P08 bei E unter C: eine Testdatei oder nur ein einzelner Test (Z. 261, auch 7.3 Z. 175 und 7.5 Z. 269)
+  - [ ] P05 bei E unter D: den vorübergehend angelegten Test wieder gelöscht? (Z. 269)
+  - [ ] kapitel7-agentenergebnis.py: Eintrag „nur Hover/Fokus“ in „nur Hover“ ändern (Legende schon geändert)
+- [x] 7.5 – Definition der Arbeitszeit stand dreimal (Rahmen, Legende, Text): steht jetzt nur im Absatz zur Arbeitszeit in 7.6, Legende „in Sekunden, gezählt wie in Abschnitt 7.6 beschrieben“, Rahmen nennt nur die Herkunft (20.12.)
+- [x] 7.6 Aufwand und Bewertung der Studienseite (sec:erg-aufwand, Titel bis 20.12. „… der Oberfläche“) überarbeitet, gegengelesen und eingesetzt 20.12. (rot), Entwurf in Thesis/entwuerfe/entwurf-7-6.tex
+- [x] 7.6 – mit dem Autor durchgesehen 20.12.: bis zur Abbildung schwarz (Rahmen, Kuratierzeit, Arbeitszeit aus 7.5, TLX-Einleitung), Rest überarbeitet und rot; Antwort auf FF6 nach dem Rahmen ergänzt; „Rohwert“ heißt „Gesamtwert“ (auch 6.x); SUS mit Mittel, erst die sechs mit 72,5 bis 90; Hindernisse ohne Positives (Frage 4 fragt nach Hindernissen); Kommentare im Kopf und Zeitplan nachgezogen
+- [ ] 7.6 – Autor liest ausführlich, danach Anmerkungen einarbeiten und rote Absätze schwarz machen (Platzhalter bleiben rot); Länge etwa 2 S. statt 1 S.
+  - [ ] Antwortabsatz zu FF6 nach dem Rahmen prüfen: Kuratierzeit kam hinzu, Agent nicht schneller, Beanspruchung im Mittel etwas höher, SUS sechs von acht 72,5 bis 90
+- [ ] 7.6 – fig:aufwand neu zeichnen (auf dem Rechner mit kapitel7-aufwand.py; roter TODO-Vermerk unter der Abbildung). Grund: acht Probanden mal sieben Werte mal zwei Marker plus SUS mit umgekehrter Richtung, Ring und Punkt gehören zu verschiedenen Aufgaben, kaum lesbar
+  - [ ] Entwurf vom 20.12. (vom Autor für besser befunden) übernehmen: Bild und Vorlage in Thesis\entwuerfebb-aufwand-20261220 (vorschlag2-1.png, vorschlag2.pdf, gen2.py, daten.json; Werte aus der alten abb-aufwand.tex zurückgerechnet, Mittel stimmen mit zahlen-7-6.tex). Nur zwei Zeichen: Kreis hohl = unter C (ohne Kuratieren), Kreis voll = unter D (mit Kuratieren)
+  - [ ] Teil (a) „Mittel je Skala“: je Skala zwei Zeilen #74 und E, Linie zwischen C und D derselben Aufgabe, letzte Zeile „gesamt“ grau hinterlegt, Achse „Beanspruchung (0 gering, 100 hoch)“. Trägt den ersten TLX-Absatz
+  - [ ] Teil (b) „gesamt je Proband“: C und D ohne Linie (verschiedene Aufgaben), Paar A oben, Paar B unten, nur durch Lücke getrennt. Trägt den zweiten TLX-Absatz
+  - [ ] Legende unten: „gesamt: Mittel der sechs Skalen“, Leistung mit Sternchen „0 = sehr gut gelungen, 100 = misslungen“
+  - [ ] SUS aus der Abbildung nehmen. Optional Einzelwerte als Spalte SUS in tab:durchfuehrung (7.1)
+  - [ ] Bildunterschrift neu, kurz: Teil (a) und (b), hohl C, voll D, hoch heißt mehr Beanspruchung; Satz „Abbildung … zeigt die Werte je Proband und darunter das Mittel“ im TLX-Absatz anpassen, im ersten TLX-Ergebnisabsatz auf Teil (a) verweisen
+  - [x] Begriff: im Text „Gesamtwert“ statt „Rohwert“, einmal erklärt als ungewichtetes Mittel der sechs Skalen (Raw TLX), ebenso 6.x (20.12.). Makronamen aufw-roh-… bleiben
+  - [x] „(Abbildung~ef{fig:aufwand}, rechts)“ im SUS-Absatz gestrichen (20.12.)
+  - [x] Kommentar „Abbildung“ im Kopf von 7.6 um die neue Fassung ergänzt (20.12.)
+- [ ] 7.6 – TLX-Absatz: nach „Ein hoher Wert bedeutet eine höhere Beanspruchung“ ergänzen „Bei der Leistung heißt ein hoher Wert, dass die Aufgabe schlechter gelang.“ (Bogen: 0 sehr gut gelungen, 100 misslungen); „unter D also auch auf das Kuratieren“ ohne „also“
+- [ ] 7.6 – kapitel7-aufwand.py: Makros anlegen und rote [TODO: ZAHL/NAME]-Platzhalter ersetzen (Werte aus der alten Abbildung zurückgerechnet); neue Aussagen im Skript zur Prüfung hinterlegen
+  - [ ] körperliche Anforderung bei #74: Mittel unter D 37,5, unter C 0 (erster Absatz nach fig:aufwand); Aussagen zur Leistung (#74 unter D besser, E unter D etwas schlechter) hinterlegen
+  - [ ] Streuung: deutlich höher unter D P04, P06, P08, P09 (ersetzt aufw-roh-hoeher „fünf“), um 11 bis 23 Punkte (P08 +10,8, P04 +14,1, P06 +22,5, P09 +23,4)
+  - [ ] Streuung: fast gleich P07 (+0,9) zusammen mit aufw-roh-gleich (P05); Regel für „fast gleich“ festlegen (z. B. unter 1 Punkt)
+  - [ ] Streuung: niedriger P03 um 9 (−9,1), P10 um 8 (−8,3)
+  - [ ] SUS: kleinster Wert der übrigen sechs 72,5 (P05), im SUS-Absatz und im Antwortabsatz nach dem Rahmen; Aussage „mehr als 70“ im Skript anpassen, falls es sie prüft
+  - [ ] SUS: Mittel 74,7 (aus 87,5, 75, 72,5, 65, 85, 40, 90, 82,5)
+  - [ ] Beschriftung „Rohwert“ in der Abbildung durch „gesamt“ ersetzen (falls die alte Abbildung bis dahin bleibt)
+- [ ] 7.6 – Interviewangaben prüfen (personen\<P>\interview.md, rote Platzhalter im Text)
+  - [ ] P03 zu Hindernissen der Studienseite (Frage 4): im Absatz fehlt P03; laut Eintrag zu den Interviewnachfragen gab es bei P03 eine Nachfrage zu Frage 4
+  - [ ] zweiter Versuch: ob P03, P05, P06, P07 oder P10 ihn von selbst ansprachen
+- [ ] 7.6 – entscheiden (OFFEN im Kopf von 7.6)
+  - [x] SUS „mehr als 70“ durch „72,5 bis 90“ ersetzen (20.12., Platzhalter für 72,5)
+  - [x] Titel „Oberfläche“ oder „Studienseite“: Studienseite (20.12.)
+  - [ ] Feststellung „woran der Agent arbeitet“ nach 7.3
+  - [ ] uebrige.md ohne Freigabevermerk als Rechnung gelten lassen
 
 ## Kapitel 2
 

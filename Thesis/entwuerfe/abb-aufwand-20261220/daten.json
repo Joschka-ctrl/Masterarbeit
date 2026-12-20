@@ -1,0 +1,202 @@
+{
+ "P03": {
+  "C": {
+   "geistig": 90.0,
+   "körperlich": 0.0,
+   "zeitlich": 0.0,
+   "Leistung": 90.0,
+   "Anstrengung": 30.0,
+   "Frustration": 95.0,
+   "Rohwert": 50.8
+  },
+  "D": {
+   "geistig": 80.0,
+   "körperlich": 0.0,
+   "zeitlich": 15.0,
+   "Leistung": 70.0,
+   "Anstrengung": 25.0,
+   "Frustration": 60.0,
+   "Rohwert": 41.7
+  }
+ },
+ "P07": {
+  "C": {
+   "geistig": 85.0,
+   "körperlich": 0.0,
+   "zeitlich": 100.0,
+   "Leistung": 30.0,
+   "Anstrengung": 80.0,
+   "Frustration": 85.0,
+   "Rohwert": 63.3
+  },
+  "D": {
+   "geistig": 75.0,
+   "körperlich": 50.0,
+   "zeitlich": 80.0,
+   "Leistung": 40.0,
+   "Anstrengung": 70.0,
+   "Frustration": 70.0,
+   "Rohwert": 64.2
+  }
+ },
+ "P05": {
+  "C": {
+   "geistig": 20.0,
+   "körperlich": 0.0,
+   "zeitlich": 50.0,
+   "Leistung": 30.0,
+   "Anstrengung": 10.0,
+   "Frustration": 5.0,
+   "Rohwert": 19.2
+  },
+  "D": {
+   "geistig": 30.0,
+   "körperlich": 0.0,
+   "zeitlich": 35.0,
+   "Leistung": 25.0,
+   "Anstrengung": 20.0,
+   "Frustration": 5.0,
+   "Rohwert": 19.2
+  }
+ },
+ "P09": {
+  "C": {
+   "geistig": 40.0,
+   "körperlich": 0.0,
+   "zeitlich": 0.0,
+   "Leistung": 20.0,
+   "Anstrengung": 10.0,
+   "Frustration": 40.0,
+   "Rohwert": 18.3
+  },
+  "D": {
+   "geistig": 70.0,
+   "körperlich": 0.0,
+   "zeitlich": 10.0,
+   "Leistung": 20.0,
+   "Anstrengung": 70.0,
+   "Frustration": 80.0,
+   "Rohwert": 41.7
+  }
+ },
+ "P04": {
+  "C": {
+   "geistig": 60.0,
+   "körperlich": 10.0,
+   "zeitlich": 60.0,
+   "Leistung": 30.0,
+   "Anstrengung": 60.0,
+   "Frustration": 30.0,
+   "Rohwert": 41.7
+  },
+  "D": {
+   "geistig": 90.0,
+   "körperlich": 0.0,
+   "zeitlich": 80.0,
+   "Leistung": 5.0,
+   "Anstrengung": 80.0,
+   "Frustration": 80.0,
+   "Rohwert": 55.8
+  }
+ },
+ "P08": {
+  "C": {
+   "geistig": 50.0,
+   "körperlich": 30.0,
+   "zeitlich": 20.0,
+   "Leistung": 20.0,
+   "Anstrengung": 20.0,
+   "Frustration": 50.0,
+   "Rohwert": 31.7
+  },
+  "D": {
+   "geistig": 75.0,
+   "körperlich": 70.0,
+   "zeitlich": 20.0,
+   "Leistung": 20.0,
+   "Anstrengung": 10.0,
+   "Frustration": 60.0,
+   "Rohwert": 42.5
+  }
+ },
+ "P06": {
+  "C": {
+   "geistig": 30.0,
+   "körperlich": 10.0,
+   "zeitlich": 25.0,
+   "Leistung": 20.0,
+   "Anstrengung": 20.0,
+   "Frustration": 15.0,
+   "Rohwert": 20.0
+  },
+  "D": {
+   "geistig": 75.0,
+   "körperlich": 50.0,
+   "zeitlich": 30.0,
+   "Leistung": 35.0,
+   "Anstrengung": 50.0,
+   "Frustration": 15.0,
+   "Rohwert": 42.5
+  }
+ },
+ "P10": {
+  "C": {
+   "geistig": 80.0,
+   "körperlich": 10.0,
+   "zeitlich": 100.0,
+   "Leistung": 60.0,
+   "Anstrengung": 40.0,
+   "Frustration": 70.0,
+   "Rohwert": 60.0
+  },
+  "D": {
+   "geistig": 90.0,
+   "körperlich": 30.0,
+   "zeitlich": 90.0,
+   "Leistung": 0.0,
+   "Anstrengung": 40.0,
+   "Frustration": 60.0,
+   "Rohwert": 51.7
+  }
+ },
+ "\\#74": {
+  "C": {
+   "geistig": 58.8,
+   "körperlich": 0.0,
+   "zeitlich": 37.5,
+   "Leistung": 42.5,
+   "Anstrengung": 32.5,
+   "Frustration": 56.2,
+   "Rohwert": 37.9
+  },
+  "D": {
+   "geistig": 82.5,
+   "körperlich": 37.5,
+   "zeitlich": 55.0,
+   "Leistung": 15.0,
+   "Anstrengung": 45.0,
+   "Frustration": 53.8,
+   "Rohwert": 48.2
+  }
+ },
+ "E": {
+  "C": {
+   "geistig": 55.0,
+   "körperlich": 15.0,
+   "zeitlich": 51.2,
+   "Leistung": 32.5,
+   "Anstrengung": 35.0,
+   "Frustration": 41.2,
+   "Rohwert": 38.3
+  },
+  "D": {
+   "geistig": 63.8,
+   "körperlich": 12.5,
+   "zeitlich": 35.0,
+   "Leistung": 38.8,
+   "Anstrengung": 46.2,
+   "Frustration": 53.8,
+   "Rohwert": 41.7
+  }
+ }
+}
