@@ -29,12 +29,27 @@
 % =====================================================================
 % PFLICHT (13.11.) -- MUSS IN 1.5 STEHEN
 % 6.1 (sec:studienfragen) verweist für die neue Hauptfrage der Studie auf diesen Abschnitt und braucht hier drei Dinge im Text, sonst zeigt der Verweis ins Leere:
-% 1. Zielsetzung mit dem Gedanken aus dem Exposé (Expose_v4/sections/01_problemstellung.tex, Unterabschnitt "Zielsetzung", zweiter Absatz): Der Entwickler gestaltet die Auswahl, bevor der Agent damit weiterarbeitet, und "muss den Ablauf nicht erst im Nachhinein nachvollziehen". Darauf stützt sich der zweite Teil der Hauptfrage (Änderung des Agenten nachvollziehen).
+% 1. Zielsetzung mit dem Gedanken aus dem Exposé (Expose_v4/sections/01_problemstellung.tex, Unterabschnitt "Zielsetzung", zweiter Absatz): Der Entwickler gestaltet die Auswahl, bevor der Agent damit weiterarbeitet. Seit 22.12. statt "muss den Ablauf nicht erst im Nachhinein nachvollziehen" (Exposé): Der Entwickler kennt den Kontext des Agenten schon vorab, und das soll helfen, die Änderung des Agenten nachzuvollziehen (6.1 angeglichen). Darauf stützt sich der zweite Teil der Hauptfrage (Änderung des Agenten nachvollziehen).
 % 2. Leitfrage des Exposés (02_forschungsfragen.tex, Anfang) mit dem Vergleich kuratiert gegen rein automatisch. 6.1 sagt, die Hauptfrage übernehme den Vergleich zwischen kuratiertem und automatisch abgerufenem Kontext "aus FF3 und FF4". 6.1 verweist außerdem für FF2 bis FF6 hierher (tab:ff-zuordnung), im Text stehen bisher nur FF1 und E1 bis E3.
 % 3. Bei FF6 den Absatz zum Nebennutzen mitnehmen ("setzt sich dabei mit der Codebase auseinander und kennt sie hinterher womöglich besser"). Darauf stützt sich der erste Teil der Hauptfrage, und 6.1 zitiert den Satz fast wörtlich.
 % 4. FF2 bis FF6 im Wortlaut des Exposés. tab:ff-zuordnung in 6.1 und tab:messgroessen in 6.4 nennen FF2 bis FF6 und verweisen hierher.
 % ENDE PFLICHT (13.11.)
 % =====================================================================
+
+% EINGESETZT 21.12. (ausführliche Fassung, Wunsch des Autors; später auf etwa 2 S. kürzen, Plan bisher 1,5 S.): Zielsetzung, Leitfrage, FF2 bis FF6 im Wortlaut des Exposés, Begründungen aus Expose_v4/sections/02_forschungsfragen.tex in einfachen Sätzen. Alles Neue in Rot, nach der Durchsicht entfernen.
+% Bewusst NICHT aus dem Exposé übernommen: Bedingungen A bis D', Stufen und Tabelle tab:ff (wurden so nicht durchgeführt, Herkunft und Wechsel in 5.6, 6.1 und 8.1); Absatz "Diese Annahme bleibt prüfbar" (Zerlegung der optimierten Auswahl D' vor der Erhebung, nie gebaut); Exposé-Kriterium gegen die Annahme (gehört nach 8.1, Notiz dort); OFFEN-Block zu FF5 (Reichweite 4 Prozent, erledigt durch die eigene FF5-Messung in 5.3); Satz "Ob dieser Vergleich trägt, wird anhand der Literatur zu Delegation und Einarbeitung geprüft" bei FF6 (nicht geschehen, nur aufnehmen, falls Kap. 3 oder 8 die Literatur bringt).
+
+\textcolor{red}{Ziel dieser Arbeit ist ein Werkzeug, das einem Coding-Agenten den Kontext über ein graphbasiertes Retrieval bereitstellt und den Entwickler an der Auswahl beteiligt. Das Werkzeug zeigt den abgerufenen Kontext als Graph und gibt zu jedem Knoten an, warum der Knoten ausgewählt wurde. Der Entwickler prüft die Auswahl Schritt für Schritt, wählt Knoten ab, fügt Knoten hinzu und legt die Reihenfolge fest. Erst danach erhält der Agent den Kontext. Die Struktur des Graphen bleibt dabei erhalten. Durch das Prüfen weiß der Entwickler schon vor der Arbeit des Agenten, mit welchem Kontext der Agent arbeitet. Dieses Wissen soll dem Entwickler helfen, die Änderung des Agenten nachzuvollziehen.}
+
+\textcolor{red}{Aus den drei Problemen der Abschnitte~\ref{sec:reaktivitaetsproblem} bis~\ref{sec:transparenzproblem} und aus der Zielsetzung ergibt sich die Leitfrage der Arbeit:}
+
+\begin{quote}
+\textcolor{red}{Wie wirkt sich eine transparente, schrittweise vom Entwickler kuratierte graphbasierte Kontextbereitstellung gegenüber einem rein automatischen Retrieval auf die Kontextgüte und die Aufgabenlösung eines Coding-Agents aus und welcher Interaktionsaufwand entsteht dabei?}
+\end{quote}
+
+\textcolor{red}{Die Leitfrage wird in sechs Forschungsfragen aufgeteilt. FF1 fragt, wie das Werkzeug gestaltet sein muss. FF2 und FF3 fragen, wie der Entwickler den Kontext verändert. FF4 und FF5 fragen, wie sich der Kontext auf die Arbeit des Agenten auswirkt. FF6 fragt nach dem Aufwand für den Entwickler und nach seiner Bewertung des Werkzeugs.}
+
+\subsection*{\textcolor{red}{Gestaltung des Werkzeugs}}
 
 Das Transparenzproblem verlangt, dass der Entwickler nicht nur das Ergebnis des Abrufs sieht, sondern dessen Zustandekommen. Daraus folgt:
 
@@ -44,16 +59,63 @@ Das Transparenzproblem verlangt, dass der Entwickler nicht nur das Ergebnis des 
 
 Als Auswahlgrund gelten der Ähnlichkeitswert des Knotens, die wirksame Schnittgrenze, im Ablehnungsfall der Grund der Verwerfung, der eingebettete Beschreibungstext sowie der Traversierungspfad, über den der Knoten erreicht wurde.
 
-Konstruktionsfragen werden nicht über einen Bedingungsvergleich beantwortet. Das gestaltungsorientierte Vorgehen verlangt jedoch, dass ein Artefakt an vorab benannten Entwurfszielen geprüft wird \parencite{hevner2004dsr}. Ohne solche Ziele bliebe FF1 eine Anforderungsliste ohne Kriterium für ihre Erfüllung. Für das hier entwickelte System gelten drei:
+\textcolor{red}{Aus FF1 leitet diese Arbeit drei Entwurfsziele für das Werkzeug ab:}
 
 % GEÄNDERT 18.12. (Autor ok): E3 umfasst die ganze Detailansicht (Code, Verbindungen, Auswahlgrund), nicht nur die Begründungen; Nutzung von Code und Auswahlgrund wird getrennt berichtet.
 \begin{description}[leftmargin=2.2em,style=nextline,itemsep=0.2em]
   \item[E1] Zu jedem Knoten des übergebenen Subgraphen ist der Auswahlgrund im oben genannten Umfang abrufbar, einschließlich der Gründe für verworfene Knoten.
-  \item[E2] Jede Entscheidung des Abrufs --- Einstiegspunkte, verfolgte Kanten, Traversierungstiefe, Auswahl und Gewichtung --- ist vor der Übergabe an den Agenten veränderbar.
+  \item[E2] \textcolor{red}{Jede Entscheidung des Abrufs ist vor der Übergabe an den Agenten veränderbar: Einstiegspunkte, verfolgte Kanten, Traversierungstiefe, Auswahl und Gewichtung.}
   \item[E3] Die Angaben, die zu jedem Knoten offengelegt werden, also Code, Verbindungen und Auswahlgrund, werden bei der Kuratierung tatsächlich herangezogen.
 \end{description}
 
-E1 und E2 sind Eigenschaften der Konstruktion und werden durch die Beschreibung des Systems belegt. E3 ist es nicht: Ob die Offenlegung genutzt wird oder lediglich vorhanden ist, entscheidet sich am Verhalten der Entwickler. Dieses Ziel wird daher empirisch geprüft, über das Kuratierungsprotokoll, das laute Denken und den Interviewleitfaden der Nutzerstudie. Werden diese Angaben durchgängig übergangen, ist E3 verfehlt. Ob die Entwickler den Code oder den Auswahlgrund heranziehen, wird dabei getrennt berichtet.
+\textcolor{red}{E1 und E2 sind Eigenschaften der Konstruktion. Kapitel~\ref{chap:werkzeug} beschreibt das Werkzeug und prüft, wie weit E1 und E2 umgesetzt sind. Für E3 reicht die Beschreibung des Werkzeugs nicht aus: Ob die Entwickler die Angaben nutzen, zeigt sich erst an ihrem Verhalten.} \textcolor{red}{E3 wird daher in der Nutzerstudie geprüft, über den Export der Studienseite, das laute Denken und das Interview. Nutzen die Entwickler diese Angaben durchgängig nicht, ist E3 nicht erfüllt. Ob sie den Code oder den Auswahlgrund nutzen, wird getrennt berichtet.}
+
+% FF2 bis FF6 im Wortlaut des Exposés (Antwort des Betreuers 13.10.: Fragen stehen lassen, Wechsel begründen).
+\subsection*{\textcolor{red}{Wirkung der Beteiligung des Entwicklers}}
+
+\textcolor{red}{Beim automatischen Abruf und beim Kuratieren arbeitet das Werkzeug nach denselben Regeln. Diese Regeln bestimmen, welche Knoten das Werkzeug vorschlägt und in welcher Reihenfolge. Beim automatischen Abruf gehen die Vorschläge unverändert an den Agenten. Beim Kuratieren kann der Entwickler bei jedem Schritt eingreifen: Der Entwickler wählt Knoten ab, fügt Knoten hinzu, lädt Nachbarn nur dort, wo die Suche weitergehen soll, und ändert die Reihenfolge. So bringt der Entwickler eigenes Wissen und Codeverständnis ein, das den festen Regeln fehlt. Die Arbeit nimmt an, dass der Kontext dadurch besser werden kann. Sicher ist das nicht, denn der Entwickler kann auch wichtige Stellen übersehen oder abwählen.}
+
+\textcolor{red}{Die Arbeit erwartet einen Beitrag des Entwicklers vor allem an zwei Stellen. Die erste Stelle ist das Aussortieren. Eine Codestelle kann der Aufgabenbeschreibung ähneln und trotzdem nichts mit der Aufgabe zu tun haben. Aussortieren kann auch dem Modell helfen: \textcite{du2025contextlength} zeigen, dass die Leistung von Sprachmodellen mit der Länge der Eingabe sinken kann, selbst wenn alle nötigen Informationen enthalten sind. Die zweite Stelle ist die Richtung der Suche. Der Entwickler wählt die Einstiegspunkte und legt fest, wie weit die Suche von dort aus geht. Die Arbeit nimmt an, dass für beides ein grobes Verständnis der Aufgabe und der Codebasis genügt.}
+
+\textcolor{red}{Wer die Codebasis gut kennt, kann darüber hinaus Wissen einbringen, das nicht im Aufgabentext steht. Die Studierenden in der Nutzerstudie arbeiten erst seit Kurzem an der Codebasis (Abschnitt~\ref{sec:teilnehmende}). Diesen Beitrag kann die Studie deshalb kaum zeigen. Daraus folgen zwei Fragen:}
+
+\begin{quote}
+\textcolor{red}{\textbf{FF2:} Wie nah kommt die Auswahl, die Entwickler anhand der offengelegten Begründungen treffen, an eine gegen den Referenzkontext optimierte Auswahl heran?}
+
+\textcolor{red}{\textbf{FF3:} Verändert die schrittweise Kuratierung die Güte des übergebenen Kontextes gegenüber einem automatischen graphbasierten Retrieval?}
+\end{quote}
+
+\textcolor{red}{Maßstab für beide Fragen ist ein Referenzkontext je Aufgabe. Der Referenzkontext enthält die Codestellen, die für die Lösung oder für das Verständnis der Aufgabe relevant sind (Abschnitt~\ref{sec:aufgaben}). Die geänderten Stellen allein würden nicht genügen, weil zum Verständnis auch Code gehört, den die Lösung nicht ändert. Als optimal gilt in FF2 eine Auswahl, die den Referenzkontext vollständig abdeckt. Der Autor hat den Referenzkontext selbst festgelegt, der Referenzkontext ist deshalb kein unabhängiges Maß. FF2 fragt, wie nah die Auswahl der Entwickler dem Referenzkontext kommt. FF3 fragt, ob der Kontext durch das Kuratieren besser oder schlechter wird als der automatisch abgerufene.}
+
+\subsection*{\textcolor{red}{Wirkung auf den Agenten}}
+
+\textcolor{red}{Eine bessere Auswahl nützt nur, wenn sich die Auswahl auf die Arbeit des Agenten überträgt. Aus dem Strukturproblem folgt außerdem eine Frage zur Form der Übergabe:}
+
+\begin{quote}
+\textcolor{red}{\textbf{FF4:} In welchem Umfang schlägt sich eine veränderte Kontextgüte auf einer kontrollierten Aufgabenmenge in Lösungsqualität, Schrittzahl und Tokenverbrauch des Agenten nieder?}
+
+\textcolor{red}{\textbf{FF5:} Wirkt sich eine strukturierte Übergabe des Subgraphen gegenüber einer flachen Liste desselben Knotensatzes auf die Aufgabenlösung aus?}
+\end{quote}
+
+\textcolor{red}{FF4 wird in der Nutzerstudie an zwei Aufgaben untersucht. Vorrang hat die Lösungsqualität. Weniger Schritte oder weniger Tokens sind nur dann ein Gewinn, wenn auch das Ergebnis stimmt.}
+
+\textcolor{red}{FF5 verlangt einen Vergleich, bei dem beide Übergaben dieselben Knoten und zu jedem Knoten dieselben Angaben enthalten. Nur dann liegt ein Unterschied im Ergebnis an der Form der Übergabe. \textcite{pusch2026hitlkgqa} kritisieren, dass die Struktur eines Graphen verloren geht, wenn der Graph als Liste an ein Sprachmodell übergeben wird. Einen Vergleich beider Formen enthält ihre Arbeit nicht. Die Messung zu FF5 in Kapitel~\ref{chap:benchmark} prüft, wie der Agent die richtigen Codestellen findet.}
+
+\subsection*{\textcolor{red}{Kosten des Kuratierens}}
+
+\textcolor{red}{Das Kuratieren kostet den Entwickler Zeit und Aufmerksamkeit. Ob sich dieser Aufwand lohnt, hängt davon ab, wie groß der Aufwand ist und wie die Entwickler das Kuratieren bewerten. Daraus folgt:}
+
+\begin{quote}
+\textcolor{red}{\textbf{FF6:} Welcher Interaktionsaufwand entsteht durch die Kuratierung und wie bewerten Entwickler Nachvollziehbarkeit, Kontrolle und Vertrauenswürdigkeit des Verfahrens?}
+\end{quote}
+
+% PFLICHT 13.11. Punkt 3: Satz zum Nebennutzen, 6.1 (sec:studienfragen) zitiert den Satz fast wörtlich.
+% ERGÄNZEN (22.12.), sobald die Befragung im Januar gelaufen ist: hier am Schluss einen Satz zur Befragung (auch Fragen zum Vertrauen) und FF6 in der Zuordnung. Vorschlag in Notizen Befragung Januar.md. Grenzen stehen bewusst nicht hier, sondern in 5.5, 8.1 und 8.2 (TODO.md).
+\textcolor{red}{In FF6 steckt ein Zielkonflikt. Wer einen Agenten einsetzt, will Arbeit abgeben. Das Kuratieren verlangt dagegen, dass der Entwickler sich vorab mit dem Kontext beschäftigt. Dem Aufwand steht ein möglicher Nebennutzen gegenüber. Wer den Kontext selbst zusammenstellt, setzt sich dabei mit der Codebasis auseinander und kennt die Codebasis hinterher womöglich besser. Zeitmessungen allein genügen deshalb nicht. Die Nutzerstudie erhebt auch die Beanspruchung, die Bewertung der Oberfläche und Aussagen aus dem Interview.}
+
+\subsection*{\textcolor{red}{Zuordnung}}
+
+\textcolor{red}{Die Forschungsfragen werden in verschiedenen Teilen der Arbeit beantwortet. Kapitel~\ref{chap:werkzeug} beschreibt das Werkzeug und prüft E1 und E2 (FF1). Kapitel~\ref{chap:benchmark} misst das Retrieval auf einem Benchmark, bestimmt den Spielraum des Kuratierens (FF2) und untersucht die Form der Übergabe (FF5). Die Nutzerstudie in den Kapiteln~\ref{chap:nutzerstudie} und~\ref{chap:ergebnisse} prüft E3 (FF1) und untersucht FF2, FF3, FF4 und FF6. Im Mittelpunkt der Nutzerstudie steht eine eigene Hauptfrage: Verstehen Entwickler durch das Kuratieren die Zusammenhänge in der Codebasis besser, und können sie die Änderung des Agenten besser nachvollziehen? Abschnitt~\ref{sec:studienfragen} begründet diese Hauptfrage. Kapitel~\ref{chap:diskussion} führt die Antworten auf alle Fragen zusammen.}
 
 \section{Aufbau der Arbeit}% 0,5 S.
 % Inhalt: Rollen von Claude (Entwicklungswerkzeug, gemessener Agent, Schreibhilfe)
