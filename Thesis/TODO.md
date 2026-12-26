@@ -292,6 +292,7 @@ Aus der Durchsicht von Kapitel 6 am 13.11. (zwei Befundberichte, Gegenprüfung):
 ## Kapitel 2
 
 - [ ] 2.3 – Abschnitt "Semantische und lexikalische Suche" schreiben (Notizen in 02_grundlagen.tex), Budget mit 2.1/2.2 klären
+- [ ] 2.3 – RAG aufnehmen (entschieden 26.12.): Quelle Lewis u. a. 2020 lesen und eintragen, dann in einem Zug den KLÄREN-Marker in 4.2 (04_werkzeug.tex Z. 73) auflösen und die RAG-Erklärung in 3.4 (raggy-Absatz, dritter Satz) durch Verweis auf sec:suche-grundlagen ersetzen
 - [ ] 4.4 – Sobald 2.3 steht: Erklärungen zu Einbettung, Cosinus-Ähnlichkeit, Vektorindex, BM25 und RRF-Mechanik durch Verweis auf sec:suche-grundlagen ersetzen, Zitate dann in 2.3 statt 4.4
 
 ## Kapitel 3
