@@ -122,6 +122,9 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
 - [ ] **3.1, S. 6:** Alle getesteten Agenten lösen damit mehr Aufgaben, OpenHands beispielsweise 44,0 statt 38,6 Prozent.
   - Suche: „Augmentation yields consistent improvements in resolution rate“
   - Fig. 3, OpenHands mit GPT-5-mini
+- [ ] **3.1, S. 5:** Ein Sprachmodell bewertet jede gefundene Codestelle, nur die relevanten kommen in die Aufgabenbeschreibung.
+  - Suche: „filter insights“
+  - Die Bewertung selbst steht auf S. 12, Suche: „RELEVANCE: X/10“
 - [ ] **3.1, S. 7:** Ohne das Aussortieren geht ein großer Teil des Gewinns verloren.
   - Suche: „reduces or eliminates much of the benefit“
   - Nur mit SWE-agent getestet, Tab. 1
@@ -130,17 +133,20 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
 
 `ouyang2024repograph` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/ouyang2024repograph.pdf)
 
+- [ ] **3.2, S. 5:** Der Graph bildet vor allem Funktionen und Klassen und ihre Verbindungen ab.
+  - Suche: „Our focus is primarily on the functions and classes“
 - [ ] **3.2, S. 7:** Alle vier getesteten Systeme lösen mit RepoGraph mehr Aufgaben, SWE-agent 20,3 statt 18,3 Prozent.
   - Suche: „brings consistent performance gain for all combinations of frameworks“
   - Tab. 2, SWE-agent mit GPT-4o
-- [ ] **3.2, S. 9:** Mit den ungekürzten Nachbarn der Nachbarn löste das System weniger Aufgaben als ohne RepoGraph.
+- [ ] **3.2, S. 9:** Agentless löst ohne RepoGraph 27,3 Prozent, mit den direkten Nachbarn 29,7, mit deren ungekürzten Nachbarn nur 26,0.
   - Suche: „directly flattening this information results in the poorest performance“
-  - Tab. 4
+  - Tab. 4: 29,67 und 26,00. Der Wert ohne RepoGraph steht auf S. 7, Tab. 2, Agentless mit GPT-4o: 27,33
 - [ ] **3.5, S. 9:** 26,0 Prozent ungekürzt, 28,7 Prozent zusammengefasst.
   - Suche: „even lower than the original baseline“
   - Tab. 4: 26,00 und 28,67
-- [ ] **3.5, S. 5:** Der Agent bestimmt den Suchbegriff und erhält die Codestellen darum herum.
-  - Suche: „ego-graphs (Hu et al., 2024) with the search term in the centric“
+- [ ] **3.5, S. 6:** Der Agent bestimmt den Suchbegriff und erhält die Codestellen darum herum.
+  - Suche: „The search term is also determined by the agent accordingly“
+  - Die Codestellen darum herum auf S. 5, Suche: „ego-graphs (Hu et al., 2024) with the search term in the centric“
 
 ### KGCompass
 
@@ -148,11 +154,16 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
 
 - [ ] **3.2, S. 1:** Der Graph enthält Dateien, Klassen, Funktionen, Issues und Pull Requests.
   - Suche: „links repository artifacts (issues and pull requests) and codebase entities (files, classes, and functions)“
+- [ ] **3.2, S. 3:** Die Suche beginnt bei der Fehlerbeschreibung und folgt den Kanten zu den Funktionen.
+  - Suche: „we start from the issue text“
 - [ ] **3.2, S. 12:** 58,3 Prozent der Aufgaben gelöst, ohne Graph 38,7 Prozent.
   - Suche: „pure-LLM Claude-4 Sonnet 38.7%“
   - Tab. 2
+- [ ] **3.2, S. 9:** Ohne den Graphen schlägt das Sprachmodell die Funktionen allein anhand der Fehlerbeschreibung vor.
+  - Suche: „proposes up to 20 function-level candidates from the issue description“
 - [ ] **3.2, S. 14:** 89,7 Prozent der gefundenen fehlerhaften Funktionen waren nicht direkt mit der Fehlerbeschreibung verbunden.
   - Suche: „89.7% that depend on at least one intermediate entity“
+  - Dateien als häufigster Zwischenknoten auf derselben Seite, Suche: „113 files (72.4%)“
 - [ ] **3.5, S. 9:** 15 Funktionen per Formel, bis zu fünf weitere vom Sprachmodell.
   - Suche: „top 15 functions plus up to 5 LLM suggestions“
   - Formel auf S. 5 und 6
