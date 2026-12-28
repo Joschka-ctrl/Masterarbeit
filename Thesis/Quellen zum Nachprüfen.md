@@ -119,9 +119,9 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
 
 - [ ] **3.1, S. 1:** CodeScout durchsucht vorab das Repository und ergänzt die Aufgabenbeschreibung.
   - Suche: „lightweight pre-exploration of the target codebase“
-- [ ] **3.1, S. 1:** Agenten lösen damit bis zu 20 Prozent mehr Aufgaben.
-  - Suche: „20% improvement in resolution rates“
-  - Höchster Wert, siehe Fig. 3 (S. 6)
+- [ ] **3.1, S. 6:** Alle getesteten Agenten lösen damit mehr Aufgaben, OpenHands beispielsweise 44,0 statt 38,6 Prozent.
+  - Suche: „Augmentation yields consistent improvements in resolution rate“
+  - Fig. 3, OpenHands mit GPT-5-mini
 - [ ] **3.1, S. 7:** Ohne das Aussortieren geht ein großer Teil des Gewinns verloren.
   - Suche: „reduces or eliminates much of the benefit“
   - Nur mit SWE-agent getestet, Tab. 1
