@@ -122,3 +122,7 @@
 %    stehen dann hier.
 % 3. TODO.md: beide Punkte im Block "Kapitel 2" abhaken.
 \label{sec:suche-grundlagen}
+
+% RAG (28.12.): steht am Ende des Abschnitts, Einbettungen müssen davor erklärt sein.
+% lewis2020rag, am Volltext geprüft: Bezeichnung S. 2 ("which we refer to as retrieval-augmented generation (RAG)"), Ablauf S. 2 und 3, Wissen austauschbar ohne neues Training S. 7 und 8, Wikipedia und Einbettungen S. 4. Ähnlichkeit dort Skalarprodukt, nicht Cosinus (S. 3). "Chunks" ist dort kein Fachbegriff, heutiger Gebrauch z. B. romerolauro2025raggy S. 1.
+\textcolor{red}{\emph{Retrieval-Augmented Generation} (RAG) verbindet eine Suche mit einem Sprachmodell. Die Bezeichnung stammt von \textcite{lewis2020rag}. Zu einer Anfrage ruft ein solches System zuerst passende Textabschnitte ab und übergibt sie zusammen mit der Anfrage dem Sprachmodell. Solche Abschnitte heißen heute meist Chunks. So kann das Modell Informationen nutzen, die es im Training nicht gelernt hat. Bei \textcite{lewis2020rag} stammen die Abschnitte aus Wikipedia und werden über Einbettungen gefunden.}
