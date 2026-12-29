@@ -2,18 +2,8 @@
 
 \chapter{Das Werkzeug}
 \label{chap:werkzeug}
-\begin{offen}
-Kapitel 4 — Budget: 12 Seiten — Schreiben: 26.10.–13.11. (fertig 13.11., interner Meilenstein)\par
-Konzeption und Umsetzung getrennt (Beschluss 26.10.).\par
-Zwei Abbildungen: Pipeline mit Eingriffspunkten ($\rightarrow$ 4.2), Graphschema ($\rightarrow$ 4.3).\par
-Module, Werkzeuge und Konfiguration als Tabelle, keine Codebeschreibung.\par
-Schreibreihenfolge (Plan 27.10.): 4.3 $\rightarrow$ 4.4 $\rightarrow$ 4.5 $\rightarrow$ 4.2 $\rightarrow$ 4.1 $\rightarrow$ 4.6\par
-\textbf{SCHREIB-WORKFLOW (siehe codebase-graph\textbackslash{}docs\textbackslash{}textnotizen-2026-09-09-werkzeug-und-vormessungen.md):}\par
-\textbullet\ Hauptquelle ist Teil 0 + Teil A der Textnotizen (geprüfte Formulierungen), die Stichpunkte hier sind nur die Verteilung auf die Abschnitte. Zuordnung: A1/A2 $\rightarrow$ 4.2/4.3, A3 (Pipeline in vier Stufen) $\rightarrow$ 4.4, A4 (drei Betriebsmodi) + A5 (Technik tabellarisch) $\rightarrow$ 4.5, A6 (Grenzen) $\rightarrow$ 4.6.\par
-\textbullet\ Schreibregeln: Teil E der Textnotizen (verbotene Formulierungen E1, Kennzeichnungspflichten E2, Nachweise in den Anhang E3, Validität mit Zahlen E4).\par
-\textbullet\ Nach Erstfassung: Prüfagenten-Runde abschnittsweise gegen Quellen und Code (Muster wie Prüfprotokoll Teil F, 09.09.).\par
-Erzähllinie Konzeption/Umsetzung (geändert 04.11.): 4.2 beschreibt das mit dem Betreuer abgestimmte Konzept aus dem Exposé (schrittweise Kuratierung), Abweichungen davon werden begründet berichtet. Der One-Shot-Modus steht nur als Vorläufer in der Fußnote in 4.5.
-\end{offen}
+
+\textcolor{red}{Dieses Kapitel beschreibt das Werkzeug, das in dieser Arbeit entstanden ist. Es ruft den Kontext für einen Coding-Agenten aus einem Graphen der Codebasis ab und lässt den Entwickler die Auswahl prüfen und verändern. Damit geht es um FF1, die Frage nach der Gestaltung eines solchen Werkzeugs (Abschnitt~\ref{sec:forschungsfragen}). Nach einem Überblick mit den wichtigsten Begriffen folgen das Konzept und die Umsetzung, vom Quellcode bis zum Kontext, den der Agent erhält. Danach zeigt das Kapitel, wie weit die Entwurfsziele E1 und E2 umgesetzt sind, und nennt die Grenzen des Werkzeugs.}
 
 \section{Überblick, Ziel und Grundbegriffe}% 2 S. — ZULETZT schreiben (nimmt Kapitel vorweg)
 \label{sec:werkzeug-ueberblick}
@@ -34,7 +24,7 @@ Der Abruf ist der Vorgang, in dem das Werkzeug zu einer Aufgabe den Kontext zusa
 
 Was der Agent am Ende erhält, heißt in dieser Arbeit Kontextblock. Er enthält die Seeds und die am besten bewerteten Nachbarn, zusammen höchstens 30 Knoten. Zu jedem Knoten nennt er unter anderem Name, Typ, Datei und Zeilen sowie den Anfang seines Beschreibungstexts. Bei Funktionen und Klassen ist das meist der Anfang ihres Codes. Den vollständigen Code liest der Agent bei Bedarf selbst aus den genannten Dateien. Der Kontextblock zeigt ihm, wo er lesen muss, ersetzt die Codebasis aber nicht. Seine Form im Einzelnen beschreibt Abschnitt~\ref{sec:betriebsmodi}. Der Abruf läuft in einem von zwei Betriebsmodi. Im automatischen Modus läuft er ohne Unterbrechung durch, und der Agent erhält den Kontextblock sofort. Im stufenweisen Modus hält er dagegen nach jeder seiner vier Stufen an (Abschnitt~\ref{sec:abrufpipeline}), damit der Nutzer eingreifen kann. Dort ist die Grenze von 30 Knoten nur ein Startwert, den der Nutzer verstellen kann, und er kann Knoten von Hand hinzufügen. Der Agent wartet, bis der Nutzer den Kontext bestätigt oder eine Frist abläuft.
 
-Abschnitt~\ref{sec:konzeption} beschreibt die Konzeption des Werkzeugs mit ihren Zielen, der geplanten Architektur und der Beteiligung des Nutzers am Abruf. Die Umsetzung folgt in drei Abschnitten: Abschnitt~\ref{sec:codegraph} zeigt, wie der Codegraph entsteht, Abschnitt~\ref{sec:abrufpipeline} beschreibt die Abrufpipeline, und Abschnitt~\ref{sec:betriebsmodi} behandelt die Betriebsmodi, die Oberfläche und die Form, in der der Agent den Kontext erhält. Abschnitt~\ref{sec:werkzeug-grenzen} nennt die Grenzen des Werkzeugs. Mit welchen Messungen es entwickelt und ausgewertet wurde, beschreibt Kapitel~\ref{chap:benchmark}.
+\textcolor{red}{Mit welchen Messungen das Werkzeug entwickelt und ausgewertet wurde, beschreibt Kapitel~\ref{chap:benchmark}.}
 
 \section{Konzeption}% 2 S. — nach der Umsetzung schreiben
 \label{sec:konzeption}
