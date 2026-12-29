@@ -1,10 +1,11 @@
 # Quellen zum Nachprüfen
 
-Stand 28.12.2026. Quellen aus Kapitel 3 und den Abschnitten 1.5, 2.3 und 4.2 mit den Aussagen, die im Text stehen.
+Stand 29.12.2026. Quellen aus Kapitel 3 und den Abschnitten 1.5, 2.3 und 4.2 mit den Aussagen, die im Text stehen.
 
 - „S.“ ist immer die Seite im PDF, nicht die gedruckte Seitenzahl.
 - „Suche“ ist der Wortlaut im PDF. Findet Strg+F ihn wegen eines Zeilenumbruchs nicht, nur die ersten drei Wörter suchen.
 - Bei Aussagen ohne „Suche“ stehen die Werte in der genannten Tabelle.
+- **GANZ WICHTIG** steht bei Stellen, an denen sich die Quelle selbst widerspricht. Diese zuerst prüfen. Bisher eine: 3.3, Du u. a., 39 Prozent (S. 17 gegen S. 7).
 
 ## 1. Neue Quellen
 
@@ -172,11 +173,19 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
 
 `liu2023lostmiddle` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/liu2023lostmiddle.pdf)
 
-- [ ] **3.3, S. 18:** GPT-3.5-Turbo: Abschnitt ganz vorn 76 Prozent, an zehnter Stelle 54 Prozent.
-  - Tab. 6, Zeile GPT-3.5-Turbo: 75,8 und 53,8
-- [ ] **3.3, S. 5:** Ganz ohne Textabschnitte 56 Prozent.
+- [ ] **3.3, S. 5:** Je nach Test 10, 20 oder 30 Textabschnitte.
+  - Suche: „10, 20, and 30 total documents“
+- [ ] **3.3, S. 3:** Nur einer der Textabschnitte enthält die Antwort.
+  - Suche: „exactly one of the documents contains the answer“
+- [ ] **3.3, S. 18:** GPT-3.5-Turbo mit 20 Textabschnitten: Abschnitt mit der Antwort ganz vorn 76 Prozent, an zehnter Stelle 54 Prozent.
+  - Tab. 6, Zeile GPT-3.5-Turbo: 75,8 (Index 0) und 53,8 (Index 9, die Zählung beginnt bei 0)
+- [ ] **3.3, S. 5:** Ohne Textabschnitte 56 Prozent.
   - Suche: „performance without any input documents“
-  - Tab. 1: 56,1
+  - Tab. 1, Closed-Book: 56,1
+- [ ] **3.3, S. 18:** GPT-3.5-Turbo mit 10 Textabschnitten, Abschnitt mit der Antwort in der Mitte: 61 Prozent.
+  - Tab. 5, Zeile GPT-3.5-Turbo: 61,2 (Index 4)
+- [ ] **3.3, S. 5 und 18:** Schlechter als ohne Textabschnitte werden nicht alle getesteten Sprachmodelle.
+  - Tab. 1 (Closed-Book) gegen Tab. 5 bis 7, jeweils niedrigster Wert: Claude-1.3 48,3 gegen 54,8, MPT-30B-Instruct 31,5 gegen 49,0, LongChat-13B 35,0 gegen 51,3. Nur GPT-3.5-Turbo fällt darunter, 56,1 gegen 53,8
 
 ### Context Length Alone Hurts LLM Performance (Du u. a.)
 
@@ -188,11 +197,17 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
   - Suche: „replacing the natural language tokens with whitespace“
 - [ ] **3.3, S. 16:** Llama 3 fällt bei Programmieraufgaben von 57 auf 26 Prozent.
   - Tab. 7, Zeile Llama HumanEval: 57,3 minus 31,7, Leerzeichen zwischen Aufgabe und Frage
-- [ ] **3.3, S. 17:** Stehen die Leerzeichen vor der ganzen Aufgabe, sind es noch 38 Prozent.
-  - Tab. 8, Zeile Llama3 HumanEval: 57,3 minus 19,4. Erklärung auf S. 7, Fig. 4 (b)
+- [ ] **GANZ WICHTIG: 3.3, S. 17:** Stehen die Leerzeichen vor der ganzen Aufgabe, sind es noch **39 Prozent** (am 29.12. von 38 korrigiert).
+  - Tab. 8, Zeile Llama3 HumanEval, Spalte 30000: 57,3 minus **18,3**
+  - **Die Quelle widerspricht sich:** Der Fließtext auf S. 7 nennt 19,4, das ergäbe 38 Prozent. In Tab. 8 stehen die 19,4 eine Zeile tiefer bei MMLU. Suche: „of only 19.4% with space“
+  - Für 39 spricht auch Fig. 4 (b) auf S. 7, die grüne Kurve (Llama-HumanEval) endet bei etwa 39
+  - Tabelle direkt im PDF ansehen, beim Kopieren als Text verrutschen die Zeilen
+  - In der veröffentlichten Fassung (Findings of EMNLP 2025) nachsehen, ob der Widerspruch dort behoben ist
+- [ ] **3.3, S. 7:** Dabei bleibt der Abstand zwischen Aufgabe und Frage gleich, nur die Länge wächst.
+  - Suche: „the distance does not change with input size“
 - [ ] **3.3, S. 6:** GPT-4o fällt von 68 auf 65 Prozent.
-  - Tab. 2, Zeile GPT-4o HumanEval: 68,3 minus 3,1
-- [ ] **3.3, S. 6:** Bei den nicht öffentlichen Sprachmodellen wie GPT-4o ist der Rückgang meist kleiner.
+  - Tab. 2, Zeile GPT-4o HumanEval: 68,3 minus 3,1, Leerzeichen zwischen Aufgabe und Frage
+- [ ] **3.3, S. 6:** Bei nicht öffentlichen Sprachmodellen sinkt der Anteil gelöster Aufgaben durch die Leerzeichen meist weniger stark.
   - Suche: „closed-source models generally exhibit more robustness than the open-source ones“
 
 ### AgentStepper
