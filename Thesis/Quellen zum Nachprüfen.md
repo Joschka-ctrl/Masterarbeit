@@ -1,6 +1,6 @@
 # Quellen zum Nachprüfen
 
-Stand 29.12.2026. Quellen aus Kapitel 3 und den Abschnitten 1.5, 2.3 und 4.2 mit den Aussagen, die im Text stehen.
+Stand 30.12.2026. Quellen aus Kapitel 3 und den Abschnitten 1.5, 2.3 und 4.2 mit den Aussagen, die im Text stehen.
 
 - „S.“ ist immer die Seite im PDF, nicht die gedruckte Seitenzahl.
 - „Suche“ ist der Wortlaut im PDF. Findet Strg+F ihn wegen eines Zeilenumbruchs nicht, nur die ersten drei Wörter suchen.
@@ -25,7 +25,7 @@ Neu hinzugekommen am 28.12.
 
 `balepur2026impaired` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/balepur2026impaired.pdf) · arXiv 2026, dort als „In-progress Preprint“ bezeichnet, vor der Abgabe nachsehen, ob es veröffentlicht ist
 
-- [ ] **3.4, S. 1:** 54 Studierende erstellten eine Website, entweder mit einem Agenten oder mit einem Chatbot.
+- [ ] **3.4, 3.5, S. 1:** 54 Studierende erstellten eine Website, entweder mit einem Agenten oder mit einem Chatbot.
   - Suche: „we have 54 students create a website with one of two AI systems“
   - Je 27 Personen, Abbildung auf S. 1
 - [ ] **3.4, S. 4:** In der Chatbot-Gruppe mussten sie den Code selbst schreiben oder allgemeine Codebeispiele anpassen.
@@ -33,14 +33,14 @@ Neu hinzugekommen am 28.12.
 - [ ] **3.4, S. 2:** Die Agenten-Gruppe löste die Aufgabe besser, beantwortete Verständnisfragen aber deutlich schlechter.
   - Suche: „agents create higher-quality code at first, but lower comprehension makes the code harder to use“
   - Werte in den Abbildungen auf S. 1 und 5
-- [ ] **3.4, S. 7:** Bedarf an Interaktionen, die den Nutzer aktiv einbinden, statt ihn nur passiv prüfen zu lassen.
+- [ ] **3.4, 3.5, S. 7:** Bedarf an Interaktionen, die den Nutzer aktiv einbinden, statt ihn nur passiv prüfen zu lassen.
   - Suche: „designing agent interactions that encourage active engagement versus passive review“
 
 ### Shen und Tamkin: How AI Impacts Skill Formation
 
 `shen2026skill` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/shen2026skill.pdf) · arXiv 2026, Fassung v3 (in v1 stehen andere Zahlen), Poster auf einem Workshop der ICLR 2026
 
-- [ ] **3.4, S. 9:** Beim Lernen einer neuen Programmbibliothek war das Verständnis geringer, wenn ein KI-Assistent half.
+- [ ] **3.4, 3.5, S. 9:** Beim Lernen einer neuen Programmbibliothek war das Verständnis geringer, wenn ein KI-Assistent half.
   - Suche: „the level of skill formation gained by completing the task, measured by our quiz, is significantly reduced“
   - Chat-Assistent, kein Agent
 - [ ] **3.4, S. 19:** Gut schnitten die ab, die sich den Code erklären ließen oder nur nach Konzepten fragten.
@@ -60,6 +60,18 @@ Neu hinzugekommen am 28.12.
 - [ ] **3.5, S. 9:** Den Kontext sammelt in der Regel der Agent.
   - Suche: „hope the agent retrieves the right information“
   - Ganzen Abschnitt lesen, eigene Dateien ergänzen geht auch (S. 7)
+- [ ] **3.5, S. 8:** Der Dateibaum zeigt, welche Dateien der Agent gelesen hat.
+  - Suche: „The color coding reveals how the agent interacted with each file“
+- [ ] **3.5, S. 6:** Auch bei Monet kuratiert der Entwickler den Kontext.
+  - Suche: „Developers become active curators of the context“
+- [ ] **3.5, S. 9:** Auch bei Monet kann der Agent zuerst nur Kontext sammeln, bevor er Code schreibt.
+  - Suche: „then curate the generated context before continuing“
+- [ ] **3.5, S. 7:** Der Entwickler kann Dateien auch selbst zusammenstellen.
+  - Suche: „the developer can drag context nodes onto the canvas from a file tree“
+- [ ] **3.5, S. 10:** Teile lassen sich in andere Gespräche übernehmen.
+  - Suche: „can be moved or duplicated into new conversations“
+- [ ] **3.5, S. 10:** Veraltete Dateien lassen sich neu einlesen.
+  - Suche: „each tool result node can be re-executed“
 - [ ] **3.5, S. 7:** Die Verbindungen zeigen den Gesprächsverlauf und nicht die Beziehungen im Code.
   - Suche: „A chain is a connected sequence of context nodes that represents a single conversation“
   - „nicht die Beziehungen im Code“ ist daraus geschlossen
@@ -103,16 +115,36 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
 
 `li2026contextbench` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/li2026contextbench.pdf)
 
-- [ ] **3.1, S. 7:** Agenten finden 46 bis 61 Prozent der nötigen Codezeilen, 20 bis 32 Prozent der abgerufenen Zeilen sind nötig.
+- [ ] **3.1, S. 7:** Agenten nennen 46 bis 61 Prozent der markierten Zeilen, 20 bis 32 Prozent der genannten Zeilen sind markiert.
   - Tab. 2, Zeilenebene: Recall 0,461 bis 0,606, Precision 0,195 bis 0,318
-- [ ] **3.1, S. 7:** Aufwendigere Agenten finden den Code kaum besser als ein einfacher.
+- [ ] **3.1, S. 7:** Der einfachste Agent nennt mit 61 Prozent die meisten markierten Zeilen.
   - Suche: „more sophisticated scaffolding does not necessarily lead to better context retrieval performance“
-- [ ] **3.1, S. 8:** Agenten, die mehr vom nötigen Code finden, lösen tendenziell mehr Aufgaben.
+- [ ] **3.1, 3.5, S. 8:** Wird mehr nötiger Code gefunden, werden tendenziell mehr Aufgaben gelöst (vier Sprachmodelle im selben Agenten).
   - Suche: „LLM agents that cover a larger portion of gold contexts tend to achieve higher Pass@1 scores“
+- [ ] **3.1, S. 1:** Der Agent stützt sich auf den abgerufenen Code.
+  - Suche: „which underpins the agent's reasoning“
+- [ ] **3.1, S. 7:** Alle fünf Agenten nutzen dasselbe Sprachmodell (GPT-5).
+  - Suche: „All agents are evaluated with an advanced LLM backbone“
+- [ ] **3.1, S. 2:** Fachleute haben den nötigen Code markiert, die Aufgaben stammen aus vier vorhandenen Benchmarks.
+  - Suche: „expert developers identify as necessary to resolve a given issue“ und „four widely used benchmarks“
+- [ ] **3.1, S. 8:** Zu viel Code kann den Agenten stören.
+  - Suche: „excessive context can introduce noise“
+- [ ] **3.1, S. 6:** Der Agent nennt den benutzten Code, bevor er die Lösung einreicht.
+  - Suche: „we require the coding agent to explicitly declare, before submitting its final patch“
+- [ ] **3.1, S. 1:** Angesehener und benutzter Code unterscheiden sich stark, deshalb „nennen“ statt „finden“.
+  - Suche: „substantial gaps exist between explored and utilized context“
+- [ ] **3.1, S. 16:** Wortlaut der Frage an den Agenten.
+  - Suche: „please provide the CODE CONTEXT you used to generate the patch“
+- [ ] **3.1, S. 8:** Zweiter Vergleich: Claude Sonnet 4.5 nennt 59 Prozent und löst 53, Gemini 2.5 Pro 31 und 36.
+  - Tab. 3, Zeilenebene: Recall 0,588 und 0,313, Pass@1 0,530 und 0,364
 - [ ] **3.2, S. 7:** Prometheus gegen den einfachen Agenten: 58 gegen 61 Prozent gefunden, 20 gegen 30 Prozent davon nötig, 51 gegen 47 Prozent gelöst.
   - Tab. 2: Recall 0,584 gegen 0,606, Precision 0,195 gegen 0,301, Pass@1 0,512 gegen 0,472
 - [ ] **3.2, S. 22:** Als nötig zählt nur ein knapper Ausschnitt, auch weiterer Code kann hilfreich sein.
   - Suche: „strict penalty for retrieving any additional context that may also be helpful“
+- [ ] **3.5, S. 7:** Prometheus hat unter den fünf Agenten den größten Anteil an nicht unbedingt nötigem Code und löst trotzdem die meisten Aufgaben.
+  - Tab. 2: Precision auf Zeilenebene 0,195 (niedrigster Wert), Pass@1 0,512 (höchster Wert)
+- [ ] **3.5, S. 7:** Prometheus ruft den Code über einen Graphen ab.
+  - Suche: „graph-based repository retrieval“
 
 ### CodeScout
 
@@ -186,12 +218,14 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
   - Tab. 5, Zeile GPT-3.5-Turbo: 61,2 (Index 4)
 - [ ] **3.3, S. 5 und 18:** Schlechter als ohne Textabschnitte werden nicht alle getesteten Sprachmodelle.
   - Tab. 1 (Closed-Book) gegen Tab. 5 bis 7, jeweils niedrigster Wert: Claude-1.3 48,3 gegen 54,8, MPT-30B-Instruct 31,5 gegen 49,0, LongChat-13B 35,0 gegen 51,3. Nur GPT-3.5-Turbo fällt darunter, 56,1 gegen 53,8
+- [ ] **3.5, S. 18:** Eine längere Eingabe kann Sprachmodellen schaden.
+  - Folgerung aus den Werten zu 3.3: GPT-3.5-Turbo in der Mitte 61,2 Prozent bei 10 Textabschnitten (Tab. 5), 53,8 bei 20 (Tab. 6)
 
 ### Context Length Alone Hurts LLM Performance (Du u. a.)
 
 `du2025contextlength` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/du2025contextlength.pdf)
 
-- [ ] **3.3, 1.5, S. 1:** Die Länge allein kann schaden, auch wenn alle nötigen Informationen erhalten bleiben.
+- [ ] **3.3, 3.5, 1.5, S. 1:** Die Länge allein kann schaden, auch wenn alle nötigen Informationen erhalten bleiben.
   - Suche: „the sheer length of the input alone can hurt LLM performance“
 - [ ] **3.3, S. 6:** Aufgaben werden mit Leerzeichen verlängert.
   - Suche: „replacing the natural language tokens with whitespace“
@@ -210,17 +244,6 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
 - [ ] **3.3, S. 6:** Bei nicht öffentlichen Sprachmodellen sinkt der Anteil gelöster Aufgaben durch die Leerzeichen meist weniger stark.
   - Suche: „closed-source models generally exhibit more robustness than the open-source ones“
 
-### AgentStepper
-
-`agentstepper2026` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/agentstepper2026.pdf)
-
-- [ ] **3.4, S. 7:** Nachträglich durchgehen oder während des Laufs anhalten.
-  - Suche: „post hoc to inspect a completed trajectory or interactively to control the execution of an agent“
-- [ ] **3.4, S. 1:** Prompts und Werkzeugaufrufe lassen sich an Haltepunkten ändern.
-  - Suche: „live editing of prompts and tool invocations“
-- [ ] **3.4, S. 6:** Anzeige in zeitlicher Reihenfolge.
-  - Suche: „sorted chronologically“
-
 ### raggy
 
 `romerolauro2025raggy` · [PDF öffnen](../Expose/Expose_v4/pdfLiteratur/romerolauro2025raggy.pdf)
@@ -233,6 +256,11 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
   - Suche: „220 PDFs from the website of a real hospital system“
 - [ ] **3.4, S. 8:** Wunsch, zu einem Chunk auch das Dokument zu sehen.
   - Suche: „view which specific documents chunks came from“
+- [ ] **3.4, 3.5, S. 7:** Der Eingriff dient dazu, die Pipeline zu verbessern.
+  - Suche: „repeat steps 1-6 as needed to refine the pipeline“
+- [ ] **3.4, 3.5, S. 10:** Zehn der zwölf Teilnehmenden konnten einen Textabschnitt für sich allein nicht schnell beurteilen.
+  - Suche: „unable to quickly ascertain“
+  - Gezählt aus der Klammer dahinter: P1-P3, P5-P10, P12. Dass es bei Code ähnlich ist, ist eine Annahme der Arbeit
 
 ### LinkQ
 
@@ -261,3 +289,5 @@ Die Quellen waren schon da, die Sätze dazu in Kapitel 3 sind im Dezember neu ge
   - Suche: „No user-in-the-loop control“
 - [ ] **3.5, S. 6:** Selbst geprüft werden diese drei Punkte dort nicht.
   - Fehlen lässt sich nicht zitieren. Experimente auf S. 6, 14 und 15 ansehen
+- [ ] **3.4, 3.5, S. 6:** Der Nutzer korrigiert die Abfrage, nicht die abgerufenen Knoten.
+  - Suche: „The output is a revised Cypher query string“
