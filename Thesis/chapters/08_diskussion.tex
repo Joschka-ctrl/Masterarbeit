@@ -29,10 +29,123 @@
 % NEU 16.11.: Aus Kapitel 6 sind die Nennungen des Exposés gestrichen (Wunsch des Autors). Falls gebraucht, hier bei FF6: Die Vertrauensskala des Exposés wurde nicht erhoben, zur Bewertung des Verfahrens gibt es SUS und Interview (alter Wortlaut als Kommentar in 6.4). Die Sitzungsdauer von 100 statt 60 Minuten steht nirgends mehr, alter Wortlaut: "Im Exposé waren 60 Minuten vorgesehen. Die längere Dauer ergibt sich aus den Vorher-Nachher-Bögen und der freien Erklärung, die mit der Hauptfrage hinzukamen, und aus der Aufwärmaufgabe."
 
 % FF5 gegen die Literatur (Strukturproblem, pusch2026hitlkgqa, ouyang2024repograph): Entwurf in Thesis/Plan FF5 Einbau.md, Abschnitt 4.11 und weitere Punkte für 8.1. Quellen vorher prüfen (Abschnitt 5 dort). Namen wie in 5.3 seit 06.12.: flache Liste, Liste mit Herkunft, Baum, JSON ("Weg" im Plan heißt jetzt "Herkunft").
+
+% STICHPUNKTE (02.01.), stehen sichtbar im Text und werden beim Schreiben durch Fließtext ersetzt. C automatisch, D kuratiert.
+\medskip\noindent\textbf{Hauptfrage: Verstehen die Probanden die Zusammenhänge besser?}
+\begin{itemize}[nosep]
+  \item Kein durchgängiger Vorteil durch das Kuratieren: D liegt im Mittel 6,9 Prozentpunkte vorn, bei E +18,8, bei \#74 $-$5,0 (7.2).
+  \item Der Vorsprung hängt an einer einzigen Frage, Frage 4 von E. Ohne sie läge C um 2,5 Prozentpunkte vorn (7.2).
+  \item Warum E und \#74 verschieden ausfallen: P05 suchte beim Kuratieren gezielt nach Antworten, P07 nicht, die übrigen sechs wurden nicht gefragt. Bei den Fragen, die nur nachher gestellt wurden, steht es 6 zu 6 von 16 (7.2).
+  \item Vermutung aus 6.1: Wer kuratiert, sieht die Stellen schon vorher. P05 erkannte den Hook so wieder. P07 war unter D trotzdem überfordert (7.3).
+  \item Literatur: Monet vermutet, dass Kuratieren dem Verständnis hilft, misst es aber nicht. Balepur et al. fordern aktive Einbindung, vergleichen aber Agent gegen Chatbot (3.4, 3.5).
+\end{itemize}
+
+\medskip\noindent\textbf{Hauptfrage: Können sie die Änderung besser nachvollziehen?}
+\begin{itemize}[nosep]
+  \item Kein erkennbarer Vorteil: bei \#74 vier Nennungen unter D gegen drei unter C, bei E je acht. Die Selbsteinschätzung liegt unter beiden bei 2,9 (7.3).
+\end{itemize}
+
+\medskip\noindent\textbf{FF1: Gestaltung des Werkzeugs}
+\begin{itemize}[nosep]
+  \item E1 (Auswahlgrund offenlegen) ist umgesetzt. E2 (alles veränderbar) nur teilweise: Die Kantentypen sind fest, die Gewichte waren in der Studie nicht verstellbar (Kapitel 4).
+  \item E3 (Angaben werden genutzt) getrennt beantworten: Den Code nutzten die meisten, den Auswahlgrund kaum. Nur P04, P09 und P10 erwähnten ihn (7.4). Gerade der Auswahlgrund unterscheidet das Werkzeug von Monet (3.5).
+  \item Der Abruf gewann vor allem durch die Seed-Suche: Recall@10 von 84,2 gegen 68,0 Prozent bei BM25 auf den 110 Kontrollaufgaben (5.6).
+  \item Die Traversierung trug wenig bei, obwohl die fehlenden Dateien meist höchstens zwei Kanten entfernt lagen. Auf 23 Plätze kamen 600 bis knapp 7000 Knoten (5.6). Schwierig ist also die Auswahl der Nachbarn, und dort setzt das Kuratieren an.
+\end{itemize}
+
+\medskip\noindent\textbf{FF2: Wie nah kommt die Auswahl an das Optimum?}
+\begin{itemize}[nosep]
+  \item Optimal heißt: alle Referenzsymbole gedeckt und möglichst wenige weitere Knoten (1.5). Nur P05 (21 Knoten) und P08 (18 Knoten) kamen näher heran als der automatische Kontext mit 30 Knoten (7.4).
+  \item Bei der Deckung gab es kaum Spielraum. In sieben von acht Sitzungen war der automatische Kontext schon vollständig (7.4).
+  \item Nur teilweise beantwortet: Ein Vergleich mit einer berechneten optimalen Auswahl fehlt.
+  \item Annahme aus 1.5, dass ein grobes Verständnis genügt: P04 wusste nach eigener Aussage zu wenig, verbesserte aber als einzige Person die Deckung (7.4).
+  \item Literatur: ContextBench findet große Lücken im Abruf, misst aber anders, nämlich markierte Zeilen statt Knoten (3.1).
+\end{itemize}
+
+\medskip\noindent\textbf{FF3: Wird der Kontext durch das Kuratieren besser?}
+\begin{itemize}[nosep]
+  \item Die Deckung blieb bei fünf Probanden gleich, stieg bei P04 und sank bei P06 und P07. Größe und Zusammensetzung änderten sich stark (7.4).
+\end{itemize}
+
+\medskip\noindent\textbf{FF4: Hilft es dem Agenten?}
+\begin{itemize}[nosep]
+  \item Alle 16 Läufe bestanden, auch ohne Kuratieren. Ein Vorteil konnte sich dort nicht zeigen (7.5).
+  \item Schrittzahl, Tokenverbrauch und Arbeitszeit zeigen keinen erkennbaren Unterschied. Bei vier Läufen je Aufgabe und Bedingung ist das kein Nachweis, dass sie gleich sind (7.6).
+  \item Benchmark: Mit Kontext braucht der Agent 0,5 bis 1,6 Suchen weniger bis zur ersten gesuchten Datei (5.5). Das vergleicht Kontext mit keinem Kontext, nicht C mit D. Ob er mehr Aufgaben löst, wurde dort nicht gemessen.
+\end{itemize}
+
+\medskip\noindent\textbf{FF5: Spielt die Form der Übergabe eine Rolle?}
+\begin{itemize}[nosep]
+  \item Kein nachweisbarer Unterschied zwischen Liste, Baum und JSON, 1 von 60 Vergleichen war signifikant (5.5).
+  \item Gemessen ist nur, wie der Agent die Stelle findet, nicht, ob er die Aufgabe besser löst.
+  \item Literatur: Pusch et al., RepoGraph und Huang et al. Der Entwurf steht in Plan FF5 Einbau.md, Abschnitt 4.11.
+\end{itemize}
+
+\medskip\noindent\textbf{FF6: Aufwand und Bewertung}
+\begin{itemize}[nosep]
+  \item Das Kuratieren dauerte 12 bis 15 Minuten. Die Beanspruchung (TLX) lag unter D bei \#74 rund 10 und bei E rund 3 Punkte höher (7.6).
+  \item SUS: sechs Probanden zwischen 72,5 und 90, P09 65, P08 40 (7.6).
+  \item P06 sieht den Vorteil des Agenten gerade darin, Arbeit abzugeben. Sechs Probanden sehen den Einsatz eher bei größeren oder komplexeren Aufgaben (7.6).
+  \item Vertrauen: bisher nur einzelne Aussagen aus den Interviews. Nach der Befragung im Januar ergänzen.
+\end{itemize}
+
+\medskip\noindent\textbf{Zum Schluss}
+\begin{itemize}[nosep]
+  \item Nutzen gegen Aufwand abwägen und die Leitfrage aus 1.5 beantworten.
+\end{itemize}
+
+\medskip\noindent\textbf{Noch zu entscheiden}
+\begin{itemize}[nosep]
+  \item Das Scheiternskriterium der ursprünglichen Planung hier nennen? Vorschlag: ja, und sagen, wie es ausging, ohne das Exposé zu nennen.
+  \item Wo steht die Entwicklung der Fragestellung? Vorschlag: die sachliche Begründung kurz hier, die Entwicklung in 9.1.
+\end{itemize}
+
+\section{Weitere Beobachtungen}% 1 S. (neu, Termin 21.12.)
+\label{sec:beobachtungen}
+% STICHPUNKTE (02.01.), stehen sichtbar im Text und werden beim Schreiben durch Fließtext ersetzt. C automatisch, D kuratiert.
+\medskip\noindent\textbf{Befunde außerhalb der Forschungsfragen}
+\begin{itemize}[nosep]
+  \item Unter D sagten die Probanden nach dem Lauf seltener „weiß ich nicht“ (12 gegen 19 von 36), gaben aber mehr falsche Antworten (12 gegen 6). 7 der 12 falschen stammen von P08 und P09, und nur eine der 12 war sicher (7.2). Nur als Beobachtung, ohne Ursache zu behaupten.
+  \item Bei der freien Erklärung zu E nannten alle acht, dass vorher nur eine Meldung möglich war. Keiner nannte, dass die Änderung für alle Fehlermeldungen gilt, obwohl beides in allen Zusammenfassungen stand (7.3). Mögliche Ursache ist die Anweisung, die nach dem Zustand vorher fragte.
+  \item Der Agent prüfte sein Ergebnis in allen 16 Läufen. Bemerkt wurde das nur in 6 von 16 Bögen (7.5, Zahl noch am Studienrechner prüfen).
+  \item Die KI versuchte während der Arbeit, Aufgaben zu übernehmen und dem Autor Vorgaben zu machen. Ob das hierher passt, ist noch zu prüfen.
+\end{itemize}
+
 \section{Validität und Grenzen}% 4 S.
 % Inhalt: Stufe 3 weggelassen, acht Personen, Vortest als Suchauftrag,
 % Wertung nicht verblindet, zwei Werkzeugstände.
 \label{sec:validitaet}
+% Dieser Abschnitt ist seit "Weitere Beobachtungen" 8.3, ältere Notizen und die Pflichtliste unten nennen ihn noch 8.2.
+% Vorschlag zur Pflichtliste: 1, 3, 4, 6, 7, 11 behalten, 2 und 12 zusammenlegen, 5 und 8 je ein Satz, 9 besser in 7.2, 10 und 13 streichen. Entscheidung offen, Liste unverändert.
+% STICHPUNKTE (02.01.), stehen sichtbar im Text und werden beim Schreiben durch Fließtext ersetzt. C automatisch, D kuratiert.
+\medskip\noindent\textbf{Studie}
+\begin{itemize}[nosep]
+  \item Acht Personen: Ein kleiner Nutzen, kein Nutzen und Zufall lassen sich nicht unterscheiden.
+  \item Sehen und Auswählen sind nicht trennbar. Unter D hatten die Probanden außerdem bis zu 15 Minuten mehr Zeit mit dem Code.
+  \item Ein Team im zweiten Sprint: Auf erfahrene Entwickler und andere Projekte lässt sich das Ergebnis nicht direkt übertragen.
+  \item Wenig Raum für Verbesserung: Alle Läufe bestanden, und der automatische Kontext war in sieben von acht Sitzungen schon vollständig.
+  \item Je Person und Aufgabe nur ein Agentenlauf. Ob kuratierter Kontext dem Agenten mehr hilft als automatischer, bleibt offen.
+  \item Die Fragen waren beim Kuratieren schon bekannt und können wie ein Suchauftrag gewirkt haben (7.2).
+  \item Beide Aufgaben berühren den Import-Hook, um den es auch in Frage 4 von E geht. Wer \#74 zuerst bearbeitete, kannte ihn vielleicht schon.
+  \item P06 hatte bei E schon vorher 3 von 4 Fragen richtig. Ohne P06 sinkt der Vorsprung von D auf 1,5 Prozentpunkte (7.2).
+  \item Die Hauptkennzahl wurde erst am 10.11. festgelegt, nach drei Sitzungen und dem Piloten.
+  \item Den Referenzkontext hat der Autor allein festgelegt. Ob ein Agent mit genau diesem Kontext besser arbeitet, wurde nicht untersucht.
+  \item Je ein Satz: Die freien Erklärungen wurden in Kenntnis der Bedingung gewertet. Aufgabe E ist konstruiert, ihr Text wurde nach dem Abrufergebnis zweimal umgeschrieben.
+\end{itemize}
+
+\medskip\noindent\textbf{Messungen}
+\begin{itemize}[nosep]
+  \item Die Seed-Suche wurde nach Einsicht in Messwerte angepasst. Die +25,0 Prozentpunkte auf den fernen Aufgaben sind deshalb ein Entwicklungswert, belastbarer sind die +12,5 auf den Kontrollaufgaben (5.4).
+  \item Die 891 Agentenläufe liefen vor dieser Änderung, die Studie danach (5.5).
+  \item FF5: nur Sonnet 5, ein Lauf je Aufgabe, der Baum hatte höchstens zwei Ebenen (5.5).
+  \item Die 95,2 Prozent mit der Anfrage des Agenten gelten für öffentliche Projekte und lassen sich nicht direkt auf private übertragen (4.6).
+  \item Kann: Gemessen sind Python und ein TypeScript-Frontend, nicht C\# und Java.
+  \item Kann: Die Grenzen für die Ähnlichkeit der Nachbarn stammen vom früheren Einbettungsmodell, was sich im Mittel wenig auswirken dürfte. Der Entwurf steht als Kommentar darunter.
+\end{itemize}
+
+% NORMIERUNGSBAND (02.01.), Entwurf für diesen Abschnitt, kann gekürzt werden. Bezug: Fußnote in 4.4.
+% "Die Grenzen, mit denen das Werkzeug die Ähnlichkeit der Nachbarn umrechnet, stammen aus einer Messung mit dem früheren Einbettungsmodell (Abschnitt 4.4). Mit dem jetzigen Modell liegt mindestens die Hälfte der erreichten Nachbarn unter der unteren Grenze und erhält den Wert 0. Auf den Kontext dürfte sich das im Mittel wenig auswirken. Je Aufgabe wurden rund 1.000 Nachbarn erreicht, rund 50 davon lagen über 0,547, und in den Kontext kommen nur 23. Bei Aufgaben mit wenigen Nachbarn über 0,416 kann die Reihenfolge ungenauer sein. Für die beiden Studienaufgaben wurde das nicht gemessen."
+% Rechnung: 20.885 Nachbarn / 21 Aufgaben = rund 1.000 im Mittel, 5 Prozent davon über dem 95. Perzentil (0,547) = rund 50. Mittelwerte, die Verteilung je Aufgabe ist nicht ausgewertet. Seeds sind nicht betroffen. Die Oberfläche zeigt die ursprüngliche Ähnlichkeit, nicht den umgerechneten Wert (retrieval.js Z. 1828 und 1867 ff., review-server.js Z. 390).
 % =====================================================================
 % PFLICHT (13.11.) -- MUSS IN 8.2 STEHEN
 % Diese vier Einschränkungen wurden am 13.11. aus Kapitel 6 gestrichen und

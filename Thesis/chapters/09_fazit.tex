@@ -6,8 +6,43 @@
 \section{Fazit}% 2 S.
 % Inhalt: Beitrag und Entwicklung der Fragestellung (Antwort vom 13.10.).
 \label{sec:fazit}
+% STICHPUNKTE (02.01.), stehen sichtbar im Text und werden beim Schreiben durch Fließtext ersetzt. C automatisch, D kuratiert.
+\medskip\noindent\textbf{Was die Arbeit beiträgt}
+\begin{itemize}[nosep]
+  \item Ein Werkzeug, das einen Code-Graphen mit der schrittweisen Auswahl durch Entwickler verbindet und damit die Lücke aus 3.5 schließt. Dazu Messungen auf einem Benchmark und eine Nutzerstudie.
+\end{itemize}
+
+\medskip\noindent\textbf{Was herauskam}
+\begin{itemize}[nosep]
+  \item Das Kuratieren kostete 12 bis 15 Minuten. Beim Ergebnis des Agenten und in der freien Erklärung brachte es keinen erkennbaren Vorteil, beim Verständnis nur bei einer der beiden Aufgaben.
+  \item Offenlegen heißt nicht Nutzen: Für ihre Entscheidungen sahen die meisten auf den Code, kaum auf die Begründung.
+  \item Kontext vorab verkürzt die Suche des Agenten. Seine Form war nicht nachweisbar wichtig.
+\end{itemize}
+
+\medskip\noindent\textbf{Wie sich die Fragestellung entwickelt hat}
+\begin{itemize}[nosep]
+  \item Von der Kontextgüte zum Verständnis, weil der automatische Abruf den Referenzkontext schon weitgehend deckte (5.6).
+\end{itemize}
+
 
 \section{Ausblick}% 1 S.
 % Inhalt: größere Studie, Agent löst Aufgaben selbst, Erreichbarkeits-Nachrechnung,
 % blinde Nachmessung auf ungesehenen Repos, Lösungsraten.
 \label{sec:ausblick}
+% STICHPUNKTE (02.01.), stehen sichtbar im Text und werden beim Schreiben durch Fließtext ersetzt. C automatisch, D kuratiert.
+\medskip\noindent\textbf{Nächste Schritte}
+\begin{itemize}[nosep]
+  \item Größere Studie: größere Codebasis, schwerere Aufgaben, bei denen der automatische Abruf Lücken lässt, und Personen mit guter Projektkenntnis.
+  \item Kuratierten und automatischen Kontext in wiederholten Agentenläufen vergleichen und messen, wie viele Aufgaben gelöst werden. Die Auswahlen der acht Sitzungen liegen dafür vor.
+  \item Die Auswahl der Nachbarn verbessern und messen, was die Traversierung mit den neuen Seeds beiträgt.
+  \item Auf ungesehenen Projekten nachmessen, auch die Anfrage des Agenten.
+\end{itemize}
+
+\medskip\noindent\textbf{Weitere Ideen}
+\begin{itemize}[nosep]
+  \item FF5 mit tieferen Bäumen, weiteren Modellen, Wiederholungen und gelösten Aufgaben.
+  \item Eine Bedingung, in der die Probanden den Kontext nur ansehen, um Sehen und Auswählen zu trennen.
+  \item Erst kuratieren, wenn ein Lauf gescheitert ist (7.6).
+  \item Verständlichere Begründungen (7.6), ein Graph über mehrere Projekte und vollständigere Aufrufkanten.
+\end{itemize}
+
