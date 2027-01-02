@@ -9,13 +9,82 @@
 % Inhalt: bisher 2.1; wie ein Coding-Agent-System funktioniert,
 % um den Ablauf der Arbeit zu verstehen. Text liegt vor, überarbeiten.
 % MUSS REIN (28.12., Wunsch des Autors): Unterschied zwischen Sprachmodell und Agent. Das Sprachmodell erzeugt nur Text, der Agent ist das Programm darum herum, das Werkzeuge ausführt und die Ergebnisse zurückgibt. Dazu, was ein einfacher Agent ist (nur Shell-Befehle, z. B. mini-SWE-agent, li2026contextbench S. 7). 3.1 und 3.2 setzen das voraus: dort fünf Agenten mit demselben Sprachmodell und vier Sprachmodelle mit demselben Agenten.
+% ===== NOTIZEN 31.12. (Durchsicht Kap. 1 und 3 bis 7: was wird vorausgesetzt?) =====
+% Umfang: ca. 1,5 S. statt 2 S.
+% 1. Sprachmodell und Agent trennen (siehe MUSS REIN oben). Derselbe Agent kann mit
+%    verschiedenen Sprachmodellen laufen. Gebraucht: 3.1, 3.2, 5.5.
+% 2. Ablauf eines Agentenlaufs: Prompt, Werkzeugaufruf, Ergebnis, nächster Schritt,
+%    am Ende eine Zusammenfassung. Gebraucht: 5.5, Kap. 6 und 7.
+%    Dazu ein Satz zu Werkzeugbeschreibungen: Sie geben dem Sprachmodell an,
+%    welche Werkzeuge es mit welchen Eingaben aufrufen kann. Das erklärt den
+%    Befund in 4.6, bei dem der Agent ohne geladene Beschreibung die Anfrage
+%    anders formulierte. Die MCP-Schnittstelle bleibt Thema von 4.1.
+% 3. Der Agent sucht selbst mit Datei- und Textsuche (SWE-agent, Claude Code).
+%    4.2 verweist dafür auf diesen Abschnitt (yang2024sweagent, li2026contextbench).
+% 4. NEU: Repository, Issue, Pull Request, Patch. Ab 3.2 benutzt, nirgends erklärt.
+% 5. NEU: SWE-bench samt Lite und Verified, was "Aufgabe gelöst" heißt (hinterlegte
+%    Tests bestehen). Ab 3.2 benutzt, erst in 5.1 teilweise erklärt. 5.1 beschreibt
+%    Verified und Gold-Patch, hier nur das Allgemeine.
+% Text zu SWE-bench und SWE-agent: Expose/Expose_v4/sections/01_problemstellung.tex,
+% Abschnitt "Coding-Agents und der Aufgabenrahmen".
+% NICHT hier: MCP (4.1), Recall, Precision und Statistik (5.1).
 \label{sec:coding-agent-systeme}
+
+% TEXT 31.12. (rot, ungelesen). Belege mit PDF-Seiten stehen über jedem Absatz.
+% Beleg: Sprachmodell und Agent. yang2024sweagent S. 2 (Sprachmodell wird zum Agenten, wenn es wiederholt handelt und Rückmeldung erhält), S. 5 (GPT-4 Turbo und Claude 3 Opus).
+\textcolor{red}{Die Sprachmodelle in dieser Arbeit erhalten Text als Eingabe und erzeugen Text als Ausgabe. Das Sprachmodell allein kann keine Datei öffnen und keinen Code ändern. Dafür braucht das Sprachmodell ein Programm, das Befehle ausführt. Ein solches Programm heißt in dieser Arbeit Coding-Agent oder kurz Agent. Der Agent verbindet ein Sprachmodell mit Werkzeugen, zum Beispiel zum Suchen, Lesen und Ändern von Dateien. Bei einem solchen Agenten entscheidet das Sprachmodell, welches Werkzeug als Nächstes gebraucht wird, und der Agent führt das Werkzeug aus. Ein Agent kann mit verschiedenen Sprachmodellen arbeiten. Der Agent SWE-agent wurde zum Beispiel mit den Sprachmodellen GPT-4~Turbo und Claude~3~Opus getestet~\parencite{yang2024sweagent}.}
+
+% Beleg: Ablauf. yang2024sweagent S. 3 (Gedanke und Befehl je Schritt, Rückmeldung fließt ein), S. 4 (Anweisungen und Beschreibung der Befehle im Prompt). Grenze für die Zahl der Schritte: 5.5 (40 Züge). Zusammenfassung am Ende: 6.4 und 7.3.
+\textcolor{red}{Die Arbeit eines Agenten an einer Aufgabe heißt Lauf. Ein Lauf beginnt mit einem Prompt. Ein Prompt ist eine Eingabe für das Sprachmodell. Am Anfang des Laufs enthält die Eingabe allgemeine Anweisungen und die Aufgabe. Zusätzlich erhält das Sprachmodell eine Beschreibung der Werkzeuge. Die Beschreibung nennt, welche Werkzeuge verfügbar sind und welche Angaben ein Aufruf braucht. Braucht das Sprachmodell ein Werkzeug, schreibt das Sprachmodell einen Werkzeugaufruf, zum Beispiel den Befehl zum Öffnen einer Datei. Der Agent führt den Werkzeugaufruf aus und gibt das Ergebnis an das Sprachmodell zurück, in diesem Beispiel einen Ausschnitt aus der Datei. Mit dem Ergebnis wählt das Sprachmodell den nächsten Schritt~\parencite{yang2024sweagent}. So wechseln sich Werkzeugaufrufe und Ergebnisse ab, bis der Lauf abgeschlossen oder eine Grenze erreicht ist. Eine solche Grenze kann zum Beispiel eine Höchstzahl an Schritten sein (Abschnitt~\ref{sec:agentenverhalten}). Am Ende kann der Agent in einer Zusammenfassung beschreiben, was geändert wurde. In der Nutzerstudie lesen die Probanden eine solche Zusammenfassung (Abschnitt~\ref{sec:messung}).}
+
+% Beleg: Suche. yang2024sweagent S. 3 (find_file, search_file, search_dir), S. 4 (open). li2026contextbench S. 7 (mini-SWE-agent sucht mit einfachen Shell-Befehlen), S. 32 und 33 (Beispiele mit find und grep). Glob, Grep und Read: 5.5 und claudecodetools S. 2, 3 und 20 (unter macOS und Linux fehlen Glob und Grep inzwischen standardmäßig, deshalb nur auf die Messungen bezogen). xia2024agentless S. 2 und 3 (fester Ablauf, mehrere Vorschläge, Tests helfen bei der Auswahl, Sprachmodell entscheidet nicht über die nächsten Schritte).
+\textcolor{red}{Für eine Änderung müssen die passenden Stellen im Code bekannt sein. Sind die Stellen noch unbekannt, kann der Agent danach suchen. Agenten können dafür nach Dateinamen und nach Text in den Dateien suchen. SWE-agent hat für beide Arten der Suche eigene Befehle~\parencite{yang2024sweagent}. Claude Code, der Agent dieser Arbeit, durfte in der Hauptmessung mit \texttt{Glob} nach Dateinamen und mit \texttt{Grep} nach Text suchen und mit \texttt{Read} Dateien lesen (Abschnitt~\ref{sec:agentenverhalten}). Die Werkzeuge beschreibt die Dokumentation von Claude Code~\parencite{claudecodetools}. Ein einfacher Agent kommt auch ohne eigene Suchbefehle aus. mini-SWE-agent sucht mit einfachen Befehlen der Kommandozeile (Shell), zum Beispiel mit \texttt{find} und \texttt{grep}~\parencite{li2026contextbench}. Bei den genannten Agenten entscheidet das Sprachmodell selbst, wonach gesucht wird. Anders arbeitet Agentless von \textcite{xia2024agentless}. Bei Agentless ist die Reihenfolge der Schritte fest vorgegeben. Zuerst grenzt Agentless die Stelle im Code ein, von der Datei bis zur Zeile. Danach erzeugt Agentless mehrere Vorschläge für eine Änderung und wählt mithilfe von Tests einen Vorschlag aus.}
+
+% Beleg: Begriffe. jimenez2024swebench S. 2 (Issue meldet Fehler oder wünscht Funktion, Pull Request ändert das Repository), S. 3 (Patch nennt die zu ändernden Zeilen). githubglossary S. 31 (Repository), S. 28 (Pull Request annehmen oder ablehnen).
+\textcolor{red}{Aufgaben für Agenten können aus echten Softwareprojekten stammen. Dafür sind vier Begriffe wichtig. Ein Repository enthält die Dateien eines Projekts und speichert zu jeder Datei die früheren Stände~\parencite{githubglossary}. Ein Issue ist ein Eintrag, der zum Beispiel einen Fehler meldet oder eine neue Funktion wünscht~\parencite{jimenez2024swebench}. Ein Pull Request schlägt eine Änderung am Code vor, zum Beispiel die Lösung zu einem Issue. Das Projekt kann den Pull Request annehmen oder ablehnen~\parencite{githubglossary}. Ein Patch ist eine Datei, die eine Änderung beschreibt. Der Patch hält fest, welche Zeilen in welchen Dateien geändert werden~\parencite{jimenez2024swebench}.}
+
+% Beleg: SWE-bench. jimenez2024swebench S. 1 und 2 (2.294 Aufgaben, 12 Python-Repositories, aus Issues und angenommenen Pull Requests), S. 3 (Eingabe, Patch anwendbar und zugehörige Tests bestehen), S. 4 (Lite, 300 Aufgaben). Verified: openai2024sweverified S. 4 (500 Aufgaben, von Menschen geprüft).
+\textcolor{red}{Aus Issues und den zugehörigen angenommenen Pull Requests haben \textcite{jimenez2024swebench} die Aufgaben für SWE-bench erstellt. SWE-bench ist ein Benchmark, eine feste Sammlung von Aufgaben, mit der sich Agenten vergleichen lassen. Die Sammlung umfasst 2.294 Aufgaben aus zwölf Python-Projekten. Zu jeder Aufgabe erhält der Agent den Text eines Issues und den Code des Projekts vor der Lösung. Als Ergebnis soll der Agent einen Patch liefern. Eine Aufgabe gilt als gelöst, wenn sich der Patch anwenden lässt und danach alle Tests erfolgreich sind, die SWE-bench für die Aufgabe festlegt. Der Anteil gelöster Aufgaben zeigt, wie gut ein Agent mit einem bestimmten Sprachmodell abschneidet. SWE-bench Lite und SWE-bench Verified sind zwei Teilmengen von SWE-bench. SWE-bench Lite enthält 300 ausgewählte Aufgaben~\parencite{jimenez2024swebench}. SWE-bench Verified enthält 500 Aufgaben, die von Menschen geprüft wurden~\parencite{openai2024sweverified}. Die SWE-bench-Aufgaben für die Messungen in Kapitel~\ref{chap:benchmark} stammen aus SWE-bench Verified.}
 
 \section{Token und Kontextfenster als relevante Währung}% 2 S., neu schreiben
 % Inhalt: was die Zahl x Token genau bedeutet; teils aus bisherigem 2.2 und 2.4.
+% ===== NOTIZEN 31.12. =====
+% Umfang: ca. 1 S. statt 2 S.
+% 1. Token: was es ist, und dass die Zahl vom Tokenizer des Modells abhängt.
+%    Gebraucht: 1.5 (FF4), 3.3, 4.4, 4.5, 5.5 (dort Tokenizer von Haiku 4.5).
+% 2. Größenordnung an einem Beispiel: Kontextblock mit 30 Knoten als JSON im Mittel
+%    rund 4.100 Tokens (4.4).
+% 3. Kontextfenster: was hineinzählt, auch gelesene Dateien und Werkzeugergebnisse.
+%    Gebraucht: 4.5 (Block steht zwischen vielen anderen Inhalten).
+% 4. Blockgröße, Kontextfenster und Tokenverbrauch eines Laufs unterscheiden.
+%    Die rund 4.100 Tokens sind die Größe eines einzelnen JSON-Blocks, gezählt
+%    mit dem Tokenizer von Haiku 4.5. FF4 meint den Verbrauch über den Lauf.
+%    Wenn die Auszählung in Kap. 7 aufgenommen wird, in 6.6 beschreiben, wie
+%    erneut aus dem Cache gelesene Eingabetokens bei der Zählung behandelt werden.
+% NICHT hier: Folgen langer Eingaben (liu2023lostmiddle, du2025contextlength), steht in 3.3.
+% NACHZIEHEN in 4.4: "Abschnitt~\ref{sec:token-kontextfenster} führt das aus" auf
+% \ref{sec:grenzen-kontexte} ändern.
 \label{sec:token-kontextfenster}
 
+% TEXT 31.12. (rot, ungelesen). Belege mit PDF-Seiten stehen über jedem Absatz.
+% Beleg: Token. sennrich2016bpe S. 3 (Zerlegung in Zeichen, Zeichenfolgen und ganze Wörter). jimenez2024swebench S. 5, Tab. 4 (Llama im Mittel 42 Prozent länger als GPT-4), yang2024sweagent S. 5, Fußnote (Tokenzahlen verschiedener Modelle nicht direkt vergleichbar). 4.100 Tokens: 4.4, Fußnote zur Messung (21 Aufgaben, Tokenizer von Haiku 4.5).
+\textcolor{red}{Ein Sprachmodell verarbeitet Text in kleinen Stücken. Ein solches Stück heißt Token. Ein Token kann ein ganzes Wort sein, ein Teil eines Wortes oder ein einzelnes Zeichen~\parencite{sennrich2016bpe}. Der Tokenizer eines Sprachmodells zerlegt den Text in Tokens. Nicht alle Sprachmodelle nutzen denselben Tokenizer. Derselbe Text kann deshalb je nach Sprachmodell unterschiedlich viele Tokens haben. In einem Vergleich für SWE-bench entstanden mit dem Tokenizer von Llama im Mittel 42~Prozent mehr Tokens als mit dem Tokenizer von GPT-4~\parencite{jimenez2024swebench}. Zu einer genauen Tokenzahl gehört deshalb die Angabe des Tokenizers. Ein Beispiel für die Größenordnung ist der Kontext, den das Werkzeug dieser Arbeit an den Agenten übergibt. Mit Angaben zu genau 30 Codestellen im Format JSON umfasst der Kontext im Mittel rund 4.100 Tokens, gezählt mit dem Tokenizer von Haiku~4.5 (Abschnitt~\ref{sec:abrufpipeline}).}
+
+% Beleg: Kontextfenster. yang2024sweagent S. 5 (128.000 und 200.000 Tokens), S. 3 und 4 (Anweisungen, Beschreibung der Befehle, bisherige Befehle und Ergebnisse). jimenez2024swebench S. 4 (Codebasis im Mittel 438.000 Zeilen, meist zu groß für das Kontextfenster).
+\textcolor{red}{Ein Sprachmodell kann nur eine begrenzte Zahl von Tokens auf einmal verarbeiten. Die Grenze heißt Kontextfenster. Das Kontextfenster von GPT-4~Turbo umfasst 128.000 Tokens, das Kontextfenster von Claude~3~Opus 200.000 Tokens~\parencite{yang2024sweagent}. Bei einem Agenten teilen sich viele Inhalte den Platz im Kontextfenster. Dazu gehören die Anweisungen, die Aufgabe und die Beschreibungen der Werkzeuge. Während des Laufs können gelesene Ausschnitte aus Dateien, andere Ergebnisse von Werkzeugaufrufen und frühere Ausgaben des Sprachmodells hinzukommen~\parencite{yang2024sweagent}. Eine große Codebasis passt meist nicht vollständig in das Kontextfenster. Bei einer Aufgabe aus SWE-bench umfasst die Codebasis im Mittel 438.000 Zeilen Code ohne Tests~\parencite{jimenez2024swebench}. Deshalb muss ausgewählt werden, welchen Code das Sprachmodell erhält. Auch wenn alles in das Kontextfenster passt, kann eine lange Eingabe das Ergebnis verschlechtern (Abschnitt~\ref{sec:grenzen-kontexte}).}
+
+% Beleg: Tokenverbrauch. yang2024sweagent S. 3 und 4 (Verlauf geht in jeden Schritt ein, ältere Ergebnisse werden gekürzt). claudepricing S. 1 (Preise je Million Tokens für Eingabe, Ausgabe und Cache). 41.000 ist ein Rechenbeispiel aus 4.100. Zählweise für FF4: Tokens gesamt mit erneut gelesenem Verlauf, wie in TODO.md zu 7.6 vorgemerkt.
+\textcolor{red}{Vom Platz im Kontextfenster ist der Tokenverbrauch eines Laufs zu unterscheiden. Der Tokenverbrauch ist die Summe aller Tokens, die das Sprachmodell während des Laufs liest und schreibt. Gezählt wird jeder Aufruf des Sprachmodells. SWE-agent stellt die Eingabe für jeden Aufruf neu zusammen, aus den Anweisungen und dem bisherigen Verlauf. Ältere Ergebnisse werden dabei gekürzt~\parencite{yang2024sweagent}. Ein Text zählt bei jedem Aufruf mit, in dem der Text Teil der Eingabe ist. Erhält das Sprachmodell einen Kontext mit 4.100 Tokens zum Beispiel in zehn Aufrufen ungekürzt, trägt der Kontext insgesamt 41.000 Tokens zum Verbrauch bei. Jeder weitere Aufruf erhöht deshalb den Tokenverbrauch. Wie viele Tokens hinzukommen, hängt von der Länge der Eingabe und der Ausgabe ab. Vom Tokenverbrauch hängen auch die Kosten eines Laufs ab, denn Anbieter wie Anthropic berechnen Preise nach der Zahl der Tokens~\parencite{claudepricing}. Tokens sind damit eine Art Währung: Jeder Text in der Eingabe für das Sprachmodell kostet Platz im Kontextfenster und erhöht den Verbrauch. FF4 fragt deshalb auch nach dem Tokenverbrauch des Agenten (Abschnitt~\ref{sec:forschungsfragen}).}
+
 \section{Semantische und lexikalische Suche}% ca. 0,75 S., neu (Beschluss 30.10.)
+% ===== NOTIZEN 31.12. (Ergänzung zu den Begriffen unten) =====
+% Umfang: ca. 1,5 S. statt 0,75 S. Mit 2.1 (1,5 S.) und 2.2 (1 S.) bleibt es bei 4 S.
+% - Cosinus: Wertebereich von -1 bis 1 nennen. Sonst ist die Umrechnung (1 + cos)/2
+%   in 4.4 nicht verständlich.
+% - Vektorindex: Der in 4.6 verwendete Index sucht näherungsweise und kann
+%   dadurch einzelne der nach dem Ähnlichkeitsmaß nächsten Treffer verfehlen.
+% - Retrieval und Abruf einmal gleichsetzen, 1.5 verwendet beide Wörter.
+%
 % ===== WARUM DIESER ABSCHNITT =====
 % Kapitel 4 benutzt Suchbegriffe aus dem Information Retrieval, die ein Leser
 % ohne IR-Hintergrund nicht kennt. Bisher erklärt Kapitel 4 sie nebenbei im
@@ -51,8 +120,10 @@
 %    4.4 semantischer Zweig, 4.4 Stufe 3/4.
 %    In Kap. 4 danach: Begriff ohne Erklärung verwenden.
 % 2. Cosinus-Ähnlichkeit
-%    Erklären: vergleicht die Richtung zweier Vektoren, 1 = gleiche Richtung
-%    und damit sehr ähnlicher Inhalt, nahe 0 = kein inhaltlicher Zusammenhang.
+%    Erklären: Vergleicht die Richtung zweier Vektoren. Ein Wert von 1 bedeutet
+%    gleiche Richtung, ein Wert nahe 0 annähernd senkrechte Richtungen.
+%    Daraus allein folgt keine Aussage darüber, ob die Texte inhaltlich
+%    zusammenhängen.
 %    Quelle: Manning, Raghavan und Schütze 2008, Introduction to Information
 %    Retrieval, Kap. 6 (Angaben prüfen, siehe TODO).
 %    Gebraucht: 4.4 semantischer Zweig (Schnitt mit Delta und Mindestwert),
@@ -109,6 +180,9 @@
 %   in 4.1 (sec:werkzeug-ueberblick) eingeführt.
 % - tree-sitter, AST, Parser: der Halbsatz in 4.3 reicht.
 % - Neo4j, Ollama, Modellname, Parameterwerte: gehören zu Kapitel 4.
+% - Kein eigener Abschnitt zu Programmverständnis. 3.4 behandelt den
+%   Forschungsstand, 6.1 erklärt die beiden Teile der Hauptfrage und wie die
+%   Studie sie untersucht.
 %
 % ===== BUDGET =====
 % Kapitel 2 hat 4 S., 2.1 und 2.2 sind mit je 2 S. verplant. Die 0,75 S.
@@ -124,6 +198,37 @@
 % 3. TODO.md: beide Punkte im Block "Kapitel 2" abhaken.
 \label{sec:suche-grundlagen}
 
+% TEXT 02.01. (rot, ungelesen). Belege stehen über jedem Absatz.
+% BEIM KONTROLLLESEN: 4.4 erklärt mehrere Begriffe aus 2.3 noch einmal. In 4.4 ist noch nichts gekürzt.
+% Die doppelten Sätze stehen unten als "DOPPELT IN 4.4" beim passenden Absatz. Wenn der Absatz hier passt,
+% den Satz in 4.4 streichen und dort auf Abschnitt~\ref{sec:suche-grundlagen} verweisen.
+% Beleg: Abruf. manning2008ir PDF-S. 26 (Information Retrieval).
+\textcolor{red}{Ein Abruf (englisch \emph{Retrieval}) ist die Suche nach passenden Einträgen in einer Sammlung. Die Einträge können zum Beispiel Dokumente, Textabschnitte oder Dateien sein. Zu einer Anfrage liefert der Abruf eine Liste von Treffern~\parencite{manning2008ir}. In dieser Arbeit sind zwei Arten der Suche wichtig. Die semantische Suche zielt auf Texte mit ähnlichem Inhalt. Die lexikalische Suche richtet sich nach übereinstimmenden Wörtern.}
+
+% Beleg: Semantische Suche. reimers2019sbert S. 1 (ähnliche Sätze liegen im Vektorraum nah beieinander). karpukhin2020dpr S. 1 (Synonyme und Umschreibungen mit anderen Wörtern). Beispiel mit dem Passwort selbst gewählt.
+\textcolor{red}{Die semantische Suche in dieser Arbeit nutzt Einbettungen. Dafür wird jeder Text in eine Liste von Zahlen umgewandelt. Eine solche Liste heißt Vektor. Die Umwandlung übernimmt ein Einbettungsmodell, und der Vektor eines Textes heißt Einbettung (englisch \emph{Embedding}). Für die semantische Suche werden Einbettungsmodelle so trainiert, dass Texte mit ähnlicher Bedeutung möglichst ähnliche Vektoren erhalten~\parencite{reimers2019sbert}. Auch die Anfrage wird in einen Vektor umgewandelt, damit sich die Anfrage mit den Texten vergleichen lässt. So lassen sich auch Texte finden, die dasselbe mit anderen Wörtern sagen~\parencite{karpukhin2020dpr}. Eine Suche nach \glqq Passwort ändern\grqq{} kann zum Beispiel einen Text über das Zurücksetzen eines Kennworts finden.}
+
+% DOPPELT IN 4.4, Absatz "Der erste, semantische Zweig":
+%   - "Ein Vektorindex speichert zu jedem Knoten dessen Vektor und findet schnell die Knoten, ..."
+%   - "Sie vergleicht, in welche Richtung zwei Vektoren zeigen."
+%   - "Ein Wert von 1 bedeutet gleiche Richtung und damit sehr ähnlichen Inhalt, ..."
+%     WIDERSPRUCH: Hier in 2.3 ist ein hoher Wert nur ein Hinweis auf ähnlichen Inhalt.
+% Beleg: Cosinus. manning2008ir Abschnitt 6.3.1, PDF-S. 146. Der Wertebereich von -1 bis 1 ist eine mathematische Eigenschaft des Cosinus. Vektorindex: lewis2020rag S. 3 und 4 (näherungsweise Suche). neo4jvector S. 26 (gefundene Nachbarn müssen nicht genau die nächsten sein).
+\textcolor{red}{Wie ähnlich zwei Vektoren sind, lässt sich mit der Cosinus-Ähnlichkeit messen~\parencite[Kap.~6]{manning2008ir}. Die Cosinus-Ähnlichkeit vergleicht die Richtung der beiden Vektoren und liegt zwischen $-1$ und $1$. Der Wert $1$ bedeutet, dass beide Vektoren in dieselbe Richtung zeigen. Bei $0$ stehen die Vektoren senkrecht zueinander, bei $-1$ zeigen die Vektoren in entgegengesetzte Richtungen. Ein hoher Wert ist ein Hinweis auf einen ähnlichen Inhalt, aber kein Beweis. Bei vielen Einträgen wäre es langsam, die Anfrage mit jedem einzelnen Vektor zu vergleichen. Ein Vektorindex speichert die Vektoren deshalb so, dass ähnliche Vektoren schnell gefunden werden. Um Zeit zu sparen, kann ein Vektorindex auch nur näherungsweise suchen~\parencite{lewis2020rag}. Einzelne der ähnlichsten Einträge können dadurch in der Trefferliste fehlen~\parencite{neo4jvector}.}
+
+% DOPPELT IN 4.4:
+%   - Absatz "Der dritte, lexikalische Zweig": "Sie sucht nach Einträgen, die mit dem Bezeichner beginnen."
+%   - Absatz "Der vierte Zweig": "ein stichwortbasiertes Rangverfahren, das seltene Begriffe höher gewichtet als häufige"
+% Beleg: Lexikalische Suche. manning2008ir PDF-S. 31 (Index), PDF-S. 77 (Präfixanfragen). robertson2009bm25 PDF-S. 19 (Seltenheit), 29 und 30 (Häufigkeit im Eintrag, Länge). karpukhin2020dpr S. 7 (BM25 bei genauen Stichwörtern, semantische Suche bei Umschreibungen).
+\textcolor{red}{Die lexikalische Suche findet Einträge, in denen die Wörter der Anfrage vorkommen. Damit nicht bei jeder Anfrage alle Texte durchsucht werden müssen, gibt es den Volltextindex. Der Volltextindex hält für jedes aufgenommene Wort fest, in welchen Einträgen das Wort steht. Bei einer Präfixanfrage genügt der Anfang eines Wortes. Die Anfrage \texttt{test*} findet zum Beispiel auch das Wort \texttt{testfall}~\parencite{manning2008ir}. Oft passen viele Einträge zu einer Anfrage. Das Verfahren BM25 bringt die Treffer in eine Reihenfolge~\parencite{robertson2009bm25}. Ein Wort, das nur in wenigen Einträgen steht, erhält bei BM25 unter sonst gleichen Bedingungen mehr Gewicht als ein Wort, das in vielen Einträgen steht. Außerdem berücksichtigt BM25, wie oft ein Wort in einem Eintrag vorkommt und wie lang der Eintrag ist. Die lexikalische Suche eignet sich gut für genaue Namen, zum Beispiel den Namen einer Funktion. Umschreibungen mit anderen Wörtern findet eher die semantische Suche~\parencite{karpukhin2020dpr}.}
+
+% DOPPELT IN 4.4, Absatz "Nach den vier Zweigen liegen vier Listen vor":
+%   - "Vergleichen lässt sich aber der Rangplatz, den ein Knoten in seiner Liste einnimmt."
+%   - "Die Punkte aus allen Listen werden addiert."
+%   In 4.4 bleiben: warum die Werte nicht addierbar sind, k = 60 und das Rechenbeispiel (2/63 gegen 1/61).
+% Beleg: Rangfusion. cormack2009rrf PDF-S. 1, im Tagungsband S. 758 (Formel, Konstante k). Rechenbeispiel mit k = 60 steht in 4.4.
+\textcolor{red}{Beide Arten der Suche lassen sich verbinden. Jede Suche liefert dann eine eigene Trefferliste. Die Werte in den Listen sind aber nicht direkt vergleichbar, denn BM25 rechnet anders als die Cosinus-Ähnlichkeit. Die \emph{Reciprocal Rank Fusion}, eine Form der Rangfusion, nutzt deshalb nur die Plätze in den Listen. Dabei erhält ein Eintrag auf Platz $r$ einer Liste $1/(k+r)$ Punkte~\parencite{cormack2009rrf}. Die Zahl $k$ ist fest gewählt und für alle Listen gleich. Je größer $k$ ist, desto weniger Vorsprung haben die vordersten Plätze. Die Punkte aus allen Listen werden addiert. Gute Plätze in mehreren Listen erhöhen deshalb die Punktzahl eines Eintrags.}
+
 % RAG (28.12.): steht am Ende des Abschnitts, Einbettungen müssen davor erklärt sein.
 % lewis2020rag, am Volltext geprüft: Bezeichnung S. 2 ("which we refer to as retrieval-augmented generation (RAG)"), Ablauf S. 2 und 3, Wissen austauschbar ohne neues Training S. 7 und 8, Wikipedia und Einbettungen S. 4. Ähnlichkeit dort Skalarprodukt, nicht Cosinus (S. 3). "Chunks" ist dort kein Fachbegriff, heutiger Gebrauch z. B. romerolauro2025raggy S. 1.
-\textcolor{red}{\emph{Retrieval-Augmented Generation} (RAG) verbindet eine Suche mit einem Sprachmodell. Die Bezeichnung stammt von \textcite{lewis2020rag}. Zu einer Anfrage ruft ein solches System zuerst passende Textabschnitte ab und übergibt sie zusammen mit der Anfrage dem Sprachmodell. Solche Abschnitte heißen heute meist Chunks. So kann das Modell Informationen nutzen, die es im Training nicht gelernt hat. Bei \textcite{lewis2020rag} stammen die Abschnitte aus Wikipedia und werden über Einbettungen gefunden.}
+\textcolor{red}{\emph{Retrieval-Augmented Generation} (RAG) verbindet eine Suche mit einem Sprachmodell. So bezeichnen \textcite{lewis2020rag} ihren Ansatz. Zu einer Anfrage ruft ein solches System zuerst passende Textabschnitte ab und übergibt sie zusammen mit der Anfrage dem Sprachmodell. Solche Abschnitte heißen auch Chunks~\parencite{romerolauro2025raggy}. So kann das Sprachmodell neue Informationen nutzen, ohne erneut trainiert zu werden. Bei \textcite{lewis2020rag} stammen die Abschnitte aus Wikipedia und werden über Einbettungen gefunden.}
